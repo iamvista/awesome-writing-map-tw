@@ -56,6 +56,12 @@ node scripts/lint-zh.mjs
 - **简体中文**：由繁中以 OpenCC 自動轉換，不必另外翻譯。
 - **English、日本語**：譯文在 `i18n/curated.<lang>.json`（站、身分、作者、書）與 `i18n/resources.<lang>.json`（以資源 id 對應，含 title 與 takeaway），README 範本在 `i18n/README.<lang>.md`。新增資源後補上英日譯文；缺譯文時 build 只警告，先以中文代替。vista.tw 文章的英日標題沿用官網譯文，連結自動改成 `/en/blog/`、`/ja/blog/`。
 
+## 維護者：定期補新文章
+
+`npm run candidates` 會掃 vista.tw 原始碼（預設路徑 `../vista-official-site`），列出帶寫作標籤、地圖還沒收的新文章。逐篇判斷後：要收的加進 `data/resources.json`，不收的把 slug 與理由寫進 `data/candidates-ignore.json`，下次就不會再列出。加 `--all` 可列出所有未收文章。
+
+每週一 GitHub Actions 會掃一次全部連結，發現失效連結時自動開一張標籤為 `link-check` 的 issue。
+
 ## 用字
 
 CI 會檢查：用「臺」不用「台」、用「批次」不用「批量」、中文段落用全形標點、不用單線破折號、不用「神器」「秒殺」這類誇大用語。

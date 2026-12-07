@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check && node scripts/lint-zh.mjs"
+    "check": "node scripts/build.mjs --check && node scripts/lint-zh.mjs",
+    "candidates": "node scripts/candidates.mjs"
   },
   "devDependencies": {
     "opencc-js": "1.4.2"
