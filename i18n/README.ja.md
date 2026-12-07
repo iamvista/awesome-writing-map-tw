@@ -74,5 +74,15 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 
 ## メンテナー
 
-このマップは鄭緯筌（Vista Cheng）が管理しています。連絡先は [MAINTAINER.md](MAINTAINER.md) をご覧ください。姉妹マップ：[台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)、[台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)、[AI で拓く学術研究と論文執筆](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)、[台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)。
-- 5 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。
+このマップは鄭緯筌（Vista Cheng）が管理しています。コンテンツの推薦、講演の依頼、協業のご相談は[メンテナーのページ](MAINTAINER.md)をご覧ください。
+
+## 姉妹マップ
+
+同じ管理者がまとめた、ほかの四つのオープンソースマップです。
+
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
+- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。
+- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
+- [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。
+
+5 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。

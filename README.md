@@ -114,4 +114,13 @@
 
 ## 維護者
 
-這份地圖由鄭緯筌（Vista Cheng）維護，聯絡方式見 [MAINTAINER.md](MAINTAINER.md)。姊妹地圖：[臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)、[臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)、[AI 賦能學術研究與寫作資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)、[臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)。
+這份地圖由鄭緯筌（Vista Cheng）維護。想推薦內容、邀請演講或洽談合作，請看[維護者頁](MAINTAINER.md)。
+
+## 姊妹地圖
+
+同一位維護者整理的另外四張開源地圖：
+
+- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
+- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿與 AI 使用揭露。
+- [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
+- [臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知識變現與中小企業的十站創業路線，從想清楚再出發到長期經營。
