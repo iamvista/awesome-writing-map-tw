@@ -5,10 +5,31 @@
     "maintainer": true,
     "intro": "作家、講師，本地圖維護者。1995 年出版第一本書，著有《慢讀秒懂數位好文案》《內容感動行銷》等書，2019 年起經營「Vista 寫作陪伴計畫」。",
     "sites": [
-      { "name": "vista.tw", "url": "https://www.vista.tw/", "desc": "個人網站，寫作、文案與 AI 實戰文章" },
-      { "name": "writers.tw", "url": "https://writers.tw/", "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣" },
-      { "name": "著作書目", "url": "https://www.vista.tw/books", "desc": "歷年出版著作" },
-      { "name": "電子報", "url": "https://iamvista.substack.com/", "desc": "每週寫作與 AI 實戰分享" }
+      {
+        "name": "vista.tw",
+        "url": "https://www.vista.tw/",
+        "desc": "個人網站，寫作、文案與 AI 實戰文章"
+      },
+      {
+        "name": "writers.tw",
+        "url": "https://writers.tw/",
+        "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣"
+      },
+      {
+        "name": "著作書目",
+        "url": "https://www.vista.tw/books",
+        "desc": "歷年出版著作"
+      },
+      {
+        "name": "電子報",
+        "url": "https://iamvista.substack.com/",
+        "desc": "每週寫作與 AI 實戰分享"
+      },
+      {
+        "name": "Podcast《Vista的小聲音》",
+        "url": "https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832",
+        "desc": "163 集訪談與分享，也可在 Spotify 收聽"
+      }
     ]
   }
 ]
