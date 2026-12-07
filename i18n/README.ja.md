@@ -72,9 +72,9 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 
 リソース一覧と一言の紹介は [CC BY 4.0](../LICENSE) で公開しています。リンク先の記事、動画、講座の著作権は、それぞれの作者とチャンネルに帰属します。生成スクリプトは MIT ライセンスで公開しています。
 
-## メンテナー
+## 管理者
 
-このマップは鄭緯筌（Vista Cheng）が管理しています。コンテンツの推薦、講演の依頼、協業のご相談は[メンテナーのページ](MAINTAINER.md)をご覧ください。
+このマップは鄭緯筌（Vista Cheng）が管理しています。内容のご提案、講演のご依頼、協業のご相談は[管理者ページ](MAINTAINER.md)をご覧ください。
 
 ## 姉妹マップ
 
@@ -83,6 +83,6 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 - [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
 - [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。
 - [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
-- [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。
+- [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。始める前の整理から長期経営まで。
 
 5 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。

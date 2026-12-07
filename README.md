@@ -124,3 +124,5 @@
 - [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿與 AI 使用揭露。
 - [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
 - [臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知識變現與中小企業的十站創業路線，從想清楚再出發到長期經營。
+
+五張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
