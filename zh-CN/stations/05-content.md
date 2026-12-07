@@ -45,7 +45,7 @@
 - [如何写一篇让人有感的读书心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：写读书心得时，与书对话并写出个人观点。
 - [开幕文案该如何写？打造无法抗拒的庆典诱惑](https://www.vista.tw/blog/how-to-write-opening-copy-create)（2024）：用细节与诱因，写出让人想到场的开幕贴文。
 - [撰写社群贴文，别忘了情感连结与品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget)（2024）：社群贴文要加入情感连结，并自然融入品牌。
-- [善用求知心、好奇心与同理心，写出吸睛的演讲心得、活动纪录](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity-1)（2024）：用求知心、好奇心与同理心，写出吸睛的活动纪录。
+- [善用求知心、好奇心与同理心，写出吸睛的演讲心得、活动纪录](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity)（2024）：用求知心、好奇心与同理心，写出吸睛的活动纪录。
 - [掌握八个步骤，协助您写出爆红文章](https://www.vista.tw/blog/master-eight-steps-to-help-you)（2023）：照八个步骤，打造有机会爆红的文章。
 - [活用内容行事历（附模板），为您的内容策略找到方向](https://www.vista.tw/blog/use-the-content-calendar-with-template)（2023）：用内容行事历规划发文节奏，附模板。
 - [掌握五个基本原则，帮你写出一篇吸睛的新闻稿](https://www.vista.tw/blog/master-five-basic-principles-to-help)（2023）：掌握五个原则，写出媒体愿意采用的新闻稿。
@@ -55,9 +55,9 @@
 - [给新手的部落格经营指南](https://www.vista.tw/blog/a-guide-to-running-a-blog)（2022）：新手经营部落格前，先做好市场区隔与定位。
 - [用故事包装事实吸引消费者：向 BBC 专业故事团队学内容行销](https://www.vista.tw/blog/use-stories-to-package-facts-to)（2022）：向 BBC 故事团队学习，用故事包装事实。
 - [如何从零开始做SEO](https://www.vista.tw/blog/how-to-do-seo-from-scratch)（2022）：从换位思考与搜寻关键字出发，从零做 SEO。
-- [经营企业自媒体，从化身「成长编辑」开始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1)（2022）：了解成长编辑的角色，用编辑思维经营企业自媒体。
+- [经营企业自媒体，从化身「成长编辑」开始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming)（2022）：了解成长编辑的角色，用编辑思维经营企业自媒体。
 - [善用Podcast助攻，锁定目标受众说一个好故事](https://www.vista.tw/blog/make-good-use-of-podcasts-to)（2022）：锁定目标受众，用 Podcast 说一个好故事。
-- [想写出精彩的社群贴文？请先制定社群媒体的内容策略](https://www.vista.tw/blog/want-to-write-great-social-posts-1)（2022）：先订社群内容策略，再产出精彩贴文。
+- [想写出精彩的社群贴文？请先制定社群媒体的内容策略](https://www.vista.tw/blog/want-to-write-great-social-posts)（2022）：先订社群内容策略，再产出精彩贴文。
 - [内容创作的第一堂课：先求有再求好，勇于输出与分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation)（2022）：先求有再求好，勇于输出与分享。
 - [推动内容行销，先从打造支柱内容开始](https://www.vista.tw/blog/to-promote-content-marketing-start-by)（2022）：打造支柱内容页，完整解答潜在客户的搜寻问题。
 - [《维斯塔茧居日记》：为何要发行电子报](https://www.vista.tw/blog/vista-cocoon-diary-why-publish-an)（2021）：说明为何要发行电子报，以及起步的想法。
@@ -112,13 +112,13 @@
 
 ## 付费延伸：书与课程（4）
 
-以下是需要付费的书与课程，列出来方便想深入的读者找到，**作者都会清楚标示**，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
+以下是需要付费的书与课程，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
 - [慢读秒懂数位好文案](https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map)（书，大写出版，2026）｜Vista Cheng（郑纬筌）：文案力＝表达力 × 说服力 × 感动力，三版加入 AI 写作一章。这一站对应第 7 章〈如何经营自己的社群媒体〉
 - [文案力就是你的钞能力](https://vista.im/copywriting-book)（书，布克文化，2022）｜Vista Cheng（郑纬筌）：从破除写作盲点到 FABE、行动呼吁与标题，职场文案一本入门。这一站对应第 3 章〈如何设定精准的目标受众？〉、第 6 章〈拟定内容策略，让优质内容被看见〉
 - [内容感动行销](https://www.books.com.tw/products/0010838761)（书，方言文化，2019）｜Vista Cheng（郑纬筌）：用 FAB 法则与说故事，写出让人有感的内容行销
-- [内容力：打造品牌的超能力（Hahow）](https://hahow.in/cr/content-power)（课程）｜Vista Cheng（郑纬筌）：建立内容产制逻辑，写出通顺又吸睛的文章
+- [内容力：打造品牌的超能力（Hahow）](https://hahow.in/courses/5a32a1c6a99031007d977e9d)（课程）｜Vista Cheng（郑纬筌）：建立内容产制逻辑，写出通顺又吸睛的文章
 
 ---
 
-← [04｜修改与用字](04-editing.md)｜[回到总览](../README.md)｜[06｜与 AI 一起写](06-ai.md) →
+← [04｜修改与用字](04-editing.md) ｜ [回到总览](../README.md) ｜ [06｜与 AI 一起写](06-ai.md) →

@@ -1,0 +1,178 @@
+{
+  "stations": {
+    "start": {
+      "title": "Start Writing",
+      "solves": "You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.",
+      "task": "I want to write but can't get going, or I keep giving up halfway",
+      "path": [
+        "The lowest barrier: five minutes after a meal, just get your hand moving",
+        "Don't wait for inspiration; treat writing as daily work",
+        "Turn repeated practice into a habit that lasts"
+      ]
+    },
+    "ideas": {
+      "title": "Finding Topics and Viewpoints",
+      "solves": "You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.",
+      "task": "I don't know what to write and my topics run out fast",
+      "path": [
+        "Set up nine places to collect inspiration so topics don't dry up",
+        "Move from raw material to a viewpoint, and say what only you can say",
+        "Turn what you read into your own words and build up raw material"
+      ]
+    },
+    "structure": {
+      "title": "Structure and Storytelling",
+      "solves": "You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.",
+      "task": "My writing is scattered and readers can't find the point",
+      "path": [
+        "First learn to arrange the web of ideas in your head into a line",
+        "Use story structure to shape the flow of a piece",
+        "Apply storytelling to a brand and practice writing one complete piece"
+      ]
+    },
+    "copywriting": {
+      "title": "Copywriting and Headlines",
+      "solves": "Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.",
+      "task": "Nobody reads my copy and I can't come up with headlines",
+      "path": [
+        "Lesson one: use FAB to turn features into benefits readers care about",
+        "Before you write, get clear on who you are writing for",
+        "Put copywriting back in the AI era: make yourself stronger first"
+      ]
+    },
+    "editing": {
+      "title": "Editing and Word Choice",
+      "solves": "You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.",
+      "task": "My first draft is done, but I don't know how to make it better",
+      "path": [
+        "Before revising, check two foundations: sense of audience and sense of imagery",
+        "Replace vague description with concrete detail",
+        "Finally check punctuation so sentences have rhythm"
+      ]
+    },
+    "content": {
+      "title": "Content and Social Writing",
+      "solves": "Run a blog, social channels, a newsletter and SEO so your writing gets found, shared and remembered.",
+      "task": "I run a blog or social account, but nobody reads my posts",
+      "path": [
+        "Set a content strategy before you start writing",
+        "A routine for writing a blog post in half an hour",
+        "Build articles into a newsletter and nurture long-term readers"
+      ]
+    },
+    "ai": {
+      "title": "Writing with AI",
+      "solves": "Use AI to speed up ideation, organizing and revising while keeping your own voice and judgment.",
+      "task": "I want AI to help me write, but I'm afraid it won't sound like me",
+      "path": [
+        "First learn to give AI a role, task, context and format",
+        "Use four steps to bring warmth back into an AI draft",
+        "Run a checklist before publishing to remove the AI tone"
+      ]
+    },
+    "book": {
+      "title": "Publishing a Book and Author Career",
+      "solves": "You want to write a book: from the proposal and pitching publishers to building an author career after launch.",
+      "task": "I want to write a book but don't know where to start",
+      "path": [
+        "First get clear on your readers, sample content and how it will sell",
+        "Write a publishing proposal and pitch it to publishers",
+        "From topic to launch: see the whole publishing process"
+      ]
+    },
+    "professional": {
+      "title": "Professional and Academic Writing",
+      "solves": "Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.",
+      "task": "I have to write a report, press release or paper and can't get a handle on it",
+      "path": [
+        "Use the golden triangle to handle business emails and proposals",
+        "Write your year-end self-review as results your manager can follow",
+        "The basics of interview notes and reporting"
+      ]
+    },
+    "career": {
+      "title": "Writing as a Career",
+      "solves": "Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.",
+      "task": "I want to freelance or earn from writing and don't know how to begin",
+      "path": [
+        "First see what opportunities writing can bring to your career",
+        "Learn the business models and mindset behind blog writing",
+        "See how Ben Thompson built a business out of writing"
+      ]
+    }
+  },
+  "roles": {
+    "student": {
+      "title": "Students",
+      "intro": "Turning in reports, writing a thesis, preparing a personal statement or portfolio, and wanting to say things clearly."
+    },
+    "workplace": {
+      "title": "Office Workers",
+      "intro": "Writing emails, reports and proposals every day, and wanting your writing to work in your favor."
+    },
+    "marketer": {
+      "title": "Marketers and Social Media Editors",
+      "intro": "Responsible for copy, social posts and newsletters, and wanting content people read and buy from."
+    },
+    "creator": {
+      "title": "Creators and Self-Media",
+      "intro": "Running a blog, Vocus (方格子), a newsletter or a personal brand, and wanting steady output and a growing readership."
+    },
+    "author": {
+      "title": "Aspiring Authors",
+      "intro": "Wanting to write your own book: from building up your work and writing a proposal to working with a publisher."
+    }
+  },
+  "creators": {
+    "vista": {
+      "name": "Vista Cheng",
+      "intro": "Writer and instructor, and maintainer of this map. Published his first book in 1995, is the author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷), and has run the Vista Writing Companion Program since 2019.",
+      "sites": [
+        "Personal site: articles on writing, copywriting and practical AI",
+        "Chinese writing in the AI era: speed up with AI while keeping your own voice",
+        "Books published over the years",
+        "Weekly newsletter on writing and practical AI"
+      ]
+    }
+  },
+  "books": {
+    "book-cash-power": {
+      "title": "Copywriting Is Your Cash Superpower",
+      "edition": "First edition, 2022",
+      "chapters": [
+        "Out of the foggy forest: no longer afraid of writing",
+        "Get the writing elements right and things go your way",
+        "How to define a precise target audience",
+        "Use the FABE selling rule to write strong copy",
+        "Build an effective call to action that resonates with customers",
+        "Set a content strategy so good content gets seen",
+        "Write eye-catching headlines that win readers over",
+        "Write a compelling company profile and build a strong touchpoint with customers",
+        "Develop a distinctive viewpoint so your audience remembers you",
+        "A memo to future writers"
+      ]
+    },
+    "book-copywriting": {
+      "title": "Slow Reading, Instant Understanding: Digital Copywriting",
+      "edition": "Third edition, 2026 (body text carried over from the 2023 second edition)",
+      "chapters": [
+        "Lifting the veil on copywriting",
+        "What is copywriting power?",
+        "Laying the groundwork for copywriting power",
+        "Expression: how copy supports marketing",
+        "Persuasion: winning customers with benefits",
+        "Emotional pull: using stories to bring customers over to your side",
+        "How to run your own social media",
+        "How to write different types of copy",
+        "Accompanying you on a creative journey of the spirit",
+        "The alchemy of AI writing"
+      ]
+    },
+    "book-content-touch": {
+      "title": "Content Marketing That Moves People"
+    },
+    "book-chatgpt-copy": {
+      "title": "Write Standout Copy with ChatGPT in One Minute"
+    }
+  }
+}

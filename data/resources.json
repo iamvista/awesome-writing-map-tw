@@ -1171,10 +1171,10 @@
     "paid": false
   },
   {
-    "id": "step-out-of-your-comfort-zone-1",
+    "id": "step-out-of-your-comfort-zone",
     "kind": "article",
     "title": "踏出舒適圈，挑戰更多元的寫作型態與風格",
-    "url": "https://www.vista.tw/blog/step-out-of-your-comfort-zone-1",
+    "url": "https://www.vista.tw/blog/step-out-of-your-comfort-zone",
     "date": "2025-01-26",
     "creator": "vista",
     "stations": [
@@ -1925,10 +1925,10 @@
     "paid": false
   },
   {
-    "id": "make-good-use-of-curiosity-curiosity-1",
+    "id": "make-good-use-of-curiosity-curiosity",
     "kind": "article",
     "title": "善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄",
-    "url": "https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity-1",
+    "url": "https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity",
     "date": "2024-01-18",
     "creator": "vista",
     "stations": [
@@ -2128,10 +2128,10 @@
     "paid": false
   },
   {
-    "id": "write-about-workplace-competitiveness-cleverly-use-1",
+    "id": "write-about-workplace-competitiveness-cleverly-use",
     "kind": "article",
     "title": "寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫",
-    "url": "https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1",
+    "url": "https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use",
     "date": "2023-06-25",
     "creator": "vista",
     "stations": [
@@ -2313,10 +2313,10 @@
     "paid": false
   },
   {
-    "id": "make-full-use-of-title-elements-1",
+    "id": "make-full-use-of-title-elements",
     "kind": "article",
     "title": "活用標題元素，寫出讓人過目不忘的好文章",
-    "url": "https://www.vista.tw/blog/make-full-use-of-title-elements-1",
+    "url": "https://www.vista.tw/blog/make-full-use-of-title-elements",
     "date": "2022-09-09",
     "creator": "vista",
     "stations": [
@@ -2331,10 +2331,10 @@
     "paid": false
   },
   {
-    "id": "poor-writing-try-to-create-sparkling-1",
+    "id": "poor-writing-try-to-create-sparkling",
     "kind": "article",
     "title": "文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光",
-    "url": "https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1",
+    "url": "https://www.vista.tw/blog/poor-writing-try-to-create-sparkling",
     "date": "2022-08-25",
     "creator": "vista",
     "stations": [
@@ -2350,10 +2350,10 @@
     "paid": false
   },
   {
-    "id": "use-the-echo-method-to-help-1",
+    "id": "use-the-echo-method-to-help",
     "kind": "article",
     "title": "活用「回音法」，幫助您寫出精彩的文章",
-    "url": "https://www.vista.tw/blog/use-the-echo-method-to-help-1",
+    "url": "https://www.vista.tw/blog/use-the-echo-method-to-help",
     "date": "2022-08-09",
     "creator": "vista",
     "stations": [
@@ -2458,10 +2458,10 @@
     "paid": false
   },
   {
-    "id": "master-the-five-steps-to-write-1",
+    "id": "master-the-five-steps-to-write",
     "kind": "article",
     "title": "掌握五個步驟，寫出超好賣的文案",
-    "url": "https://www.vista.tw/blog/master-the-five-steps-to-write-1",
+    "url": "https://www.vista.tw/blog/master-the-five-steps-to-write",
     "date": "2022-06-05",
     "creator": "vista",
     "stations": [
@@ -2475,10 +2475,10 @@
     "paid": false
   },
   {
-    "id": "managing-corporate-self-media-starts-from-becoming-1",
+    "id": "managing-corporate-self-media-starts-from-becoming",
     "kind": "article",
     "title": "經營企業自媒體，從化身「成長編輯」開始",
-    "url": "https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1",
+    "url": "https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming",
     "date": "2022-06-05",
     "creator": "vista",
     "stations": [
@@ -2513,10 +2513,10 @@
     "paid": false
   },
   {
-    "id": "want-to-write-great-social-posts-1",
+    "id": "want-to-write-great-social-posts",
     "kind": "article",
     "title": "想寫出精彩的社群貼文？請先制定社群媒體的內容策略",
-    "url": "https://www.vista.tw/blog/want-to-write-great-social-posts-1",
+    "url": "https://www.vista.tw/blog/want-to-write-great-social-posts",
     "date": "2022-05-07",
     "creator": "vista",
     "stations": [
@@ -2586,10 +2586,10 @@
     "paid": false
   },
   {
-    "id": "pollys-slash-path-podcast-interview-vistas",
+    "id": "paulie-slash-path-podcast-interview",
     "kind": "article",
     "title": "《波莉的斜槓路》Podcast專訪：Vista的寫作職人路",
-    "url": "https://www.vista.tw/blog/pollys-slash-path-podcast-interview-vistas",
+    "url": "https://www.vista.tw/blog/paulie-slash-path-podcast-interview",
     "date": "2021-11-12",
     "creator": "vista",
     "stations": [
@@ -3913,7 +3913,7 @@
     "id": "course-hahow-content-power",
     "kind": "course",
     "title": "內容力：打造品牌的超能力（Hahow）",
-    "url": "https://hahow.in/cr/content-power",
+    "url": "https://hahow.in/courses/5a32a1c6a99031007d977e9d",
     "date": "",
     "creator": "vista",
     "stations": [

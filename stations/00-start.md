@@ -30,7 +30,7 @@
 - [Ulysses 使用心得：一個作家為何告別工具焦慮，選擇 Ulysses 回歸簡單寫作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app)（2026）：放下工具焦慮，用簡單環境專心動筆。
 - [讓 ChatGPT 當你的寫作教練！五步驟啟動創作靈感](https://www.vista.tw/blog/chatgpt-writing-coach)（2026）：用五步驟讓 ChatGPT 擔任寫作教練並啟動靈感。
 - [如何提升寫作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills)（2025）：先求通順表達，再逐步練習提升寫作能力。
-- [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone-1)（2025）：用說故事強化認知，嘗試更多元的寫作型態。
+- [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用說故事強化認知，嘗試更多元的寫作型態。
 - [巧妙運用「槓桿」來寫作](https://www.vista.tw/blog/use-leverage-skillfully-to-write)（2025）：借用槓桿概念，放大長年寫作累積的成果。
 - [勇於表達觀點，讓文章擲地有聲](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇於表達觀點，文章才有分量。
 - [從日常生活中取材，享受寫作帶來的樂趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and)（2024）：從日常生活取材，把想法與情感轉成文字。
@@ -47,7 +47,7 @@
 - [如何建立有效的寫作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的寫作流程，把感受與場景寫給讀者。
 - [寫作前是否要先擬定大綱？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大綱是為了確立方向，不必拘泥格式。
 - [上班族都應該具備的「寫作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要寫作力，這是職場溝通的核心能力。
-- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1)（2022）：用回音法仿寫學習對象，練出自己的文章。
+- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿寫學習對象，練出自己的文章。
 - [內容創作的第一堂課：先求有再求好，勇於輸出與分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation)（2022）：先求有再求好，勇於輸出與分享。
 - [《維斯塔繭居日記》：善用心智圖規劃寫作架構](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use)（2021）：用心智圖規劃文章架構。
 - [「喬西咖啡沙龍」Podcast專訪：Vista談如何在日常中培養寫作力？為何寫作是各行各業必備能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista)（2021）：從日常培養寫作力，理解為何各行各業都需要寫作。
@@ -81,10 +81,10 @@
 
 ## 付費延伸：書與課程（1）
 
-以下是需要付費的書與課程，列出來方便想深入的讀者找到，**作者都會清楚標示**，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
+以下是需要付費的書與課程，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
 - [文案力就是你的鈔能力](https://vista.im/copywriting-book)（書，布克文化，2022）｜Vista Cheng（鄭緯筌）：從破除寫作盲點到 FABE、行動呼籲與標題，職場文案一本入門。這一站對應第 1 章〈走出迷霧森林，不再害怕寫作〉、附錄〈給未來寫作者的備忘錄〉
 
 ---
 
-[回到總覽](../README.md)｜[01｜找題材與觀點](01-ideas.md) →
+[回到總覽](../README.md) ｜ [01｜找題材與觀點](01-ideas.md) →

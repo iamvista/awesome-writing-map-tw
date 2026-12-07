@@ -15,7 +15,7 @@
 - ⭐ [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability)（2026）：先练好文案力，再让 ChatGPT 成为你的助手。
 - ⭐ [善用标点符号，强化销售宣传](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用标点符号，强化文案的节奏与说服力。
 - ⭐ [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing)（2023）：用 FAB 销售法则，写出第一份像样的商品文案。
-- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)（2023）：用黄金三角法则，写好商务邮件与提案企画。
+- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黄金三角法则，写好商务邮件与提案企画。
 - ⭐ [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原则与五步骤，写出真实动人的品牌故事。
 - ⭐ [《Vista的小声音》 EP.25 如何写出能够抓住读者眼球的标题](https://www.youtube.com/watch?v=BovTJxOSsZM)（Podcast・Vista Cheng，2022）：学习写出能抓住读者眼球的标题
 

@@ -18,14 +18,14 @@
 
 - ⭐ [你不是不会说故事，只是没人告诉你故事有结构](https://www.vista.tw/blog/story-generator)（2026）：故事有结构，学会它就能把经验说得动人。
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把脑中网状想法转成读者走得完的线性文章。
-- ⭐ [文笔不好？请试着创造闪闪发光的细节，吸引读者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)（2022）：文笔普通时，用闪闪发光的细节抓住读者。
+- ⭐ [文笔不好？请试着创造闪闪发光的细节，吸引读者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)（2022）：文笔普通时，用闪闪发光的细节抓住读者。
 - ⭐ [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原则与五步骤，写出真实动人的品牌故事。
 - [说不清楚，多半不是口才问题：《有想法，却说不到位？5 天学会精准表达》的 3 分钟笔记术](https://www.vista.tw/blog/precise-expression-3-minute-note-taking)（2026）：用笔记术把想法整理成别人一听就懂的一句话。
 - [与其逼自己想点子，不如先写一篇来自未来的新闻稿](https://www.vista.tw/blog/future-press-release-tool)（2026）：先写一篇来自未来的新闻稿，逼自己想清楚目标。
 - [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：学会说好故事，比雕琢文笔更能让人买单。
 - [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把报表数据讲成商业故事，说服决策者。
 - [食品行销，善用 AI 说故事](https://www.vista.tw/blog/food-marketing-make-good-use-of)（2025）：用 AI 协助食品品牌发想并写出行销故事。
-- [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone-1)（2025）：用说故事强化认知，尝试更多元的写作型态。
+- [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用说故事强化认知，尝试更多元的写作型态。
 - [食记该怎么写才能引人入胜](https://www.vista.tw/blog/how-to-write-food-notes-to)（2024）：写食记先想受众，再用细节让人想按图索骥。
 - [探索文字的力量：让你的故事感动全世界](https://www.vista.tw/blog/discover-the-power-of-words-let)（2024）：示范社群故事文案的写作要点。
 - [笔尖下的奇幻旅程：如何写出生动的旅游心得](https://www.vista.tw/blog/a-fantastic-journey-at-the-tip)（2024）：用生动细节写出让人想出发的旅游心得。
@@ -63,12 +63,12 @@
 
 ## 付费延伸：书与课程（3）
 
-以下是需要付费的书与课程，列出来方便想深入的读者找到，**作者都会清楚标示**，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
+以下是需要付费的书与课程，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
 - [慢读秒懂数位好文案](https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map)（书，大写出版，2026）｜Vista Cheng（郑纬筌）：文案力＝表达力 × 说服力 × 感动力，三版加入 AI 写作一章。这一站对应第 4 章〈表达力：文案如何协助行销〉、第 6 章〈感动力：用故事拉拢顾客与你同一国〉
 - [内容感动行销](https://www.books.com.tw/products/0010838761)（书，方言文化，2019）｜Vista Cheng（郑纬筌）：用 FAB 法则与说故事，写出让人有感的内容行销
-- [内容力：打造品牌的超能力（Hahow）](https://hahow.in/cr/content-power)（课程）｜Vista Cheng（郑纬筌）：建立内容产制逻辑，写出通顺又吸睛的文章
+- [内容力：打造品牌的超能力（Hahow）](https://hahow.in/courses/5a32a1c6a99031007d977e9d)（课程）｜Vista Cheng（郑纬筌）：建立内容产制逻辑，写出通顺又吸睛的文章
 
 ---
 
-← [01｜找题材与观点](01-ideas.md)｜[回到总览](../README.md)｜[03｜文案与标题](03-copywriting.md) →
+← [01｜找题材与观点](01-ideas.md) ｜ [回到总览](../README.md) ｜ [03｜文案与标题](03-copywriting.md) →

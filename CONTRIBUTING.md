@@ -49,7 +49,12 @@ node scripts/lint-zh.mjs
 - `stations`：`start`、`ideas`、`structure`、`copywriting`、`editing`、`content`、`ai`、`book`、`professional`、`career`，第一個是主站。
 - `roles`：`student`、`workplace`、`marketer`、`creator`、`author`。
 
-`stations/`、`roles/`、`creators/`、`ARTICLES.md`、`VIDEOS.md`、`PRODUCTS.md`、`CREATORS.md`、`zh-CN/` 都是產生檔，不要手改。
+`stations/`、`roles/`、`creators/`、`ARTICLES.md`、`VIDEOS.md`、`PRODUCTS.md`、`BOOKS.md`、`CREATORS.md`、`zh-CN/` 都是產生檔，不要手改；`en/`、`ja/` 除了 CONTRIBUTING、JOIN、MAINTAINER 三份手寫譯文，其餘也是產生檔。
+
+## 多語版本
+
+- **简体中文**：由繁中以 OpenCC 自動轉換，不必另外翻譯。
+- **English、日本語**：譯文在 `i18n/curated.<lang>.json`（站、身分、作者、書）與 `i18n/resources.<lang>.json`（以資源 id 對應，含 title 與 takeaway），README 範本在 `i18n/README.<lang>.md`。新增資源後補上英日譯文；缺譯文時 build 只警告，先以中文代替。vista.tw 文章的英日標題沿用官網譯文，連結自動改成 `/en/blog/`、`/ja/blog/`。
 
 ## 用字
 

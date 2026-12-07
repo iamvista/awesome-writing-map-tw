@@ -33,4 +33,4 @@
 
 ---
 
-← [06｜与 AI 一起写](06-ai.md)｜[回到总览](../README.md)｜[08｜专业与学术写作](08-professional.md) →
+← [06｜与 AI 一起写](06-ai.md) ｜ [回到总览](../README.md) ｜ [08｜专业与学术写作](08-professional.md) →

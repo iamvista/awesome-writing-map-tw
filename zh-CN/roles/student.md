@@ -40,7 +40,7 @@
 - ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把脑中网状想法转成读者走得完的线性文章。
 - [如何写一篇让人有感的读书心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：写读书心得时，与书对话并写出个人观点。
-- [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1)（2022）：用回音法仿写学习对象，练出自己的文章。
+- [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿写学习对象，练出自己的文章。
 
 看这一站的全部资源：[第 04 站｜修改与用字](../stations/04-editing.md)
 

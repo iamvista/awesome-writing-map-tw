@@ -18,14 +18,14 @@
 
 - ⭐ [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator)（2026）：故事有結構，學會它就能把經驗說得動人。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
-- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
+- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
 - ⭐ [品牌故事怎麼寫？4 大原則、5 個步驟與感人範例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原則與五步驟，寫出真實動人的品牌故事。
 - [說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術](https://www.vista.tw/blog/precise-expression-3-minute-note-taking)（2026）：用筆記術把想法整理成別人一聽就懂的一句話。
 - [與其逼自己想點子，不如先寫一篇來自未來的新聞稿](https://www.vista.tw/blog/future-press-release-tool)（2026）：先寫一篇來自未來的新聞稿，逼自己想清楚目標。
 - [與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：學會說好故事，比雕琢文筆更能讓人買單。
 - [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把報表數據講成商業故事，說服決策者。
 - [食品行銷，善用 AI 說故事](https://www.vista.tw/blog/food-marketing-make-good-use-of)（2025）：用 AI 協助食品品牌發想並寫出行銷故事。
-- [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone-1)（2025）：用說故事強化認知，嘗試更多元的寫作型態。
+- [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用說故事強化認知，嘗試更多元的寫作型態。
 - [食記該怎麼寫才能引人入勝](https://www.vista.tw/blog/how-to-write-food-notes-to)（2024）：寫食記先想受眾，再用細節讓人想按圖索驥。
 - [探索文字的力量：讓你的故事感動全世界](https://www.vista.tw/blog/discover-the-power-of-words-let)（2024）：示範社群故事文案的寫作要點。
 - [筆尖下的奇幻旅程：如何寫出生動的旅遊心得](https://www.vista.tw/blog/a-fantastic-journey-at-the-tip)（2024）：用生動細節寫出讓人想出發的旅遊心得。
@@ -63,12 +63,12 @@
 
 ## 付費延伸：書與課程（3）
 
-以下是需要付費的書與課程，列出來方便想深入的讀者找到，**作者都會清楚標示**，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
+以下是需要付費的書與課程，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
 - [慢讀秒懂數位好文案](https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map)（書，大寫出版，2026）｜Vista Cheng（鄭緯筌）：文案力＝表達力 × 說服力 × 感動力，三版加入 AI 寫作一章。這一站對應第 4 章〈表達力：文案如何協助行銷〉、第 6 章〈感動力：用故事拉攏顧客與你同一國〉
 - [內容感動行銷](https://www.books.com.tw/products/0010838761)（書，方言文化，2019）｜Vista Cheng（鄭緯筌）：用 FAB 法則與說故事，寫出讓人有感的內容行銷
-- [內容力：打造品牌的超能力（Hahow）](https://hahow.in/cr/content-power)（課程）｜Vista Cheng（鄭緯筌）：建立內容產製邏輯，寫出通順又吸睛的文章
+- [內容力：打造品牌的超能力（Hahow）](https://hahow.in/courses/5a32a1c6a99031007d977e9d)（課程）｜Vista Cheng（鄭緯筌）：建立內容產製邏輯，寫出通順又吸睛的文章
 
 ---
 
-← [01｜找題材與觀點](01-ideas.md)｜[回到總覽](../README.md)｜[03｜文案與標題](03-copywriting.md) →
+← [01｜找題材與觀點](01-ideas.md) ｜ [回到總覽](../README.md) ｜ [03｜文案與標題](03-copywriting.md) →

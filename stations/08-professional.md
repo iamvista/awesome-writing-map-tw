@@ -10,14 +10,14 @@
 
 維護者建議的順序，可以依自己的需要跳著看。
 
-1. [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)：用黃金三角搞定商務郵件與提案
+1. [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)：用黃金三角搞定商務郵件與提案
 2. [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)：年終績效自評，寫成主管看得懂的成果
 3. [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)：採訪筆記與報導寫作的基本功
 
 ## 文章（25）
 
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：養素材池塘、設定座標，練出精練短文。
-- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
+- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
 - [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
 - [用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢](https://www.vista.tw/blog/ai-disclosure-ethics)（2026）：投稿論文時，照步驟寫出 AI 使用揭露聲明。
@@ -30,7 +30,7 @@
 - [打造職場寫作力，從做筆記開始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with)（2025）：從做筆記練起，簡明記錄會議與講座重點。
 - [職場革命：運用ChatGPT打造無懈可擊的履歷](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume)（2024）：用 ChatGPT 協助釐清目標，寫出有競爭力的履歷。
 - [媒體人朱淑娟：從寫作到經營，如何成為專業型的記者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1)（2024）：了解記者如何從寫作走到經營，成為專業工作者。
-- [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity-1)（2024）：用求知心、好奇心與同理心，寫出吸睛的活動紀錄。
+- [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity)（2024）：用求知心、好奇心與同理心，寫出吸睛的活動紀錄。
 - [掌握五個基本原則，幫你寫出一篇吸睛的新聞稿](https://www.vista.tw/blog/master-five-basic-principles-to-help)（2023）：掌握五個原則，寫出媒體願意採用的新聞稿。
 - [前《康健》雜誌總編輯黃惠如談長篇文章的寫作方法](https://www.vista.tw/blog/huang-huiru-long-form-writing-method)（2023）：拆解長篇文章的寫作方法與結構安排。
 - [上班族都應該具備的「寫作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要寫作力，這是職場溝通的核心能力。
@@ -71,7 +71,7 @@
 
 ## 付費延伸：書與課程（3）
 
-以下是需要付費的書與課程，列出來方便想深入的讀者找到，**作者都會清楚標示**，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
+以下是需要付費的書與課程，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
 - [文案力就是你的鈔能力](https://vista.im/copywriting-book)（書，布克文化，2022）｜Vista Cheng（鄭緯筌）：從破除寫作盲點到 FABE、行動呼籲與標題，職場文案一本入門。這一站對應第 8 章〈寫出引人入勝公司簡介，建立和客戶的強大接觸點〉
 - [Vista的職場寫作力](https://course.vista.tw/courses/biz-writing)（課程）｜Vista Cheng（鄭緯筌）：寫好商務郵件與提案企畫的職場寫作課
@@ -79,4 +79,4 @@
 
 ---
 
-← [07｜出書與作者經營](07-book.md)｜[回到總覽](../README.md)｜[09｜以寫作為業](09-career.md) →
+← [07｜出書與作者經營](07-book.md) ｜ [回到總覽](../README.md) ｜ [09｜以寫作為業](09-career.md) →

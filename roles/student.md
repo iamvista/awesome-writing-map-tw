@@ -40,7 +40,7 @@
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - [如何寫一篇讓人有感的讀書心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：寫讀書心得時，與書對話並寫出個人觀點。
-- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1)（2022）：用回音法仿寫學習對象，練出自己的文章。
+- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿寫學習對象，練出自己的文章。
 
 看這一站的全部資源：[第 04 站｜修改與用字](../stations/04-editing.md)
 

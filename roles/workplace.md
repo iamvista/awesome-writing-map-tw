@@ -13,7 +13,7 @@
 - ⭐ [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator)（2026）：故事有結構，學會它就能把經驗說得動人。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
-- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
+- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
 - [說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術](https://www.vista.tw/blog/precise-expression-3-minute-note-taking)（2026）：用筆記術把想法整理成別人一聽就懂的一句話。
 - [與其逼自己想點子，不如先寫一篇來自未來的新聞稿](https://www.vista.tw/blog/future-press-release-tool)（2026）：先寫一篇來自未來的新聞稿，逼自己想清楚目標。
 - [與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：學會說好故事，比雕琢文筆更能讓人買單。
@@ -31,7 +31,7 @@
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：養素材池塘、設定座標，練出精練短文。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用標點符號，強化文案的節奏與說服力。
-- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
+- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
 - [強化標點符號，讓您的文章讀起來更鏗鏘有力](https://www.vista.tw/blog/enhance-punctuation-to-make-your-article)（2024）：換用不同標點，讓文章讀起來更有力。
 
 看這一站的全部資源：[第 04 站｜修改與用字](../stations/04-editing.md)
@@ -41,7 +41,7 @@
 報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。
 
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：養素材池塘、設定座標，練出精練短文。
-- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
+- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
 - [年終績效自評怎麼寫？寫成主管念得出口的那一句](https://www.youtube.com/watch?v=l8TDP1Sudhk)（自製節目・Vista Cheng，2026）：年終績效自評寫成主管念得出口的句子，先盤點全年紀錄
 - [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
 - [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把報表數據講成商業故事，說服決策者。

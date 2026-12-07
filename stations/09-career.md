@@ -23,9 +23,9 @@
 - [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets)（2024）：拆解 Ben Thompson 如何靠寫作與訂閱經營事業。
 - [透過寫作，增加你的運氣面積](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的觀點，看寫作如何增加被機會找到的機率。
 - [媒體人朱淑娟：從寫作到經營，如何成為專業型的記者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1)（2024）：了解記者如何從寫作走到經營，成為專業工作者。
-- [經營企業自媒體，從化身「成長編輯」開始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1)（2022）：了解成長編輯的角色，用編輯思維經營企業自媒體。
+- [經營企業自媒體，從化身「成長編輯」開始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming)（2022）：了解成長編輯的角色，用編輯思維經營企業自媒體。
 - [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的書當名片，建立對外的專業身分。
-- [《波莉的斜槓路》Podcast專訪：Vista的寫作職人路](https://www.vista.tw/blog/pollys-slash-path-podcast-interview-vistas)（2021）：了解寫作職人的轉型路徑與接案經驗。
+- [《波莉的斜槓路》Podcast專訪：Vista的寫作職人路](https://www.vista.tw/blog/paulie-slash-path-podcast-interview)（2021）：了解寫作職人的轉型路徑與接案經驗。
 - [Medium使用者隨意聚：訂閱制是販賣未來的產品，想靠寫作賺錢首重紀律](https://www.vista.tw/blog/medium-users-gather-at-will-subscription)（2017）：了解訂閱制如何讓寫作者靠長期紀律獲利。
 - [內容變現：淺談部落格寫作的商業模式與心態](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)（2017）：了解部落格寫作的商業模式與心態。
 
@@ -38,4 +38,4 @@
 
 ---
 
-← [08｜專業與學術寫作](08-professional.md)｜[回到總覽](../README.md)
+← [08｜專業與學術寫作](08-professional.md) ｜ [回到總覽](../README.md)

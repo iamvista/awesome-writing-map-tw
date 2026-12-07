@@ -21,7 +21,7 @@
 - ⭐ [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability)（2026）：先练好文案力，再让 ChatGPT 成为你的助手。
 - ⭐ [善用标点符号，强化销售宣传](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用标点符号，强化文案的节奏与说服力。
 - ⭐ [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing)（2023）：用 FAB 销售法则，写出第一份像样的商品文案。
-- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)（2023）：用黄金三角法则，写好商务邮件与提案企画。
+- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黄金三角法则，写好商务邮件与提案企画。
 - ⭐ [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原则与五步骤，写出真实动人的品牌故事。
 - [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：学会说好故事，比雕琢文笔更能让人买单。
 - [四步骤玩转文案魔法](https://www.vista.tw/blog/four-steps-copywriting-magic)（2026）：用可复制的四步骤写文案，而不是靠作文式发挥。
@@ -38,8 +38,8 @@
 - [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把开场白当成邀请函，用它抓住读者。
 - [告别「起承转合」，善用四个逻辑写出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference)（2022）：告别起承转合，用四种逻辑写商品文案。
 - [写出有感标题，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch)（2022）：写出有感标题，抓住读者眼球。
-- [活用标题元素，写出让人过目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements-1)（2022）：活用标题元素，写出让人过目不忘的标题。
-- [掌握五个步骤，写出超好卖的文案](https://www.vista.tw/blog/master-the-five-steps-to-write-1)（2022）：从顾客需求出发，用五个步骤写出好卖的文案。
+- [活用标题元素，写出让人过目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements)（2022）：活用标题元素，写出让人过目不忘的标题。
+- [掌握五个步骤，写出超好卖的文案](https://www.vista.tw/blog/master-the-five-steps-to-write)（2022）：从顾客需求出发，用五个步骤写出好卖的文案。
 - [《维斯塔茧居日记》：写好文案的五个诀窍](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for)（2021）：用五个诀窍，让文案更吸睛。
 - [「关于我们」该怎么写？从好好说个品牌故事开始](https://www.vista.tw/blog/how-to-write-about-us-start)（2020）：用品牌故事写好关于我们页面。
 - [行销靠故事，卖什么都狂销](https://www.vista.tw/blog/marketing-with-stories-sells-anything)（2019）：用故事行销，让消费者因共鸣而购买。
@@ -99,7 +99,7 @@
 
 ## 付费延伸：书与课程（4）
 
-以下是需要付费的书与课程，列出来方便想深入的读者找到，**作者都会清楚标示**，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
+以下是需要付费的书与课程，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
 - [慢读秒懂数位好文案](https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map)（书，大写出版，2026）｜Vista Cheng（郑纬筌）：文案力＝表达力 × 说服力 × 感动力，三版加入 AI 写作一章。这一站对应第 1 章〈揭开文案的神秘面纱〉、第 2 章〈何谓文案力〉、第 3 章〈奠定文案力的利基〉、第 4 章〈表达力：文案如何协助行销〉、第 5 章〈说服力：用利益收买顾客的心〉、第 8 章〈不同类型的文案怎么写〉
 - [1 分钟惊艳 ChatGPT 爆款文案写作圣经](https://vista.im/chatgpt-book)（书，布克文化，2023）｜Vista Cheng（郑纬筌）：用 ChatGPT 起草销售文案，再补上自己的观点与风格
@@ -108,4 +108,4 @@
 
 ---
 
-← [02｜结构与说故事](02-structure.md)｜[回到总览](../README.md)｜[04｜修改与用字](04-editing.md) →
+← [02｜结构与说故事](02-structure.md) ｜ [回到总览](../README.md) ｜ [04｜修改与用字](04-editing.md) →

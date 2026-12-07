@@ -17,7 +17,7 @@
 
 | 名稱 | 作者 | 站別 | 一句話 |
 |---|---|---|---|
-| [內容力：打造品牌的超能力（Hahow）](https://hahow.in/cr/content-power)（課程） | Vista Cheng（鄭緯筌） | [05](stations/05-content.md)、[02](stations/02-structure.md) | 建立內容產製邏輯，寫出通順又吸睛的文章 |
+| [內容力：打造品牌的超能力（Hahow）](https://hahow.in/courses/5a32a1c6a99031007d977e9d)（課程） | Vista Cheng（鄭緯筌） | [05](stations/05-content.md)、[02](stations/02-structure.md) | 建立內容產製邏輯，寫出通順又吸睛的文章 |
 | [Vista的職場寫作力](https://course.vista.tw/courses/biz-writing)（課程） | Vista Cheng（鄭緯筌） | [08](stations/08-professional.md) | 寫好商務郵件與提案企畫的職場寫作課 |
 | [給職場人士的第一堂靈感搜集課](https://course.vista.tw/courses/get-the-inspiration)（課程） | Vista Cheng（鄭緯筌） | [01](stations/01-ideas.md) | 建立靈感搜集習慣，找出寫作與行銷的題材 |
 | [AI文案寫作課：職場人士的AI寫作策略必修課（ETtoday）](https://etstar.ettoday.net/courses/k3)（課程） | Vista Cheng（鄭緯筌） | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) | 職場人士用 ChatGPT 寫文案的策略與實作 |

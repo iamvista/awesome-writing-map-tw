@@ -76,7 +76,7 @@
 | [把握五個方向，寫出吸引人的商品文案](https://www.vista.tw/blog/grasp-the-five-directions-and-write) | [03](stations/03-copywriting.md) |
 | [如何提升寫作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills) | [00](stations/00-start.md) |
 | [如何寫好一篇專欄？](https://www.vista.tw/blog/how-to-write-a-good-column) | [05](stations/05-content.md)、[08](stations/08-professional.md) |
-| [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone-1) | [02](stations/02-structure.md)、[00](stations/00-start.md) |
+| [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone) | [02](stations/02-structure.md)、[00](stations/00-start.md) |
 | [「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write) | [03](stations/03-copywriting.md)、[01](stations/01-ideas.md) |
 | [認識文案：從形式、屬性與使用時機談起](https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes) | [03](stations/03-copywriting.md)、[05](stations/05-content.md) |
 | [巧妙運用「槓桿」來寫作](https://www.vista.tw/blog/use-leverage-skillfully-to-write) | [00](stations/00-start.md) |
@@ -122,7 +122,7 @@
 | ⭐ [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1) | [04](stations/04-editing.md)、[03](stations/03-copywriting.md) |
 | [強化標點符號，讓您的文章讀起來更鏗鏘有力](https://www.vista.tw/blog/enhance-punctuation-to-make-your-article) | [04](stations/04-editing.md) |
 | [撰寫社群貼文，別忘了情感連結與品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget) | [05](stations/05-content.md)、[03](stations/03-copywriting.md) |
-| [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity-1) | [05](stations/05-content.md)、[08](stations/08-professional.md) |
+| [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity) | [05](stations/05-content.md)、[08](stations/08-professional.md) |
 
 ## 2023（13）
 
@@ -138,7 +138,7 @@
 | [如何營造個人的寫作風格](https://www.vista.tw/blog/how-to-create-a-personal-writing) | [04](stations/04-editing.md)、[00](stations/00-start.md) |
 | ⭐ [文案寫作的第一課：活用FAB銷售法則](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing) | [03](stations/03-copywriting.md) |
 | [內容創作，從思考、觀摩與大量練習開始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation) | [00](stations/00-start.md) |
-| ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1) | [08](stations/08-professional.md)、[03](stations/03-copywriting.md) |
+| ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use) | [08](stations/08-professional.md)、[03](stations/03-copywriting.md) |
 | [想學好寫作？請小心避免這三個盲點](https://www.vista.tw/blog/want-to-learn-to-write-well-1) | [00](stations/00-start.md) |
 | [如何建立有效的寫作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing) | [00](stations/00-start.md)、[05](stations/05-content.md) |
 
@@ -153,18 +153,18 @@
 | [告別「起承轉合」，善用四個邏輯寫出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
 | [寫出有感標題，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch) | [03](stations/03-copywriting.md) |
 | [上班族都應該具備的「寫作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker) | [08](stations/08-professional.md)、[00](stations/00-start.md) |
-| [活用標題元素，寫出讓人過目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements-1) | [03](stations/03-copywriting.md) |
-| ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1) | [04](stations/04-editing.md)、[02](stations/02-structure.md) |
-| [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1) | [00](stations/00-start.md)、[04](stations/04-editing.md) |
+| [活用標題元素，寫出讓人過目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements) | [03](stations/03-copywriting.md) |
+| ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling) | [04](stations/04-editing.md)、[02](stations/02-structure.md) |
+| [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help) | [00](stations/00-start.md)、[04](stations/04-editing.md) |
 | [給新手的部落格經營指南](https://www.vista.tw/blog/a-guide-to-running-a-blog) | [05](stations/05-content.md) |
 | ⭐ [品牌故事怎麼寫？4 大原則、5 個步驟與感人範例](https://www.vista.tw/blog/how-to-write-a-brand-story) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
 | [用故事包裝事實吸引消費者：向 BBC 專業故事團隊學內容行銷](https://www.vista.tw/blog/use-stories-to-package-facts-to) | [02](stations/02-structure.md)、[05](stations/05-content.md) |
 | [你會組織靈感嗎？Vista教你打造靈感資料庫](https://www.vista.tw/blog/can-you-organize-inspiration-vista-teaches) | [01](stations/01-ideas.md) |
 | [如何從零開始做SEO](https://www.vista.tw/blog/how-to-do-seo-from-scratch) | [05](stations/05-content.md) |
-| [掌握五個步驟，寫出超好賣的文案](https://www.vista.tw/blog/master-the-five-steps-to-write-1) | [03](stations/03-copywriting.md) |
-| [經營企業自媒體，從化身「成長編輯」開始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1) | [05](stations/05-content.md)、[09](stations/09-career.md) |
+| [掌握五個步驟，寫出超好賣的文案](https://www.vista.tw/blog/master-the-five-steps-to-write) | [03](stations/03-copywriting.md) |
+| [經營企業自媒體，從化身「成長編輯」開始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming) | [05](stations/05-content.md)、[09](stations/09-career.md) |
 | [善用Podcast助攻，鎖定目標受眾說一個好故事](https://www.vista.tw/blog/make-good-use-of-podcasts-to) | [02](stations/02-structure.md)、[05](stations/05-content.md) |
-| [想寫出精彩的社群貼文？請先制定社群媒體的內容策略](https://www.vista.tw/blog/want-to-write-great-social-posts-1) | [05](stations/05-content.md) |
+| [想寫出精彩的社群貼文？請先制定社群媒體的內容策略](https://www.vista.tw/blog/want-to-write-great-social-posts) | [05](stations/05-content.md) |
 | [內容創作的第一堂課：先求有再求好，勇於輸出與分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation) | [00](stations/00-start.md)、[05](stations/05-content.md) |
 | [推動內容行銷，先從打造支柱內容開始](https://www.vista.tw/blog/to-promote-content-marketing-start-by) | [05](stations/05-content.md) |
 
@@ -173,7 +173,7 @@
 | 文章 | 站別 |
 |---|---|
 | [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use) | [07](stations/07-book.md)、[09](stations/09-career.md) |
-| [《波莉的斜槓路》Podcast專訪：Vista的寫作職人路](https://www.vista.tw/blog/pollys-slash-path-podcast-interview-vistas) | [09](stations/09-career.md) |
+| [《波莉的斜槓路》Podcast專訪：Vista的寫作職人路](https://www.vista.tw/blog/paulie-slash-path-podcast-interview) | [09](stations/09-career.md) |
 | [真理大學台文系「報導文學」授課：如何練就採訪報導好本領？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department) | [08](stations/08-professional.md)、[02](stations/02-structure.md) |
 | [《維斯塔繭居日記》：為何要發行電子報](https://www.vista.tw/blog/vista-cocoon-diary-why-publish-an) | [05](stations/05-content.md) |
 | [《維斯塔繭居日記》：寫好文案的五個訣竅](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for) | [03](stations/03-copywriting.md) |

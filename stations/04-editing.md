@@ -11,7 +11,7 @@
 維護者建議的順序，可以依自己的需要跳著看。
 
 1. [寫作的兩個地基：對象感與畫面感，讓你的文字穿過螢幕、住進讀者腦海](https://www.vista.tw/blog/writing-sense-of-audience-and-imagery)：修改前先確認兩個地基：對象感與畫面感
-2. [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)：用具體細節取代空泛的形容
+2. [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)：用具體細節取代空泛的形容
 3. [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)：最後檢查標點，讓句子讀起來有節奏
 
 ## 文章（18）
@@ -22,7 +22,7 @@
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：養素材池塘、設定座標，練出精練短文。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用標點符號，強化文案的節奏與說服力。
-- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
+- ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
 - [當 AI 感文章滿天飛：你不是寫得不夠好，而是太容易被替代](https://www.vista.tw/blog/ai-feeling-content-irreplaceable)（2026）：認出 AI 感文章的成因，用工作流寫出辨識度。
 - [當 AI 成為我的編輯：一位創作者如何用 AI 找回被擱置多年的內容計畫](https://www.vista.tw/blog/ai-as-my-editor)（2026）：請 AI 擔任編輯，整理並復活擱置多年的舊稿。
 - [營造生動的寫作場景，從精心鋪陳細節開始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：鋪陳場景與細節，讓文字有畫面。
@@ -30,7 +30,7 @@
 - [掌握寫作的細節，從雕琢顆粒感與層次感開始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用細節的顆粒感與層次感，讓文字更立體。
 - [強化標點符號，讓您的文章讀起來更鏗鏘有力](https://www.vista.tw/blog/enhance-punctuation-to-make-your-article)（2024）：換用不同標點，讓文章讀起來更有力。
 - [如何營造個人的寫作風格](https://www.vista.tw/blog/how-to-create-a-personal-writing)（2023）：透過多看、多聽、多想，營造自己的寫作風格。
-- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1)（2022）：用回音法仿寫學習對象，練出自己的文章。
+- [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿寫學習對象，練出自己的文章。
 - [SEO入門技巧：從優化標題和調整文字排版開始](https://www.vista.tw/blog/seo-tips-start-with-optimizing-titles)（2021）：從優化標題與調整排版開始做 SEO。
 - [增進描寫的技巧：師法吉本芭娜娜，在讀者腦海中創造空間感](https://www.vista.tw/blog/improving-description-skills-learn-from-banana)（2019）：學習在讀者腦海中營造空間感的描寫技巧。
 - [為您的寫作增添風味，從運用譬喻、掌握細節開始](https://www.vista.tw/blog/add-flavor-to-your-writing-starting)（2019）：運用譬喻與細節，為寫作增添風味。
@@ -51,4 +51,4 @@
 
 ---
 
-← [03｜文案與標題](03-copywriting.md)｜[回到總覽](../README.md)｜[05｜內容與社群寫作](05-content.md) →
+← [03｜文案與標題](03-copywriting.md) ｜ [回到總覽](../README.md) ｜ [05｜內容與社群寫作](05-content.md) →

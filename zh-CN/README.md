@@ -4,7 +4,7 @@
 [![语言：繁体中文](https://img.shields.io/badge/语言-繁体中文-blue.svg)](README.md)
 
 <!-- BEGIN:lang -->
-[繁體中文](../README.md)｜**简体中文**
+[繁體中文](../README.md)｜**简体中文**｜[English](../en/README.md)｜[日本語](../ja/README.md)
 <!-- END:lang -->
 
 把散落在部落格、书、课程与访谈影片里的写作教学，照「你现在卡在哪一步」排成十站写作路线。每一项都附上一句话重点，看之前先知道**它能帮你解决什么写作问题**。

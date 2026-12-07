@@ -21,7 +21,7 @@
 - ⭐ [文案力就是你的「鈔能力」：在把 ChatGPT 變神隊友之前，你得先讓自己變強](https://www.vista.tw/blog/copywriting-is-your-cashability)（2026）：先練好文案力，再讓 ChatGPT 成為你的助手。
 - ⭐ [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用標點符號，強化文案的節奏與說服力。
 - ⭐ [文案寫作的第一課：活用FAB銷售法則](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing)（2023）：用 FAB 銷售法則，寫出第一份像樣的商品文案。
-- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
+- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
 - ⭐ [品牌故事怎麼寫？4 大原則、5 個步驟與感人範例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原則與五步驟，寫出真實動人的品牌故事。
 - [與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：學會說好故事，比雕琢文筆更能讓人買單。
 - [四步驟玩轉文案魔法](https://www.vista.tw/blog/four-steps-copywriting-magic)（2026）：用可複製的四步驟寫文案，而不是靠作文式發揮。
@@ -38,8 +38,8 @@
 - [如何寫出一個精彩的開場白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把開場白當成邀請函，用它抓住讀者。
 - [告別「起承轉合」，善用四個邏輯寫出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference)（2022）：告別起承轉合，用四種邏輯寫商品文案。
 - [寫出有感標題，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch)（2022）：寫出有感標題，抓住讀者眼球。
-- [活用標題元素，寫出讓人過目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements-1)（2022）：活用標題元素，寫出讓人過目不忘的標題。
-- [掌握五個步驟，寫出超好賣的文案](https://www.vista.tw/blog/master-the-five-steps-to-write-1)（2022）：從顧客需求出發，用五個步驟寫出好賣的文案。
+- [活用標題元素，寫出讓人過目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements)（2022）：活用標題元素，寫出讓人過目不忘的標題。
+- [掌握五個步驟，寫出超好賣的文案](https://www.vista.tw/blog/master-the-five-steps-to-write)（2022）：從顧客需求出發，用五個步驟寫出好賣的文案。
 - [《維斯塔繭居日記》：寫好文案的五個訣竅](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for)（2021）：用五個訣竅，讓文案更吸睛。
 - [「關於我們」該怎麼寫？從好好說個品牌故事開始](https://www.vista.tw/blog/how-to-write-about-us-start)（2020）：用品牌故事寫好關於我們頁面。
 - [行銷靠故事，賣什麼都狂銷](https://www.vista.tw/blog/marketing-with-stories-sells-anything)（2019）：用故事行銷，讓消費者因共鳴而購買。
@@ -99,7 +99,7 @@
 
 ## 付費延伸：書與課程（4）
 
-以下是需要付費的書與課程，列出來方便想深入的讀者找到，**作者都會清楚標示**，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
+以下是需要付費的書與課程，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
 - [慢讀秒懂數位好文案](https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map)（書，大寫出版，2026）｜Vista Cheng（鄭緯筌）：文案力＝表達力 × 說服力 × 感動力，三版加入 AI 寫作一章。這一站對應第 1 章〈揭開文案的神祕面紗〉、第 2 章〈何謂文案力〉、第 3 章〈奠定文案力的利基〉、第 4 章〈表達力：文案如何協助行銷〉、第 5 章〈說服力：用利益收買顧客的心〉、第 8 章〈不同類型的文案怎麼寫〉
 - [1 分鐘驚豔 ChatGPT 爆款文案寫作聖經](https://vista.im/chatgpt-book)（書，布克文化，2023）｜Vista Cheng（鄭緯筌）：用 ChatGPT 起草銷售文案，再補上自己的觀點與風格
@@ -108,4 +108,4 @@
 
 ---
 
-← [02｜結構與說故事](02-structure.md)｜[回到總覽](../README.md)｜[04｜修改與用字](04-editing.md) →
+← [02｜結構與說故事](02-structure.md) ｜ [回到總覽](../README.md) ｜ [04｜修改與用字](04-editing.md) →
