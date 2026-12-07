@@ -40,7 +40,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Do you forget ideas once you hear them? I turned writing discipline into two free tools you can use today](https://www.vista.tw/en/blog/writing-discipline-tools) (2026): Two free tools that turn writing discipline into a daily practice.
 - [The writing is ugly, but it is precious: the truth of writing is hidden in those erased ink stains](https://www.vista.tw/en/blog/imperfect-writing-is-precious) (2026): Accept rough drafts and build writing strength through crossing out and rewriting.
 - [Say goodbye to tool anxiety: why a writer chooses Ulysses to return to simple writing](https://www.vista.tw/en/blog/why-i-choose-ulysses-writing-app) (2026): Drop tool anxiety and write in a simple environment.
-- [Vista電子報 No.102：告別工具焦慮，我選擇了大道至簡的寫作方式](https://iamvista.substack.com/p/vista-no102) (2026): 選用讓你忘記工具存在的寫作方式。
+- [Vista Newsletter No.102: Farewell to Tool Anxiety: I Chose the Simplest Way to Write](https://iamvista.substack.com/p/vista-no102) (2026): Choose a way of writing that makes you forget the tool exists.
 - [Let ChatGPT be your writing coach! Five steps to start creative inspiration](https://www.vista.tw/en/blog/chatgpt-writing-coach) (2026): Five steps to have ChatGPT coach your writing and spark ideas.
 - [How to improve writing skills?](https://www.vista.tw/en/blog/how-to-improve-writing-skills) (2025): Aim for clear expression first, then practice step by step.
 - [Step out of your comfort zone and challenge more diverse writing styles and styles](https://www.vista.tw/en/blog/step-out-of-your-comfort-zone) (2025): Use storytelling to deepen understanding and try more kinds of writing.
@@ -61,11 +61,11 @@ The maintainer's suggested order. Skip around as you need.
 - [Content creation starts with thinking, observation and lots of practice](https://www.vista.tw/en/blog/content-creation-starts-with-thinking-observation) (2023): Content creation starts with thinking, studying others and plenty of practice.
 - [Want to learn to write well? Be careful to avoid these three blind spots](https://www.vista.tw/en/blog/want-to-learn-to-write-well-1) (2023): Avoid three common blind spots so you don't waste effort learning to write.
 - [How to create an effective writing process](https://www.vista.tw/en/blog/how-to-create-an-effective-writing) (2023): Build an effective writing process that conveys feelings and scenes to readers.
-- [Vista電子報 No.9：現在是學習寫作最好的時機](https://iamvista.substack.com/p/vista-no9) (2022): 現在就是學寫作的好時機，練習不會騙人。
+- [Vista Newsletter No.9: Now Is the Best Time to Learn Writing](https://iamvista.substack.com/p/vista-no9) (2022): Now is a good time to learn writing, and practice never lies.
 - [Do you need to create an outline before writing?](https://www.vista.tw/en/blog/do-you-need-to-make-an) (2022): An outline sets direction; don't get stuck on its format.
-- [Vista電子報 No.8：善用文字的力量，讓夢想展翅高飛](https://iamvista.substack.com/p/vista-no8) (2022): 用文字連結各地讀者，讓夢想有出口。
-- [Vista電子報 No.7：寫作，其實沒有那麼困難](https://iamvista.substack.com/p/vista-no7) (2022): 寫作沒那麼難，從現在培養文案力開始。
-- [Vista電子報 No.6：踏上你的寫作新旅程](https://iamvista.substack.com/p/vista-no6) (2022): 後疫情時代，用文字表達觀點的寫作起步提醒。
+- [Vista Newsletter No.8: Use the Power of Words to Let Your Dreams Take Flight](https://iamvista.substack.com/p/vista-no8) (2022): Connect with readers everywhere through words and give your dreams an outlet.
+- [Vista Newsletter No.7: Writing Isn't That Hard](https://iamvista.substack.com/p/vista-no7) (2022): Writing isn't that hard; start building your copywriting skills now.
+- [Vista Newsletter No.6: Start Your New Writing Journey](https://iamvista.substack.com/p/vista-no6) (2022): A post-pandemic reminder for getting started with writing and sharing your views in words.
 - ["Writing skills" that every office worker should possess](https://www.vista.tw/en/blog/writing-skills-that-every-office-worker) (2022): Office workers need writing skills; they are the core of workplace communication.
 - [Use the "echo method" to help you write wonderful articles](https://www.vista.tw/en/blog/use-the-echo-method-to-help) (2022): Use the "echo method" to imitate a model and develop your own articles.
 - [The first lesson in content creation: seek something before seeking excellence, and have the courage to output and share](https://www.vista.tw/en/blog/the-first-lesson-in-content-creation) (2022): Get it done before getting it good; dare to publish and share.
@@ -83,8 +83,8 @@ The maintainer's suggested order. Skip around as you need.
 - [Reader Book Club Feature: Interview on "Copywriting Is Your Cash Superpower" with Writing Coach Vista](https://www.youtube.com/watch?v=-j1IoxQ7BsI) (Interview · 閱讀人 鄭俊德, 2022): On Copywriting Is Your Cash Superpower and breaking through writing blocks.
 - [Vista's Little Voice EP.95: Rewriting Your Life Through Writing, feat. Liu Cangshuo, Author of "Seven-Minute Writing for an Abundant Mind"](https://www.youtube.com/watch?v=d6JYLw4U-xA) (Podcast · Vista Cheng, 2022): How writing helps you know yourself, from the book Seven-Minute Writing for an Abundant Mind.
 - [Learn Writing with Vista: Four Simple Mindsets to Share](https://www.youtube.com/watch?v=9BUvqt5WHTY) (Own channel · Vista Cheng, 2022): Avoid three writing blind spots and start with four simple mindsets.
-- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5) (Podcast · Vista的小聲音, 2022): 少女凱倫談精進寫作技巧，以書寫展現個人品牌。
-- [《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z) (Podcast · Vista的小聲音, 2022): Lily 老師分享如何協助小朋友學好作文。
+- [Vista's Little Voice EP.90 How to Show Your Strength Through Writing feat. Shaonü Kailun, author of Write a Viral 1,000-Word Piece in 15 Minutes](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5) (Podcast · Vista的小聲音, 2022): Shaonü Kailun on sharpening writing skills and showing your personal brand through writing.
+- [Vista's Little Voice EP.81 How Kids Can Learn to Write Compositions Well feat. Teacher Lily, founder of Like Creative Writing Classroom](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z) (Podcast · Vista的小聲音, 2022): Teacher Lily on how to help kids get good at writing compositions.
 - [Vista's Little Voice EP.16: How to Build an Effective Writing Process](https://www.youtube.com/watch?v=ynm0IHhw37I) (Podcast · Vista Cheng, 2022): Before writing copy, slides or plans, get clear on purpose and target audience.
 - [Vista's Little Voice EP.13: How to Write a Good Article Quickly](https://www.youtube.com/watch?v=H619uR5qASc) (Podcast · Vista Cheng, 2022): For those who spend hours on every article, learn to write good pieces faster.
 

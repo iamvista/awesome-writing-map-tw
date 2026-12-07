@@ -44,10 +44,10 @@
 - [ペン先に描かれた素晴らしい旅: 鮮やかな旅行体験の書き方](https://www.vista.tw/ja/blog/a-fantastic-journey-at-the-tip)（2024）：生き生きとした細部で、行ってみたくなる旅の記録を書く。
 - [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。
 - [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting)（2024）：細部の粒立ちと層で、文章に立体感を持たせる。
-- [Vista電子報 No.33：找到獨特視角，建構長文的論述能力](https://iamvista.substack.com/p/vista-no33)（2023）：黃惠如分享如何找到獨特視角，建構長文論述。
+- [Vistaニュースレター No.33：独自の視点を見つけ、長文の論述力を築く](https://iamvista.substack.com/p/vista-no33)（2023）：Huang Hui-ju が、独自の視点を見つけて長文の論述を組み立てる方法を語る。
 - [雑誌『健康』元編集長黄輝琦氏が語る長文記事の書き方](https://www.vista.tw/ja/blog/huang-huiru-long-form-writing-method)（2023）：長文記事の書き方と構成の組み立て方を分解する。
 - [ポッドキャスト「Eating History」のホスト Zhan Haoyu が、「九功格思考法」を使ってストーリーを考える方法について語ります。](https://www.vista.tw/ja/blog/eating-history-podcast-host-zhan-haoyu)（2023）：九マス思考法で、物語とコンテンツを構想する。
-- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光寫還不夠，先擬定內容策略再產出。
+- [Vistaニュースレター No.13：コンテンツ戦略を立てて、文章をもっと目立たせる](https://iamvista.substack.com/p/vista-no13)（2022）：書くだけでは足りない。先にコンテンツ戦略を立ててから作る。
 - [書く前にアウトラインを作成する必要がありますか?](https://www.vista.tw/ja/blog/do-you-need-to-make-an)（2022）：アウトラインは方向を定めるためのもので、形式にこだわらなくてよい。
 - [素晴らしい冒頭文を書くにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-write-a-great-opening)（2022）：書き出しを招待状ととらえ、読者を引きつける。
 - [「オリジナル継承・譲渡」に別れを告げ、4つのロジックを駆使して目を引く商品コピーを書く](https://www.vista.tw/ja/blog/say-goodbye-to-original-inheritance-transference)（2022）：起承転結をやめ、四つの論理で商品コピーを書く。

@@ -41,15 +41,15 @@
 - [インスピレーションはあなたを待っていません: MCP を使用してボイスノートとコンテンツ制作スキルを接続し、音声を記事に変えるための完全な方法](https://www.vista.tw/ja/blog/voicenotes-mcp-content-production-pipeline)（2026）：音声メモと AI のスキルをつなぎ、録音を記事に変える。
 - [クリエイターが本当に売っているのは言葉ではありません。Lin Yutang の「Creator's Awakening Day」を聞いてください。 実現クラス」では、3 層の実現ロジックを再調整します。](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：文章で稼ぐことを三層に分け、ビジネスモデルこそ本当のてこだと見極める。
 - [AI時代に本当に差を広げるのは問答ではなく、コンテンツ制作体制の確立である](https://www.vista.tw/ja/blog/ai-content-production-system)（2026）：コンテンツ制作の仕組みを作ることが、一問一答との差を広げる。
-- [Vista電子報 No.113：從下 Prompt 到建立系統，你的內容產製該升級了](https://iamvista.substack.com/p/vista-no113-prompt-ai)（2026）：從單次下提示升級為內容產製系統。
+- [Vistaニュースレター No.113：プロンプトを書くことからシステムづくりへ：コンテンツ制作を次の段階に](https://iamvista.substack.com/p/vista-no113-prompt-ai)（2026）：単発のプロンプトから、コンテンツ制作のシステムへ進化させる。
 - [AI パブリッシング パイプラインを設計した方法: 記事執筆を 4 時間から 40 分に短縮するための 6 つの段階](https://www.vista.tw/ja/blog/how-i-designed-ai-publish-pipeline)（2026）：記事執筆を六段階に分け、AI に工程の大半を任せる。
-- [Vista電子報 No.106：我用 AI 搭出內容生產線，讓產能直接翻倍](https://iamvista.substack.com/p/vista-no106-ai)（2026）：分享用 AI 搭出內容生產線的做法。
+- [Vistaニュースレター No.106：AI でコンテンツ制作ラインを組み、生産量を倍にした](https://iamvista.substack.com/p/vista-no106-ai)（2026）：AI でコンテンツ制作ラインを組んだ方法を共有する。
 - [AI が執筆を支援するだけでなく、調査、フォーマット、公開も支援するとき: Claude Code で構築したコンテンツ制作ライン](https://www.vista.tw/ja/blog/claude-code-content-creation-workflow)（2026）：調査から執筆、公開までをつなぎ、AI のコンテンツ制作ラインを作る。
 - [私は AI を使用してコンテンツ制作ライン全体を構築しています。1 つの記事が 6 つの出力に自動的に変換されます。](https://www.vista.tw/ja/blog/ai-content-factory-system)（2026）：一つのコンテンツを体系化し、六種類の成果物にして複数媒体へ公開する。
 - [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation)（2026）：転載と独自性を見分け、深さと本物らしさで個人の発信を立てる。
 - [Twitter から X へ: 20 年ぶりに復活、長文が信頼の通帳](https://www.vista.tw/ja/blog/twitter-to-x-long-form-writing)（2026）：長文に立ち返り、読者からの信頼を積み重ねる。
 - [パーソナルブランドを構築してみませんか？ ブログを運営することから始めることができます](https://www.vista.tw/ja/blog/do-you-want-to-build-a)（2025）：ブログ運営から始めて、個人ブランドと長期的な影響力を育てる。
-- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
+- [Vistaニュースレター No.93：好奇心を開けば、ひらめきは近づいてくる](https://iamvista.substack.com/p/vista-no93)（2025）：好奇心を開き、繰り返し使える創作ワークフローを身につける。
 - [本のプロモーションから忠実なファンのエコシステム構築まで: パット・フリンのオールラウンドファネルマーケティング](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an)（2025）：出版前の仕込みから発売後の継続的な販促まで、著者が熱心なファンの輪を築く方法を学ぶ。
 - [2025 年に学ぶべきライティング戦略: コンテンツを目立たせるにはどうすればよいですか?](https://www.vista.tw/ja/blog/must-learn-writing-strategies-in-2025-how)（2025）：最新の執筆戦略を押さえ、競争の中で際立つ内容にする。
 - [良いコラムを書くにはどうすればよいでしょうか？](https://www.vista.tw/ja/blog/how-to-write-a-good-column)（2025）：コラムの三つの基本要素を押さえ、視点のあるコラムを書く。
@@ -66,16 +66,16 @@
 - [ソーシャル投稿を書くときは、感情的なつながりとブランドの統合を忘れないでください](https://www.vista.tw/ja/blog/when-writing-social-posts-dont-forget)（2024）：SNS 投稿には感情のつながりを入れ、ブランドを自然に溶け込ませる。
 - [好奇心、好奇心、共感力を上手に活かして、目を引くスピーチ体験や出来事の記録を書きましょう](https://www.vista.tw/ja/blog/make-good-use-of-curiosity-curiosity)（2024）：探究心、好奇心、共感力で、目を引くイベントレポートを書く。
 - [話題の記事を書くための 8 つのステップをマスターする](https://www.vista.tw/ja/blog/master-eight-steps-to-help-you)（2023）：八つの手順で、話題になりうる記事を作る。
-- [Vista電子報 No.43：協助規劃發文方向，讓你的內容閃閃發光](https://iamvista.substack.com/p/vista-no43)（2023）：用內容行事曆規劃發文方向。
+- [Vistaニュースレター No.43：発信の方向性を計画して、コンテンツを輝かせる](https://iamvista.substack.com/p/vista-no43)（2023）：コンテンツカレンダーで、発信の方向性を計画する。
 - [コンテンツ カレンダー (テンプレート付き) を使用して、コンテンツ戦略の方向性を見つけます](https://www.vista.tw/ja/blog/use-the-content-calendar-with-template)（2023）：コンテンツカレンダーで投稿のリズムを計画する。テンプレート付き。
 - [目を引くプレスリリースを作成するために役立つ 5 つの基本原則をマスターする](https://www.vista.tw/ja/blog/master-five-basic-principles-to-help)（2023）：五つの原則を押さえ、メディアが使いたくなるプレスリリースを書く。
-- [Vista電子報 No.40：感動人心的品牌故事該如何寫？](https://iamvista.substack.com/p/vista-no40)（2023）：品牌故事如何寫，連結人並加深印象。
+- [Vistaニュースレター No.40：心を動かすブランドストーリーの書き方](https://iamvista.substack.com/p/vista-no40)（2023）：人とつながり、記憶に残るブランドストーリーの書き方。
 - [中国セルフメディア・ブロガー協会会長のZhong Ting氏がAIによるセルフメディア作成について語る](https://www.vista.tw/ja/blog/zhong-ting-chairman-of-china-self-media)（2023）：AI が自分メディアの制作と運営をどう変えるかを知る。
-- [Vista電子報 No.30：打造吸睛文案的內容策略](https://iamvista.substack.com/p/vista-no30)（2023）：文案設計與數位行銷講座，談吸睛文案的內容策略。
+- [Vistaニュースレター No.30：目を引くコピーのためのコンテンツ戦略](https://iamvista.substack.com/p/vista-no30)（2023）：コピー設計とデジタルマーケティングの講座から、目を引くコピーのコンテンツ戦略。
 - [メディアの視点から見たフォロワー育成の秘訣：「天霞雑誌」副主筆王宜志氏が語るオンラインコミュニティ運営について](https://www.vista.tw/ja/blog/the-secret-to-cultivating-followers-from)（2023）：ベテランのメディア人から、連載運営とファンの育て方を学び、長く読者と付き合う。
 - [効果的な執筆プロセスを作成する方法](https://www.vista.tw/ja/blog/how-to-create-an-effective-writing)（2023）：効果的な執筆の流れを作り、感じたことや情景を読者に伝える。
-- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光寫還不夠，先擬定內容策略再產出。
-- [Vista電子報 No.10：打造長青內容，讓你被全世界看見](https://iamvista.substack.com/p/vista-no10)（2022）：好內容需要時間發酵，打造長青內容的觀念。
+- [Vistaニュースレター No.13：コンテンツ戦略を立てて、文章をもっと目立たせる](https://iamvista.substack.com/p/vista-no13)（2022）：書くだけでは足りない。先にコンテンツ戦略を立ててから作る。
+- [Vistaニュースレター No.10：時間がたっても読まれるコンテンツで、世界に見つけてもらう](https://iamvista.substack.com/p/vista-no10)（2022）：良いコンテンツは熟成に時間がかかる。長く読まれる内容をつくる考え方。
 - [永続的なコンテンツを作成し、コンテンツ マーケティングの影響力を活用する](https://www.vista.tw/ja/blog/create-everlasting-content-and-leverage-content)（2022）：息の長いコンテンツを作り、記事が長く検索に見つかるようにする。
 - [初心者のためのブログ運営ガイド](https://www.vista.tw/ja/blog/a-guide-to-running-a-blog)（2022）：初心者がブログを始める前に、市場の切り分けと位置づけを整える。
 - [消費者を魅了するために事実をストーリーに盛り込む: BBC のプロのストーリーテリング チームからコンテンツ マーケティングを学びましょう](https://www.vista.tw/ja/blog/use-stories-to-package-facts-to)（2022）：BBC のストーリーチームに学び、物語で事実を包んで伝える。
@@ -106,9 +106,9 @@
 
 - [Twitter から X へ：二十年ぶりの回帰。長文こそ信頼の通帳](https://www.youtube.com/watch?v=sx64dxyuol4)（自主制作・Vista Cheng、2026）：長文は信頼を積む預金。X に戻った心得を語る。
 - [成功するコンテンツクリエイターになるには](https://www.youtube.com/watch?v=tPwjK348v3I)（自主制作・Vista Cheng、2024）：自分メディアのクリエイターが抜きん出るための、実証された考え方を共有。
-- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：弘丹分享讀書變現與維持高品質內容產出。
+- [『Vistaの小さな声』 EP.141 読書で収入を得る方法 feat. 『讀書變現的創作法則』著者 Hong Dan](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：Hong Dan が、読書を収入につなげ、質の高い発信を続ける方法を語る。
 - [個人ブランドの作り方｜オンラインキャリア講座【完全版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講演・1111人力銀行、2023）：マーケターでなくても、書くことと自分メディアで個人ブランドを育てられる。
-- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（ポッドキャスト・Vista的小聲音、2022）：少女凱倫談精進寫作技巧，以書寫展現個人品牌。
+- [『Vistaの小さな声』 EP.90 書くことで力を示す方法 feat. 『15分鐘寫出爆紅千字文』著者 Shaonü Kailun](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（ポッドキャスト・Vista的小聲音、2022）：Shaonü Kailun が、文章力を磨き、書くことで個人ブランドを示す方法を語る。
 - [ポッドキャスト『Vista的小聲音』 EP.55 コンテンツマーケティングの始め方](https://www.youtube.com/watch?v=0SMXHcT2flo)（ポッドキャスト・Vista Cheng、2022）：コンテンツマーケティングとは何か、どう始めるかを知る。
 - [ポッドキャスト『Vista的小聲音』 EP.49 声も色もあるブログの作り方](https://www.youtube.com/watch?v=l3o8AQ64OZU)（ポッドキャスト・Vista Cheng、2022）：ブログは書く力を磨き、考えを表現できる、コンテンツマーケティングの出発点。
 - [ポッドキャスト『Vista的小聲音』 EP.47 コンテンツカレンダーの作り方](https://www.youtube.com/watch?v=8lDeVlziQS0)（ポッドキャスト・Vista Cheng、2022）：コンテンツカレンダーで、制作の流れと公開チャネルを把握する。

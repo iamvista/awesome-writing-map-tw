@@ -41,8 +41,8 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Videos, interviews and talks (4)
 
-- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol) (Podcast · Vista的小聲音, 2024): 弘丹分享讀書變現與維持高品質內容產出。
-- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
+- [Vista's Little Voice EP.141 How to Make Money from Reading feat. Hong Dan, author of The Creative Rules of Turning Reading into Income](https://open.firstory.me/story/clrppbav701x601033n36hgol) (Podcast · Vista的小聲音, 2024): Hong Dan on earning from reading while keeping content quality high.
+- [Vista's Little Voice EP.137 Begin a Creative Journey with Teacher Song Yi-hui feat. Song Yi-hui, author of Put Your Soul into Every Stroke: Teacher Yi-hui's Lessons on a Creative Life](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): Song Yi-hui on creative inspiration and lessons for a writing life.
 - [High-Efficiency Life Business School New Book Interview, EP.008: "Copywriting Is Your Cash Superpower" (Author: Vista Cheng)](https://www.youtube.com/watch?v=ALQyfJkGi88) (Interview · Vista Cheng, 2022): New-book interview: which writing blocks this copywriting book tackles.
 - [Zhou Xiang's New Book Express: Content Marketing That Moves People, with Vista Cheng: Do Words Still Have Power? Does Anyone Still Read Blogs?](https://www.youtube.com/watch?v=GP7ydYUMXyQ) (Interview · 周詳, 2019): In an age of video, does anyone still read blogs? On the power of words.
 

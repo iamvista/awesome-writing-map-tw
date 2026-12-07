@@ -8,4 +8,4 @@ Every resource on the map names its author. Writing teachers and creators who wa
 
 | Author | About | Free resources |
 |---|---|---|
-| [Vista Cheng](creators/vista.md) (maintainer) | Writer and instructor, and maintainer of this map. Published his first book in 1995, is the author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷), and has run the Vista Writing Companion Program since 2019. | 310 |
+| [Vista Cheng](creators/vista.md) (maintainer) | Writer, instructor and maintainer of this map. First book published in 1995. Author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷). Running the Vista Writing Companion Program since 2019. | 310 |

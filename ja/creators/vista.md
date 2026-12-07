@@ -12,6 +12,7 @@
 - [writers.tw](https://writers.tw/)：AI 時代の中国語ライティング。AI で速くしながら自分の語り口を残す
 - [著作書目](https://www.vista.tw/books)：これまでの著作一覧
 - [電子報](https://iamvista.substack.com/)：毎週届くライティングと AI 実践のニュースレター
+- [Podcast《Vista的小聲音》](https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832)：インタビューとトークを収録した全 163 回のポッドキャスト。Spotify でも配信
 
 ## ステップ別の掲載数
 

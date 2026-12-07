@@ -41,8 +41,8 @@
 
 ## 動画・インタビュー・講演（4）
 
-- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：弘丹分享讀書變現與維持高品質內容產出。
-- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：宋怡慧談創作靈感與寫作人生課。
+- [『Vistaの小さな声』 EP.141 読書で収入を得る方法 feat. 『讀書變現的創作法則』著者 Hong Dan](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：Hong Dan が、読書を収入につなげ、質の高い発信を続ける方法を語る。
+- [『Vistaの小さな声』 EP.137 宋怡慧先生と創作の旅へ feat. 『一筆入魂：怡慧老師的創作人生課』著者 Song Yi-hui](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：Song Yi-hui が、創作のひらめきと書く人生の学びを語る。
 - [『高効率人生ビジネススクール』新刊インタビュー｜EP.008『コピー力はあなたの稼ぐ力』（著者：鄭緯筌 Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（インタビュー・Vista Cheng、2022）：新刊インタビュー：このコピーの本が解決する、書けない悩み。
 - [周詳の新刊速報：『心を動かすコンテンツマーケティング』 鄭緯筌：文字にまだ力はある？ブログはまだ読まれる？](https://www.youtube.com/watch?v=GP7ydYUMXyQ)（インタビュー・周詳、2019）：映像の時代にブログは読まれるのか。文字の力について語る。
 

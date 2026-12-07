@@ -10,6 +10,7 @@
 - [writers.tw](https://writers.tw/)：AI 时代的中文写作，用 AI 提速但保留自己的语气
 - [著作书目](https://www.vista.tw/books)：历年出版著作
 - [电子报](https://iamvista.substack.com/)：每周写作与 AI 实战分享
+- [Podcast《Vista的小声音》](https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832)：163 集访谈与分享，也可在 Spotify 收听
 
 ## 各站收录
 

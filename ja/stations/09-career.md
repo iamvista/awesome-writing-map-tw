@@ -40,7 +40,7 @@
 - [書くことで幸運の領域を拡大する](https://www.vista.tw/ja/blog/increase-your-luck-area-through-writing)（2024）：Naval の考え方から、書くことが機会に見つけてもらう確率を上げる理由を知る。
 - [ABZ プログラムを使用してライティング スキルを向上させましょう](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。
 - [メディア関係者 朱樹娟: 執筆からマネジメントまで、プロのジャーナリストになるには](https://www.vista.tw/ja/blog/media-person-zhu-shujuan-from-writing-1)（2024）：記者が書く仕事から運営へ進む道のりと、プロとしての姿勢を知る。
-- [Vista電子報 No.41：邁向獨立記者、撰稿者之路](https://iamvista.substack.com/p/vista-no41)（2023）：朱淑娟談從寫作到經營，成為獨立記者。
+- [Vistaニュースレター No.41：独立系ジャーナリスト・ライターへの道](https://iamvista.substack.com/p/vista-no41)（2023）：Zhu Shu-juan が、書くことから運営まで、独立系ジャーナリストになる道を語る。
 - [企業のセルフメディア運営は「グロースエディター」になることから始まる](https://www.vista.tw/ja/blog/managing-corporate-self-media-starts-from-becoming)（2022）：グロースエディターの役割を知り、編集の視点で企業の自分メディアを運営する。
 - [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
 - [ポッドキャスト「Polly's Slash Path」インタビュー: ビスタのライターへの道](https://www.vista.tw/ja/blog/paulie-slash-path-podcast-interview)（2021）：書き手の転身の道のりと、案件を受ける経験を知る。

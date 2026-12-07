@@ -34,7 +34,7 @@
 - [インスピレーションはボーナスですが、能力はあなたの義務です: ライティング コーチが創造的なインスピレーションを積極的に収集する 9 つのフィールドと一連のワークフロー](https://www.vista.tw/ja/blog/how-to-collect-creative-inspiration)（2026）：九つの場と四つの観察ポイントで、長く使えるアイデア帳を作る。
 - [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation)（2026）：転載と独自性を見分け、深さと本物らしさで個人の発信を立てる。
 - [インスピレーションを集めて、ChatGPT を上手に活用して始めましょう](https://www.vista.tw/ja/blog/gather-inspiration-and-start-by-making)（2025）：ChatGPT を使って、執筆のひらめきを集め、広げる。
-- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
+- [Vistaニュースレター No.93：好奇心を開けば、ひらめきは近づいてくる](https://iamvista.substack.com/p/vista-no93)（2025）：好奇心を開き、繰り返し使える創作ワークフローを身につける。
 - [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
 - [「コピーライティングの女王」リー・シンピン：誰もが目の前の美しさを理解できるように、独自の視点を書いてください](https://www.vista.tw/ja/blog/queen-of-copywriting-li-xinpin-write)（2025）：コピーの女王へのインタビューから、独自の視点の書き方を学ぶ。
 - [職場でのライティングスキルの構築はメモをとることから始まります](https://www.vista.tw/ja/blog/building-workplace-writing-skills-starts-with)（2025）：メモを取ることから、会議や講座の要点を簡潔に記録する練習を始める。
@@ -46,17 +46,17 @@
 - [ライティングスキルの向上は入出力システムの構築から始まります](https://www.vista.tw/ja/blog/improving-writing-skills-starts-with-building)（2024）：インプットとアウトプットの仕組みを作り、安定して書く力を伸ばす。
 - [水平思考による文章力の向上: 思考の冒険](https://www.vista.tw/ja/blog/improving-writing-through-lateral-thinking-a)（2024）：水平思考で思い込みを破り、新しい書き口を見つける。
 - [インスピレーションを解き放つ: 自分の執筆テーマと方向性を見つける](https://www.vista.tw/ja/blog/unlock-inspiration-find-your-writing-theme)（2024）：興味や経験から、書くテーマと方向を見つける。
-- [Vista電子報 No.39：建立靈感資料庫，讓神奇的點子信手拈來](https://iamvista.substack.com/p/vista-no39)（2023）：學習觀察與整理資訊，突破創作瓶頸。
+- [Vistaニュースレター No.39：ひらめきのデータベースをつくり、アイデアを手軽に引き出す](https://iamvista.substack.com/p/vista-no39)（2023）：観察と情報整理を学び、創作の行き詰まりを破る。
 - [ポッドキャスト「Eating History」のホスト Zhan Haoyu が、「九功格思考法」を使ってストーリーを考える方法について語ります。](https://www.vista.tw/ja/blog/eating-history-podcast-host-zhan-haoyu)（2023）：九マス思考法で、物語とコンテンツを構想する。
-- [Vista電子報 No.22：揭秘！搜集靈感的好方法](https://iamvista.substack.com/p/vista-no22)（2023）：介紹搜集寫作靈感的好方法。
-- [Vista電子報 No.16：尋找寫作的靈感，從這裡開始做起](https://iamvista.substack.com/p/vista-no16)（2022）：建立靈感資料庫，讓寫作點子信手拈來。
+- [Vistaニュースレター No.22：明かします！ひらめきを集めるいい方法](https://iamvista.substack.com/p/vista-no22)（2023）：文章のひらめきを集めるいい方法を紹介する。
+- [Vistaニュースレター No.16：書くひらめきを探すなら、ここから](https://iamvista.substack.com/p/vista-no16)（2022）：ひらめきのデータベースをつくり、書くネタを手軽に引き出す。
 - [インスピレーションを整理できますか？ Vista はインスピレーション データベースの作成方法を教えます](https://www.vista.tw/ja/blog/can-you-organize-inspiration-vista-teaches)（2022）：ひらめきを蓄えるデータベースを作り、素材をいつでも取り出せるようにする。
 - [記事をより意味のあるものにするにはどうすればよいでしょうか?利他主義を重視し、文章を通じて価値を伝える](https://www.vista.tw/ja/blog/how-to-make-the-article-more)（2018）：利他を軸に、書くことで価値を届ける。
 
 ## 動画・インタビュー・講演（4）
 
 - [ひらめきを探す不思議な旅：Vista と一緒に生成 AI ツールでひらめきを集める](https://www.youtube.com/watch?v=WHbZJXqWqa8)（自主制作・Vista Cheng、2024）：生成 AI ツールで、日常の中で消えやすいアイデアを集める方法を示す。
-- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：宋怡慧談創作靈感與寫作人生課。
+- [『Vistaの小さな声』 EP.137 宋怡慧先生と創作の旅へ feat. 『一筆入魂：怡慧老師的創作人生課』著者 Song Yi-hui](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：Song Yi-hui が、創作のひらめきと書く人生の学びを語る。
 - [ひらめきを集める六つの方法](https://www.youtube.com/watch?v=S0IbShZwBmo)（自主制作・Vista Cheng、2022）：標語コピーの観察や生活の場の散策など、六つの方法でアイデアを集める。
 - [ポッドキャスト『Vista的小聲音』 EP.14 ひらめきのデータベースの作り方](https://www.youtube.com/watch?v=ATCecQuS-Ys)（ポッドキャスト・Vista Cheng、2022）：アイデアのデータベースを作り、ひらめきに頼りすぎず安定して創作する。
 

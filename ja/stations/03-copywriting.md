@@ -39,8 +39,8 @@
 - [コピーライティングの魔法をマスターするための 4 つのステップ](https://www.vista.tw/ja/blog/four-steps-copywriting-magic)（2026）：作文式の勘に頼らず、再現できる四段階でコピーを書く。
 - [「Vista コピーライティング ヘルス チェック ツール」へようこそ](https://www.vista.tw/ja/blog/vista-copywriting-check-tool-release)（2026）：コピーのチェックツールで盲点を見つけ、成約につながる文章に整える。
 - [Hansheng Radio の「FB News」プログラムとの独占インタビュー: ライティングコーチの Vista が ChatGPT を使って魅力的なセールスコピーを書く方法を教えます](https://www.vista.tw/ja/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：執筆コーチと一緒に、ChatGPT で引き込まれるセールスコピーを書く。
-- [Vista電子報 No.85：用 AI 打造直擊人心的文案](https://iamvista.substack.com/p/vista-no85-ai)（2025）：讓 AI 成為創意夥伴，寫出直擊人心的文案。
-- [Vista電子報 No.83：你的行銷文案為何無法吸引眼球？](https://iamvista.substack.com/p/vista-no83)（2025）：行銷文案為何吸不到眼球，附百年模型搭配 AI 的用法。
+- [Vistaニュースレター No.85：AI で心に刺さるコピーをつくる](https://iamvista.substack.com/p/vista-no85-ai)（2025）：AI を創作のパートナーにして、心に刺さるコピーを書く。
+- [Vistaニュースレター No.83：あなたのマーケティングコピーはなぜ目を引かないのか？](https://iamvista.substack.com/p/vista-no83)（2025）：マーケティングコピーが目を引かない理由と、100年来のモデルを AI と組み合わせる使い方。
 - [5つの方向性を把握して魅力的な商品コピーを書く](https://www.vista.tw/ja/blog/grasp-the-five-directions-and-write)（2025）：五つの方向から、買いたくなる商品コピーを書く。
 - [「コピーライティングの女王」リー・シンピン：誰もが目の前の美しさを理解できるように、独自の視点を書いてください](https://www.vista.tw/ja/blog/queen-of-copywriting-li-xinpin-write)（2025）：コピーの女王へのインタビューから、独自の視点の書き方を学ぶ。
 - [コピーライティングを理解する: 形式、属性、使用のタイミングから始める](https://www.vista.tw/ja/blog/understanding-copywriting-starting-from-form-attributes)（2025）：コピーの形式・性質・使いどきを知る。
@@ -49,11 +49,11 @@
 - [不動産広告チラシのコピーの書き方](https://www.vista.tw/ja/blog/how-to-write-copy-for-real)（2024）：不動産チラシのコピーの書き方を押さえ、二秒で通行人の目を引く。
 - [冒頭コピーの書き方は？ 抗えないお祝いの誘惑を生み出す](https://www.vista.tw/ja/blog/how-to-write-opening-copy-create)（2024）：細部と動機づけで、行きたくなるオープン告知を書く。
 - [ソーシャル投稿を書くときは、感情的なつながりとブランドの統合を忘れないでください](https://www.vista.tw/ja/blog/when-writing-social-posts-dont-forget)（2024）：SNS 投稿には感情のつながりを入れ、ブランドを自然に溶け込ませる。
-- [Vista電子報 No.44：掌握慢讀秒懂的原則，協助您寫出爆紅文章](https://iamvista.substack.com/p/vista-no44)（2023）：慢讀秒懂原則：文案力等於表達、說服與感動。
-- [Vista電子報 No.40：感動人心的品牌故事該如何寫？](https://iamvista.substack.com/p/vista-no40)（2023）：品牌故事如何寫，連結人並加深印象。
-- [Vista電子報 No.30：打造吸睛文案的內容策略](https://iamvista.substack.com/p/vista-no30)（2023）：文案設計與數位行銷講座，談吸睛文案的內容策略。
-- [Vista電子報 No.29：AI寫作煉金術](https://iamvista.substack.com/p/vista-no29ai)（2023）：益品書屋講座精華：AI 寫作的做法。
-- [Vista電子報 No.7：寫作，其實沒有那麼困難](https://iamvista.substack.com/p/vista-no7)（2022）：寫作沒那麼難，從現在培養文案力開始。
+- [Vistaニュースレター No.44：「慢讀秒懂」の原則をつかみ、バズる記事を書く](https://iamvista.substack.com/p/vista-no44)（2023）：「慢讀秒懂」の原則：コピーの力は、表現力、説得力、感動力でできている。
+- [Vistaニュースレター No.40：心を動かすブランドストーリーの書き方](https://iamvista.substack.com/p/vista-no40)（2023）：人とつながり、記憶に残るブランドストーリーの書き方。
+- [Vistaニュースレター No.30：目を引くコピーのためのコンテンツ戦略](https://iamvista.substack.com/p/vista-no30)（2023）：コピー設計とデジタルマーケティングの講座から、目を引くコピーのコンテンツ戦略。
+- [Vistaニュースレター No.29：AI 執筆の錬金術](https://iamvista.substack.com/p/vista-no29ai)（2023）：益品書屋での講座から、AI を使った書き方のポイント。
+- [Vistaニュースレター No.7：書くことは、実はそれほど難しくない](https://iamvista.substack.com/p/vista-no7)（2022）：書くことは難しくない。今からコピーの力を育てよう。
 - [素晴らしい冒頭文を書くにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-write-a-great-opening)（2022）：書き出しを招待状ととらえ、読者を引きつける。
 - [「オリジナル継承・譲渡」に別れを告げ、4つのロジックを駆使して目を引く商品コピーを書く](https://www.vista.tw/ja/blog/say-goodbye-to-original-inheritance-transference)（2022）：起承転結をやめ、四つの論理で商品コピーを書く。
 - [目を引くような感動的なタイトルを書きましょう。](https://www.vista.tw/ja/blog/write-a-touching-title-to-catch)（2022）：心に響くタイトルを書き、読者の目を引く。
@@ -90,7 +90,7 @@
 - [『高効率人生ビジネススクール』新刊インタビュー｜EP.008『コピー力はあなたの稼ぐ力』（著者：鄭緯筌 Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（インタビュー・Vista Cheng、2022）：新刊インタビュー：このコピーの本が解決する、書けない悩み。
 - [ポッドキャスト『Vista的小聲音』 EP.56 行動喚起の設計をもう一度](https://www.youtube.com/watch?v=DhnLUwR2Rp0)（ポッドキャスト・Vista Cheng、2022）：行動喚起の設計を見直し、コピーを読んだ人が実際に動くようにする。
 - [ポッドキャスト『Vista的小聲音』 EP.51 心を動かすブランドストーリーの書き方](https://www.youtube.com/watch?v=50zfFEkej48)（ポッドキャスト・Vista Cheng、2022）：ブランドストーリーとは何かを知り、心を動かす書き方を学ぶ。
-- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（ポッドキャスト・Vista的小聲音、2022）：行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
+- [『Vistaの小さな声』 EP.19 効果的なコールトゥアクションの設計方法](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（ポッドキャスト・Vista的小聲音、2022）：読者に行動してもらえるコールトゥアクションの書き方と設計。
 - [ポッドキャスト『Vista的小聲音』 EP.18 目を引く商品コピーの書き方](https://www.youtube.com/watch?v=1nPEfgoD49o)（ポッドキャスト・Vista Cheng、2022）：対象読者など三つの観点から、目を引く商品コピーを書く。
 - [編集長が教えるコピーの書き方](https://www.youtube.com/watch?v=mhrjfHi_fIQ)（自主制作・Vista Cheng、2019）：心に響くコピーの書き方と、ファンページ投稿の成約の原則を学ぶ。
 - [人の心を動かすコピーはどう生まれる？目を引き成約にもつながるコピーの書き方：ライティングの達人 Vista に聞く｜【M観点チャットルーム】#22](https://www.youtube.com/watch?v=AlynSz-pd6E)（インタビュー・M觀點、2018）：心を動かし成約にもつながるコピーは、読み手と利益から書き始める。

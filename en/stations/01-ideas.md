@@ -34,7 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Inspiration is a bonus, but ability is your duty: nine fields and a set of workflows where writing coaches proactively collect creative inspiration](https://www.vista.tw/en/blog/how-to-collect-creative-inspiration) (2026): Build a lasting inspiration bank from nine places to look and four things to observe.
 - [In the age of AI, should you follow the trend and transfer knowledge, or delve deeper into originality? A survival guide for content creators](https://www.vista.tw/en/blog/ai-original-vs-curation) (2026): Tell reposting from original work, and stand out with depth and authenticity.
 - [Gather inspiration and start by making good use of ChatGPT](https://www.vista.tw/en/blog/gather-inspiration-and-start-by-making) (2025): Use ChatGPT to gather and extend writing ideas.
-- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93) (2025): 打開好奇心，練出可複製的創作工作流。
+- [Vista Newsletter No.93: Open Your Curiosity and Inspiration Will Come to You](https://iamvista.substack.com/p/vista-no93) (2025): Open your curiosity and build a repeatable creative workflow.
 - [Interview note-taking tips for novice reporters: How to efficiently capture key information and write in-depth reports](https://www.vista.tw/en/blog/interview-note-taking-tips-for-novice-reporters) (2025): Take interview notes with the end in mind, then turn them into in-depth reporting.
 - ["Queen of Copywriting" Li Xinpin: Write a unique point of view so that everyone can see the beauty in front of us](https://www.vista.tw/en/blog/queen-of-copywriting-li-xinpin-write) (2025): Learn from an interview with a leading copywriter how to develop a distinct viewpoint.
 - [Building workplace writing skills starts with taking notes](https://www.vista.tw/en/blog/building-workplace-writing-skills-starts-with) (2025): Build workplace writing by taking notes: record meeting and talk highlights concisely.
@@ -46,17 +46,17 @@ The maintainer's suggested order. Skip around as you need.
 - [Improving writing skills starts with building an input and output system](https://www.vista.tw/en/blog/improving-writing-skills-starts-with-building) (2024): Build an input and output system to improve your writing steadily.
 - [Improving writing through lateral thinking: a thinking adventure](https://www.vista.tw/en/blog/improving-writing-through-lateral-thinking-a) (2024): Use lateral thinking to break habits and find fresh angles.
 - [Unlock inspiration: find your writing theme and direction](https://www.vista.tw/en/blog/unlock-inspiration-find-your-writing-theme) (2024): Find your writing theme and direction in your interests and experience.
-- [Vista電子報 No.39：建立靈感資料庫，讓神奇的點子信手拈來](https://iamvista.substack.com/p/vista-no39) (2023): 學習觀察與整理資訊，突破創作瓶頸。
+- [Vista Newsletter No.39: Build an Inspiration Database So Great Ideas Come Easily](https://iamvista.substack.com/p/vista-no39) (2023): Learn to observe and organize information to break through creative blocks.
 - ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) (2023): Use the nine-grid thinking method to develop stories and content.
-- [Vista電子報 No.22：揭秘！搜集靈感的好方法](https://iamvista.substack.com/p/vista-no22) (2023): 介紹搜集寫作靈感的好方法。
-- [Vista電子報 No.16：尋找寫作的靈感，從這裡開始做起](https://iamvista.substack.com/p/vista-no16) (2022): 建立靈感資料庫，讓寫作點子信手拈來。
+- [Vista Newsletter No.22: Revealed: Good Ways to Collect Inspiration](https://iamvista.substack.com/p/vista-no22) (2023): Good ways to collect inspiration for writing.
+- [Vista Newsletter No.16: Start Here When Looking for Writing Inspiration](https://iamvista.substack.com/p/vista-no16) (2022): Build an inspiration database so writing ideas come easily.
 - [Can you organize inspiration? Vista teaches you how to create an inspiration database](https://www.vista.tw/en/blog/can-you-organize-inspiration-vista-teaches) (2022): Build an inspiration database so material is always at hand.
 - [How to make the article more meaningful? Focus on altruism and convey value through writing](https://www.vista.tw/en/blog/how-to-make-the-article-more) (2018): Center on helping others and convey value through writing.
 
 ## Videos, interviews and talks (4)
 
 - [A Journey of Discovering Inspiration: Gathering Ideas with Generative AI Tools, with Vista](https://www.youtube.com/watch?v=WHbZJXqWqa8) (Own channel · Vista Cheng, 2024): Shows how to use generative AI tools to catch fleeting ideas from daily life.
-- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
+- [Vista's Little Voice EP.137 Begin a Creative Journey with Teacher Song Yi-hui feat. Song Yi-hui, author of Put Your Soul into Every Stroke: Teacher Yi-hui's Lessons on a Creative Life](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): Song Yi-hui on creative inspiration and lessons for a writing life.
 - [Six Ways to Gather Inspiration](https://www.youtube.com/watch?v=S0IbShZwBmo) (Own channel · Vista Cheng, 2022): Six methods, such as studying slogan copy and browsing everyday consumer spaces.
 - [Vista's Little Voice EP.14: How to Build an Inspiration Database](https://www.youtube.com/watch?v=ATCecQuS-Ys) (Podcast · Vista Cheng, 2022): Build an inspiration database so you can create steadily without leaning on inspiration.
 

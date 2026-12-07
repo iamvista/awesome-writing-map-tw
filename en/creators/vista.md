@@ -4,7 +4,7 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-Writer and instructor, and maintainer of this map. Published his first book in 1995, is the author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷), and has run the Vista Writing Companion Program since 2019.
+Writer, instructor and maintainer of this map. First book published in 1995. Author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷). Running the Vista Writing Companion Program since 2019.
 
 ## Websites and channels
 
@@ -12,6 +12,7 @@ Writer and instructor, and maintainer of this map. Published his first book in 1
 - [writers.tw](https://writers.tw/): Chinese writing in the AI era: speed up with AI while keeping your own voice
 - [著作書目](https://www.vista.tw/books): Books published over the years
 - [電子報](https://iamvista.substack.com/): Weekly newsletter on writing and practical AI
+- [Podcast《Vista的小聲音》](https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832): Podcast with 163 episodes of interviews and talks, also on Spotify
 
 ## Resources by station
 

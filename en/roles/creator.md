@@ -32,7 +32,7 @@ You don't know what to write, or what you write sounds like everyone else. Go fr
 - [Inspiration is a bonus, but ability is your duty: nine fields and a set of workflows where writing coaches proactively collect creative inspiration](https://www.vista.tw/en/blog/how-to-collect-creative-inspiration) (2026): Build a lasting inspiration bank from nine places to look and four things to observe.
 - [In the age of AI, should you follow the trend and transfer knowledge, or delve deeper into originality? A survival guide for content creators](https://www.vista.tw/en/blog/ai-original-vs-curation) (2026): Tell reposting from original work, and stand out with depth and authenticity.
 - [Gather inspiration and start by making good use of ChatGPT](https://www.vista.tw/en/blog/gather-inspiration-and-start-by-making) (2025): Use ChatGPT to gather and extend writing ideas.
-- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93) (2025): 打開好奇心，練出可複製的創作工作流。
+- [Vista Newsletter No.93: Open Your Curiosity and Inspiration Will Come to You](https://iamvista.substack.com/p/vista-no93) (2025): Open your curiosity and build a repeatable creative workflow.
 - ["Queen of Copywriting" Li Xinpin: Write a unique point of view so that everyone can see the beauty in front of us](https://www.vista.tw/en/blog/queen-of-copywriting-li-xinpin-write) (2025): Learn from an interview with a leading copywriter how to develop a distinct viewpoint.
 - [Have the courage to express your opinions and make your articles loud and clear](https://www.vista.tw/en/blog/have-the-courage-to-express-your) (2025): Dare to state your view; that gives an article weight.
 

@@ -44,10 +44,10 @@ The maintainer's suggested order. Skip around as you need.
 - [A fantastic journey at the tip of the pen: how to write vivid travel experiences](https://www.vista.tw/en/blog/a-fantastic-journey-at-the-tip) (2024): Use vivid details to write travel pieces that make readers want to go.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) (2024): Lay out scenes and details so your writing has pictures.
 - [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) (2024): Give your writing texture and layers through grainy, specific detail.
-- [Vista電子報 No.33：找到獨特視角，建構長文的論述能力](https://iamvista.substack.com/p/vista-no33) (2023): 黃惠如分享如何找到獨特視角，建構長文論述。
+- [Vista Newsletter No.33: Find a Unique Perspective and Build the Argument for Long-Form Writing](https://iamvista.substack.com/p/vista-no33) (2023): Huang Hui-ju shares how to find a unique perspective and build a long-form argument.
 - [Former "Health" magazine editor-in-chief Huang Huiru talks about writing methods of long articles](https://www.vista.tw/en/blog/huang-huiru-long-form-writing-method) (2023): Break down how to write and structure long-form articles.
 - ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) (2023): Use the nine-grid thinking method to develop stories and content.
-- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13) (2022): 光寫還不夠，先擬定內容策略再產出。
+- [Vista Newsletter No.13: Set a Content Strategy to Make Your Writing Stand Out](https://iamvista.substack.com/p/vista-no13) (2022): Writing alone isn't enough; set a content strategy before you produce.
 - [Do you need to create an outline before writing?](https://www.vista.tw/en/blog/do-you-need-to-make-an) (2022): An outline sets direction; don't get stuck on its format.
 - [How to write a great opening line?](https://www.vista.tw/en/blog/how-to-write-a-great-opening) (2022): Treat your opening as an invitation and use it to hook readers.
 - [Say goodbye to "original inheritance, transference", and make good use of four logics to write eye-catching product copy](https://www.vista.tw/en/blog/say-goodbye-to-original-inheritance-transference) (2022): Drop the four-part essay form and use four kinds of logic for product copy.

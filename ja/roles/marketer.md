@@ -49,7 +49,7 @@
 - [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
 - [AIを活用してストーリーを伝える食品マーケティング](https://www.vista.tw/ja/blog/food-marketing-make-good-use-of)（2025）：AI を使って食品ブランドの発想を広げ、マーケティングの物語を書く。
 - [言葉の力を発見しましょう: あなたのストーリーを世界に伝えましょう](https://www.vista.tw/ja/blog/discover-the-power-of-words-let)（2024）：SNS のストーリーコピーを書くときの要点を示す。
-- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光寫還不夠，先擬定內容策略再產出。
+- [Vistaニュースレター No.13：コンテンツ戦略を立てて、文章をもっと目立たせる](https://iamvista.substack.com/p/vista-no13)（2022）：書くだけでは足りない。先にコンテンツ戦略を立ててから作る。
 
 このステップのすべてのリソース：[ステップ 02｜構成と物語](../stations/02-structure.md)
 
