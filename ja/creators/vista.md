@@ -17,16 +17,16 @@
 
 | ステップ | 無料 | 有料 |
 |---|---|---|
-| [ステップ 00｜書き始める](../stations/00-start.md) | 52 | 1 |
-| [ステップ 01｜題材と視点を見つける](../stations/01-ideas.md) | 27 | 2 |
-| [ステップ 02｜構成と物語](../stations/02-structure.md) | 41 | 3 |
-| [ステップ 03｜コピーとタイトル](../stations/03-copywriting.md) | 57 | 4 |
+| [ステップ 00｜書き始める](../stations/00-start.md) | 59 | 1 |
+| [ステップ 01｜題材と視点を見つける](../stations/01-ideas.md) | 32 | 2 |
+| [ステップ 02｜構成と物語](../stations/02-structure.md) | 43 | 3 |
+| [ステップ 03｜コピーとタイトル](../stations/03-copywriting.md) | 65 | 4 |
 | [ステップ 04｜推敲と言葉選び](../stations/04-editing.md) | 28 | 0 |
-| [ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md) | 81 | 4 |
-| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 62 | 3 |
-| [ステップ 07｜本を出す・著者としての活動](../stations/07-book.md) | 12 | 0 |
+| [ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md) | 91 | 4 |
+| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 67 | 3 |
+| [ステップ 07｜本を出す・著者としての活動](../stations/07-book.md) | 14 | 0 |
 | [ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md) | 48 | 3 |
-| [ステップ 09｜書くことを仕事にする](../stations/09-career.md) | 21 | 0 |
+| [ステップ 09｜書くことを仕事にする](../stations/09-career.md) | 22 | 0 |
 
 ---
 

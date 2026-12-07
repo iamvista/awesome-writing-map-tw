@@ -30,9 +30,9 @@
 - [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration)（2026）：用九个场域与四个观察重点，建立长期可用的灵感库。
 - [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬运与原创，用深度与真实站稳个人内容。
 - [搜集灵感，从善用 ChatGPT 开始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making)（2025）：用 ChatGPT 协助搜集与延伸写作灵感。
+- [Vista电子报 No.93：打开你的好奇心，灵感就会靠过来](https://iamvista.substack.com/p/vista-no93)（2025）：打开好奇心，练出可复制的创作工作流。
 - [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：从文案天后的访谈，学习如何写出独特观点。
 - [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇于表达观点，文章才有分量。
-- [运用卡片盒笔记法来创造知识复利](https://www.vista.tw/blog/use-the-card-box-note-taking-method)（2024）：用卡片盒笔记法累积知识，转成写作素材。
 
 看这一站的全部资源：[第 01 站｜找题材与观点](../stations/01-ideas.md)
 

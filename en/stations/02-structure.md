@@ -6,7 +6,7 @@
 
 **What this station answers**: You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
 
-41 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+43 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (32)
+## Articles (34)
 
 - ⭐ [It’s not that you don’t know how to tell stories, it’s just that no one told you that stories have a structure.](https://www.vista.tw/en/blog/story-generator) (2026): Stories have structure; learn it and you can tell your experience in a compelling way.
 - ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough) (2026): Turn the web of ideas in your head into a linear article readers can follow to the end.
@@ -44,8 +44,10 @@ The maintainer's suggested order. Skip around as you need.
 - [A fantastic journey at the tip of the pen: how to write vivid travel experiences](https://www.vista.tw/en/blog/a-fantastic-journey-at-the-tip) (2024): Use vivid details to write travel pieces that make readers want to go.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) (2024): Lay out scenes and details so your writing has pictures.
 - [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) (2024): Give your writing texture and layers through grainy, specific detail.
+- [Vista電子報 No.33：找到獨特視角，建構長文的論述能力](https://iamvista.substack.com/p/vista-no33) (2023): 黃惠如分享如何找到獨特視角，建構長文論述。
 - [Former "Health" magazine editor-in-chief Huang Huiru talks about writing methods of long articles](https://www.vista.tw/en/blog/huang-huiru-long-form-writing-method) (2023): Break down how to write and structure long-form articles.
 - ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) (2023): Use the nine-grid thinking method to develop stories and content.
+- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13) (2022): 光寫還不夠，先擬定內容策略再產出。
 - [Do you need to create an outline before writing?](https://www.vista.tw/en/blog/do-you-need-to-make-an) (2022): An outline sets direction; don't get stuck on its format.
 - [How to write a great opening line?](https://www.vista.tw/en/blog/how-to-write-a-great-opening) (2022): Treat your opening as an invitation and use it to hook readers.
 - [Say goodbye to "original inheritance, transference", and make good use of four logics to write eye-catching product copy](https://www.vista.tw/en/blog/say-goodbye-to-original-inheritance-transference) (2022): Drop the four-part essay form and use four kinds of logic for product copy.

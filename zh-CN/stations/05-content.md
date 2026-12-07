@@ -4,7 +4,7 @@
 
 **这一站回答什么**：经营部落格、社群、电子报与 SEO，让文章被找到、被分享、被记住。
 
-共 81 项免费资源，另有 4 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 91 项免费资源，另有 4 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章（65）
+## 文章（73）
 
 - ⭐ [电子报经营完全指南：从选题、平台、成长到变现，写了 149 期之后的实战笔记](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：从选题、平台到变现，一份写电子报的完整做法。
 - ⭐ [动笔写作前，请先拟定内容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a)（2025）：动笔前先订内容策略，说清楚目的与读者。
@@ -39,12 +39,15 @@
 - [灵感不会等你：用 MCP 串接 Voicenotes 与内容产制 Skills，把语音变成文章的完整方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline)（2026）：用语音笔记串接 AI 技能，把录音变成文章。
 - [创作者真正在卖的不是文字：听林郁棠《创作者觉醒日．变现班》，重新校准你的三层变现逻辑](https://www.vista.tw/blog/creator-awakening-monetization-levels)（2026）：把靠文字赚钱拆成三层，看清商业模式才是真杠杆。
 - [AI 时代真正拉开差距的，从来不是一问一答，而是建立内容产制系统](https://www.vista.tw/blog/ai-content-production-system)（2026）：建立内容产制系统，才拉得开与只会一问一答的差距。
+- [Vista电子报 No.113：从下 Prompt 到建立系统，你的内容产制该升级了](https://iamvista.substack.com/p/vista-no113-prompt-ai)（2026）：从单次下提示升级为内容产制系统。
 - [我如何设计一套 AI 发布流水线：6 个阶段，让写文章从 4 小时缩短到 40 分钟](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline)（2026）：把写文章拆成六阶段，让 AI 分担大半工序。
+- [Vista电子报 No.106：我用 AI 搭出内容生产线，让产能直接翻倍](https://iamvista.substack.com/p/vista-no106-ai)（2026）：分享用 AI 搭出内容生产线的做法。
 - [当 AI 不只帮你写，还帮你研究、排版和发布：我用 Claude Code 打造的内容生产线](https://www.vista.tw/blog/claude-code-content-creation-workflow)（2026）：串接研究、写作到发布，打造 AI 内容生产线。
 - [我用 AI 搭建一整条内容生产线：让一篇文章自动变成六种产出](https://www.vista.tw/blog/ai-content-factory-system)（2026）：把一份内容系统化改写成六种产出并多平台发布。
 - [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬运与原创，用深度与真实站稳个人内容。
 - [从 Twitter 到 X：二十年后重新回归，长文写作才是信任的存折](https://www.vista.tw/blog/twitter-to-x-long-form-writing)（2026）：回头经营长文，累积读者对你的信任。
 - [你想打造个人品牌吗？可以从经营部落格开始](https://www.vista.tw/blog/do-you-want-to-build-a)（2025）：从经营部落格起步，累积个人品牌与长期影响力。
+- [Vista电子报 No.93：打开你的好奇心，灵感就会靠过来](https://iamvista.substack.com/p/vista-no93)（2025）：打开好奇心，练出可复制的创作工作流。
 - [从新书宣传到打造铁粉生态圈：Pat Flynn 的全方位漏斗行销](https://www.vista.tw/blog/from-book-promotion-to-building-an)（2025）：从出书前布局到上市后持续行销，学作者如何建立铁粉生态圈。
 - [2025 年必学的写作策略：如何让你的内容脱颖而出？](https://www.vista.tw/blog/must-learn-writing-strategies-in-2025-how)（2025）：掌握最新写作策略，让内容在竞争中脱颖而出。
 - [如何写好一篇专栏？](https://www.vista.tw/blog/how-to-write-a-good-column)（2025）：掌握专栏的三个基本要素，写出有观点的专栏。
@@ -61,11 +64,16 @@
 - [撰写社群贴文，别忘了情感连结与品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget)（2024）：社群贴文要加入情感连结，并自然融入品牌。
 - [善用求知心、好奇心与同理心，写出吸睛的演讲心得、活动纪录](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity)（2024）：用求知心、好奇心与同理心，写出吸睛的活动纪录。
 - [掌握八个步骤，协助您写出爆红文章](https://www.vista.tw/blog/master-eight-steps-to-help-you)（2023）：照八个步骤，打造有机会爆红的文章。
+- [Vista电子报 No.43：协助规划发文方向，让你的内容闪闪发光](https://iamvista.substack.com/p/vista-no43)（2023）：用内容行事历规划发文方向。
 - [活用内容行事历（附模板），为您的内容策略找到方向](https://www.vista.tw/blog/use-the-content-calendar-with-template)（2023）：用内容行事历规划发文节奏，附模板。
 - [掌握五个基本原则，帮你写出一篇吸睛的新闻稿](https://www.vista.tw/blog/master-five-basic-principles-to-help)（2023）：掌握五个原则，写出媒体愿意采用的新闻稿。
+- [Vista电子报 No.40：感动人心的品牌故事该如何写？](https://iamvista.substack.com/p/vista-no40)（2023）：品牌故事如何写，连结人并加深印象。
 - [中华自媒体暨部落客协会理事长钟婷谈AI自媒体创作](https://www.vista.tw/blog/zhong-ting-chairman-of-china-self-media)（2023）：了解 AI 如何改变自媒体的创作与经营。
+- [Vista电子报 No.30：打造吸睛文案的内容策略](https://iamvista.substack.com/p/vista-no30)（2023）：文案设计与数位行销讲座，谈吸睛文案的内容策略。
 - [从媒体观点看养粉诀窍：《天下杂志》副总主笔王一芝谈网路社群的经营](https://www.vista.tw/blog/the-secret-to-cultivating-followers-from)（2023）：听资深媒体人分享专栏经营与养粉心法，学会长期经营读者。
 - [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的写作流程，把感受与场景写给读者。
+- [Vista电子报 No.13：拟定内容策略，让文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光写还不够，先拟定内容策略再产出。
+- [Vista电子报 No.10：打造长青内容，让你被全世界看见](https://iamvista.substack.com/p/vista-no10)（2022）：好内容需要时间发酵，打造长青内容的观念。
 - [打造长青内容，发挥内容行销影响力](https://www.vista.tw/blog/create-everlasting-content-and-leverage-content)（2022）：打造长青内容，让文章长期被搜寻找到。
 - [给新手的部落格经营指南](https://www.vista.tw/blog/a-guide-to-running-a-blog)（2022）：新手经营部落格前，先做好市场区隔与定位。
 - [用故事包装事实吸引消费者：向 BBC 专业故事团队学内容行销](https://www.vista.tw/blog/use-stories-to-package-facts-to)（2022）：向 BBC 故事团队学习，用故事包装事实。
@@ -92,11 +100,13 @@
 - [从读者角度思考──如何撰写有价值的文章？](https://www.vista.tw/blog/thinking-from-the-readers-perspectivehow-to)（2018）：站在读者角度，写出对读者有价值的文章。
 - [内容变现：浅谈部落格写作的商业模式与心态](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)（2017）：靠部落格变现，先写出自己的特色，别只追流量。
 
-## 影片、访谈与讲座（12）
+## 影片、访谈与讲座（14）
 
 - [从 Twitter 到 X：二十年后重新回归，长文写作才是信任的存折](https://www.youtube.com/watch?v=sx64dxyuol4)（自制节目・Vista Cheng，2026）：长文写作是累积信任的存折，谈回归 X 的心得
 - [如何成为一位成功的内容创作者](https://www.youtube.com/watch?v=tPwjK348v3I)（自制节目・Vista Cheng，2024）：分享自媒体创作者脱颖而出的实证心法
+- [《Vista的小声音》 EP.141 如何透过读书变现 feat. 《读书变现的创作法则》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（Podcast・Vista的小声音，2024）：弘丹分享读书变现与维持高品质内容产出。
 - [如何打造个人品牌｜线上职涯讲座【完整版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（讲座・1111人力银行，2023）：非行销人也能用写作与自媒体经营个人品牌
+- [《Vista的小声音》 EP.90 如何透过书写展现力量 feat. 《15分钟写出爆红千字文》作者少女凯伦](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（Podcast・Vista的小声音，2022）：少女凯伦谈精进写作技巧，以书写展现个人品牌。
 - [《Vista的小声音》 EP.55 如何开始做内容行销](https://www.youtube.com/watch?v=0SMXHcT2flo)（Podcast・Vista Cheng，2022）：认识什么是内容行销，以及如何开始做
 - [《Vista的小声音》 EP.49 如何打造一个有声有色的部落格](https://www.youtube.com/watch?v=l3o8AQ64OZU)（Podcast・Vista Cheng，2022）：经营部落格能精进写作并表达观点，也是内容行销的起点
 - [《Vista的小声音》 EP.47 如何建立内容行事历](https://www.youtube.com/watch?v=8lDeVlziQS0)（Podcast・Vista Cheng，2022）：用内容行事历掌握内容产制流程与发布管道

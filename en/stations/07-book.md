@@ -6,7 +6,7 @@
 
 **What this station answers**: You want to write a book: from the proposal and pitching publishers to building an author career after launch.
 
-12 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+14 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -39,8 +39,10 @@ The maintainer's suggested order. Skip around as you need.
 - [Vesta Cocoon Diaries: How to Submit to the Press](https://www.vista.tw/en/blog/vesta-cocoon-diaries-how-to-submit) (2021): Learn how to pitch the media and get published.
 - [Want to fulfill your publishing dream? Please first understand potential readers, test content and evaluate sales](https://www.vista.tw/en/blog/want-to-fulfill-your-publishing-dream) (2019): Before publishing, understand your readers, draft sample content and judge its appeal.
 
-## Videos, interviews and talks (2)
+## Videos, interviews and talks (4)
 
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol) (Podcast · Vista的小聲音, 2024): 弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
 - [High-Efficiency Life Business School New Book Interview, EP.008: "Copywriting Is Your Cash Superpower" (Author: Vista Cheng)](https://www.youtube.com/watch?v=ALQyfJkGi88) (Interview · Vista Cheng, 2022): New-book interview: which writing blocks this copywriting book tackles.
 - [Zhou Xiang's New Book Express: Content Marketing That Moves People, with Vista Cheng: Do Words Still Have Power? Does Anyone Still Read Blogs?](https://www.youtube.com/watch?v=GP7ydYUMXyQ) (Interview · 周詳, 2019): In an age of video, does anyone still read blogs? On the power of words.
 

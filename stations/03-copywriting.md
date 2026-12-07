@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：寫了沒人點、點了不行動，用標題與文案說服對的人。
 
-共 57 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 65 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（39）
+## 文章（46）
 
 - ⭐ [AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣](https://www.vista.tw/blog/ai-copywriting-four-elements)（2026）：補上角色、任務、脈絡與格式，讓 AI 文案不再平庸。
 - ⭐ [AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼](https://www.vista.tw/blog/ai-copywriting-method)（2026）：用四步驟拆開文案結構，讓 AI 稿更有溫度。
@@ -37,6 +37,8 @@
 - [四步驟玩轉文案魔法](https://www.vista.tw/blog/four-steps-copywriting-magic)（2026）：用可複製的四步驟寫文案，而不是靠作文式發揮。
 - [歡迎使用「Vista 文案健檢工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release)（2026）：用文案健檢工具找出盲點，校準成能成交的文案。
 - [漢聲廣播電臺《FB 新鮮事》節目專訪：寫作教練 Vista 教你用 ChatGPT 寫出引人入勝的銷售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：跟著寫作教練，用 ChatGPT 寫出引人入勝的銷售文案。
+- [Vista電子報 No.85：用 AI 打造直擊人心的文案](https://iamvista.substack.com/p/vista-no85-ai)（2025）：讓 AI 成為創意夥伴，寫出直擊人心的文案。
+- [Vista電子報 No.83：你的行銷文案為何無法吸引眼球？](https://iamvista.substack.com/p/vista-no83)（2025）：行銷文案為何吸不到眼球，附百年模型搭配 AI 的用法。
 - [把握五個方向，寫出吸引人的商品文案](https://www.vista.tw/blog/grasp-the-five-directions-and-write)（2025）：從五個方向寫出讓人想買的商品文案。
 - [「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：從文案天后的訪談，學習如何寫出獨特觀點。
 - [認識文案：從形式、屬性與使用時機談起](https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes)（2025）：認識文案的形式、屬性與適合的使用時機。
@@ -45,6 +47,11 @@
 - [房地產廣告傳單的文案該怎麼寫](https://www.vista.tw/blog/how-to-write-copy-for-real)（2024）：掌握房地產傳單的文案寫法，兩秒內抓住路人。
 - [開幕文案該如何寫？打造無法抗拒的慶典誘惑](https://www.vista.tw/blog/how-to-write-opening-copy-create)（2024）：用細節與誘因，寫出讓人想到場的開幕貼文。
 - [撰寫社群貼文，別忘了情感連結與品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget)（2024）：社群貼文要加入情感連結，並自然融入品牌。
+- [Vista電子報 No.44：掌握慢讀秒懂的原則，協助您寫出爆紅文章](https://iamvista.substack.com/p/vista-no44)（2023）：慢讀秒懂原則：文案力等於表達、說服與感動。
+- [Vista電子報 No.40：感動人心的品牌故事該如何寫？](https://iamvista.substack.com/p/vista-no40)（2023）：品牌故事如何寫，連結人並加深印象。
+- [Vista電子報 No.30：打造吸睛文案的內容策略](https://iamvista.substack.com/p/vista-no30)（2023）：文案設計與數位行銷講座，談吸睛文案的內容策略。
+- [Vista電子報 No.29：AI寫作煉金術](https://iamvista.substack.com/p/vista-no29ai)（2023）：益品書屋講座精華：AI 寫作的做法。
+- [Vista電子報 No.7：寫作，其實沒有那麼困難](https://iamvista.substack.com/p/vista-no7)（2022）：寫作沒那麼難，從現在培養文案力開始。
 - [如何寫出一個精彩的開場白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把開場白當成邀請函，用它抓住讀者。
 - [告別「起承轉合」，善用四個邏輯寫出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference)（2022）：告別起承轉合，用四種邏輯寫商品文案。
 - [寫出有感標題，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch)（2022）：寫出有感標題，抓住讀者眼球。
@@ -66,7 +73,7 @@
 - [銷售頁的文案該如何撰寫？以《內容力：打造品牌的超能力》線上課程為例](https://www.vista.tw/blog/how-to-write-copy-for-a)（2018）：以線上課程為例，拆解銷售頁文案寫法。
 - [新聞下標的哲學：動筆之前，先想三秒鐘](https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before)（2017）：下標前先想三秒鐘，避免新聞標題讓人看不懂。
 
-## 影片、訪談與講座（16）
+## 影片、訪談與講座（17）
 
 - ⭐ [《Vista的小聲音》 EP.25 如何寫出能夠抓住讀者眼球的標題](https://www.youtube.com/watch?v=BovTJxOSsZM)（Podcast・Vista Cheng，2022）：學習寫出能抓住讀者眼球的標題
 - [暢銷書作家教你成為AI文案寫作高手](https://www.youtube.com/watch?v=e4DXYaYPooE)（自製節目・Vista Cheng，2024）：學會具體明確地向 AI 提問，並認識思維鏈提問框架
@@ -81,6 +88,7 @@
 - [《高效人生商學院》新書訪談｜EP.008《文案力就是你的鈔能力》（作者：鄭緯筌Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（訪談・Vista Cheng，2022）：新書訪談：這本文案書想解決哪些寫作卡關
 - [《Vista的小聲音》 EP.56 再談行動呼籲的設計](https://www.youtube.com/watch?v=DhnLUwR2Rp0)（Podcast・Vista Cheng，2022）：設計行動呼籲，激發讀者看完文案後真正採取行動
 - [《Vista的小聲音》 EP.51 如何寫一個感動人心的品牌故事](https://www.youtube.com/watch?v=50zfFEkej48)（Podcast・Vista Cheng，2022）：認識品牌故事，學習如何寫出感動人心的品牌故事
+- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（Podcast・Vista的小聲音，2022）：行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
 - [《Vista的小聲音》 EP.18 如何寫出吸睛的商品文案](https://www.youtube.com/watch?v=1nPEfgoD49o)（Podcast・Vista Cheng，2022）：掌握目標受眾等三個面向，寫出吸引人的商品文案
 - [總編輯教你寫文案](https://www.youtube.com/watch?v=mhrjfHi_fIQ)（自製節目・Vista Cheng，2019）：學寫出觸動人心的文案，並掌握粉專發文的轉換原則
 - [打動人心的文案究竟是怎麼煉成的？ 怎樣才能寫出吸睛又有轉換力的文案？ - 寫作達人 Vista 專訪 |【M觀點聊天室】#22](https://www.youtube.com/watch?v=AlynSz-pd6E)（訪談・M觀點，2018）：打動人心又有轉換力的文案，從受眾與利益寫起

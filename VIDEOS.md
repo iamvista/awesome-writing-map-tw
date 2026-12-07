@@ -2,7 +2,7 @@
 
 # 影片、訪談與講座
 
-共 55 支，依類型分組，新的在前。著作權屬於各頻道。
+共 60 支，依類型分組，新的在前。著作權屬於各頻道。
 
 ## 訪談（12）
 
@@ -29,10 +29,14 @@
 - [「叫ChatGPT幫你做行銷」系列之六：如何讓AI聊天機器人幫你寫產品簡介？](https://www.youtube.com/watch?v=PPVyBed6UZI)（講座・AI好好用，2023）：示範讓 AI 起草產品簡介，再由你補上賣點
 - [【EMS創業創新線上演講】鄭緯筌校友分享「內容感動行銷：幫你的商品、服務說個好故事」](https://www.youtube.com/watch?v=JCDC_B2uewo)（講座・臺大EMS臺大跨領域整合與創新高階主管碩士在職專班，2020）：用內容感動行銷，幫商品與服務說個好故事
 
-## Podcast（19）
+## Podcast（24）
 
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（Podcast・Vista的小聲音，2024）：弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（Podcast・Vista的小聲音，2023）：宋怡慧談創作靈感與寫作人生課。
 - [《Vista的小聲音》 EP.95 如何透過寫作改寫人生 feat. 《7分鐘豐盛心靈寫作》作者劉滄碩](https://www.youtube.com/watch?v=d6JYLw4U-xA)（Podcast・Vista Cheng，2022）：從《7分鐘豐盛心靈寫作》談如何透過寫作認識自己
+- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（Podcast・Vista的小聲音，2022）：少女凱倫談精進寫作技巧，以書寫展現個人品牌。
+- [《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z)（Podcast・Vista的小聲音，2022）：Lily 老師分享如何協助小朋友學好作文。
 - ⭐ [《Vista的小聲音》 EP.75 寫作者如何取材、執筆和推敲 feat. 「編笑邊哭。」粉絲專頁經營者B編](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：從取材、執筆到推敲，談寫作者的完整寫作流程
 - [《Vista的小聲音》 EP.56 再談行動呼籲的設計](https://www.youtube.com/watch?v=DhnLUwR2Rp0)（Podcast・Vista Cheng，2022）：設計行動呼籲，激發讀者看完文案後真正採取行動
 - [《Vista的小聲音》 EP.55 如何開始做內容行銷](https://www.youtube.com/watch?v=0SMXHcT2flo)（Podcast・Vista Cheng，2022）：認識什麼是內容行銷，以及如何開始做
@@ -44,6 +48,7 @@
 - [《Vista的小聲音》 EP.42 為何現在還要經營部落格](https://www.youtube.com/watch?v=1tSP4SCBjms)（Podcast・Vista Cheng，2022）：社群興起後部落格是否過時，為何仍值得經營
 - [《Vista的小聲音》 EP.27 如何營造個人的寫作風格](https://www.youtube.com/watch?v=ZIDmPaeICYU)（Podcast・Vista Cheng，2022）：把性格、趣味與價值觀融入作品，營造個人寫作風格
 - ⭐ [《Vista的小聲音》 EP.25 如何寫出能夠抓住讀者眼球的標題](https://www.youtube.com/watch?v=BovTJxOSsZM)（Podcast・Vista Cheng，2022）：學習寫出能抓住讀者眼球的標題
+- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（Podcast・Vista的小聲音，2022）：行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
 - [《Vista的小聲音》 EP.18 如何寫出吸睛的商品文案](https://www.youtube.com/watch?v=1nPEfgoD49o)（Podcast・Vista Cheng，2022）：掌握目標受眾等三個面向，寫出吸引人的商品文案
 - [《Vista的小聲音》 EP.17 如何為寫作增添風味](https://www.youtube.com/watch?v=AaqnDeyt8VM)（Podcast・Vista Cheng，2022）：文章別只講道理，加入情感為寫作增添風味
 - [《Vista的小聲音》 EP.16 如何建立有效的寫作流程](https://www.youtube.com/watch?v=ynm0IHhw37I)（Podcast・Vista Cheng，2022）：寫文案、簡報或企劃前，先想清楚目的與目標受眾

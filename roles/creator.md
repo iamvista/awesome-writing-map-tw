@@ -30,9 +30,9 @@
 - [靈感是加分，能力才是本分：寫作教練主動收集創作靈感的九個場域與一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration)（2026）：用九個場域與四個觀察重點，建立長期可用的靈感庫。
 - [AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬運與原創，用深度與真實站穩個人內容。
 - [搜集靈感，從善用 ChatGPT 開始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making)（2025）：用 ChatGPT 協助搜集與延伸寫作靈感。
+- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
 - [「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：從文案天后的訪談，學習如何寫出獨特觀點。
 - [勇於表達觀點，讓文章擲地有聲](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇於表達觀點，文章才有分量。
-- [運用卡片盒筆記法來創造知識複利](https://www.vista.tw/blog/use-the-card-box-note-taking-method)（2024）：用卡片盒筆記法累積知識，轉成寫作素材。
 
 看這一站的全部資源：[第 01 站｜找題材與觀點](../stations/01-ideas.md)
 

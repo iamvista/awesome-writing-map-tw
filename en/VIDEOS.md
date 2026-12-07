@@ -4,7 +4,7 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-55 videos, grouped by type, newest first. The videos are in Mandarin Chinese; titles are translated for reference. Copyright belongs to each channel.
+60 videos, grouped by type, newest first. The videos are in Mandarin Chinese; titles are translated for reference. Copyright belongs to each channel.
 
 ## Interview (12)
 
@@ -31,10 +31,14 @@
 - ["Have ChatGPT Do Your Marketing" Series, Part 6: How Can an AI Chatbot Write Your Product Description?](https://www.youtube.com/watch?v=PPVyBed6UZI) (Talk · AI好好用, 2023): Shows how to have AI draft a product description, then add the selling points yourself.
 - [[EMS Entrepreneurship Online Talk] Alumnus Vista Cheng on "Content Marketing That Moves People: Tell a Good Story for Your Products and Services"](https://www.youtube.com/watch?v=JCDC_B2uewo) (Talk · 臺大EMS臺大跨領域整合與創新高階主管碩士在職專班, 2020): Use story-led content marketing to tell a good story for products and services.
 
-## Podcast (19)
+## Podcast (24)
 
 - ⭐ [Vista's Little Voice EP.162: From a Zero on an Essay to Writing Champion, feat. Guo Suiqi, Author of "All the Good Luck in My Life Happened Because of Writing"](https://www.youtube.com/watch?v=afVsUfRkV8Q) (Podcast · Vista Cheng, 2025): From a failing essay to a writing champion: a one-move method built on topic sentences and supporting arguments.
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol) (Podcast · Vista的小聲音, 2024): 弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
 - [Vista's Little Voice EP.95: Rewriting Your Life Through Writing, feat. Liu Cangshuo, Author of "Seven-Minute Writing for an Abundant Mind"](https://www.youtube.com/watch?v=d6JYLw4U-xA) (Podcast · Vista Cheng, 2022): How writing helps you know yourself, from the book Seven-Minute Writing for an Abundant Mind.
+- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5) (Podcast · Vista的小聲音, 2022): 少女凱倫談精進寫作技巧，以書寫展現個人品牌。
+- [《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z) (Podcast · Vista的小聲音, 2022): Lily 老師分享如何協助小朋友學好作文。
 - ⭐ [Vista's Little Voice EP.75: How Writers Gather Material, Draft and Refine, feat. B-Bian, Who Runs the Facebook Page "編笑邊哭。"](https://www.youtube.com/watch?v=JfwGayBTTGA) (Podcast · Vista Cheng, 2022): A writer's full process, from gathering material to drafting and refining.
 - [Vista's Little Voice EP.56: More on Designing Calls to Action](https://www.youtube.com/watch?v=DhnLUwR2Rp0) (Podcast · Vista Cheng, 2022): Design a call to action that gets readers to act after reading your copy.
 - [Vista's Little Voice EP.55: How to Start Content Marketing](https://www.youtube.com/watch?v=0SMXHcT2flo) (Podcast · Vista Cheng, 2022): What content marketing is and how to get started.
@@ -46,6 +50,7 @@
 - [Vista's Little Voice EP.42: Why Keep a Blog Now](https://www.youtube.com/watch?v=1tSP4SCBjms) (Podcast · Vista Cheng, 2022): Social media is everywhere, so why is a blog still worth running?
 - [Vista's Little Voice EP.27: How to Build a Personal Writing Style](https://www.youtube.com/watch?v=ZIDmPaeICYU) (Podcast · Vista Cheng, 2022): Fold temperament, interests and values into your work to build a personal style.
 - ⭐ [Vista's Little Voice EP.25: How to Write Titles That Catch Readers' Eyes](https://www.youtube.com/watch?v=BovTJxOSsZM) (Podcast · Vista Cheng, 2022): Learn to write titles that catch readers' eyes.
+- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d) (Podcast · Vista的小聲音, 2022): 行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
 - [Vista's Little Voice EP.18: How to Write Eye-Catching Product Copy](https://www.youtube.com/watch?v=1nPEfgoD49o) (Podcast · Vista Cheng, 2022): Cover three aspects, including target audience, to write product copy that draws people in.
 - [Vista's Little Voice EP.17: How to Add Flavor to Your Writing](https://www.youtube.com/watch?v=AaqnDeyt8VM) (Podcast · Vista Cheng, 2022): Don't only reason; add emotion to give your writing flavor.
 - [Vista's Little Voice EP.16: How to Build an Effective Writing Process](https://www.youtube.com/watch?v=ynm0IHhw37I) (Podcast · Vista Cheng, 2022): Before writing copy, slides or plans, get clear on purpose and target audience.

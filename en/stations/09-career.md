@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.
 
-21 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+22 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (17)
+## Articles (18)
 
 - ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) (2026): A complete approach to newsletters, from picking topics and platforms to earning from them.
 - [Whose turf does your work sit on?](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): Lesson from a discontinued column: move your work to channels you own instead of betting on someone else's page.
@@ -40,6 +40,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Increase your luck area through writing](https://www.vista.tw/en/blog/increase-your-luck-area-through-writing) (2024): Through Naval's ideas, see how writing raises the odds that opportunities find you.
 - [Use the ABZ program to improve your writing skills](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): Use three plans, A, B and Z, to give your writing path both an offensive and a fallback strategy.
 - [Media person Zhu Shujuan: From writing to management, how to become a professional journalist](https://www.vista.tw/en/blog/media-person-zhu-shujuan-from-writing-1) (2024): Learn how a journalist moved from writing to management and became a professional.
+- [Vista電子報 No.41：邁向獨立記者、撰稿者之路](https://iamvista.substack.com/p/vista-no41) (2023): 朱淑娟談從寫作到經營，成為獨立記者。
 - [Managing corporate self-media starts from becoming a "growth editor"](https://www.vista.tw/en/blog/managing-corporate-self-media-starts-from-becoming) (2022): Run corporate self-media with an editor's mindset, as a growth editor does.
 - [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
 - ["Polly's Slash Path" Podcast Interview: Vista's Path to a Writing Profession](https://www.vista.tw/en/blog/paulie-slash-path-podcast-interview) (2021): Learn a writing professional's career transition and freelancing experience.

@@ -4,7 +4,7 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-55 本を種類別に新しい順で並べています。動画は中国語で、タイトルは参考訳です。著作権は各チャンネルにあります。
+60 本を種類別に新しい順で並べています。動画は中国語で、タイトルは参考訳です。著作権は各チャンネルにあります。
 
 ## インタビュー（12）
 
@@ -31,10 +31,14 @@
 - [「ChatGPT にマーケティングを手伝わせよう」シリーズ第6回：AI チャットボットに製品紹介を書かせるには？](https://www.youtube.com/watch?v=PPVyBed6UZI)（講演・AI好好用、2023）：AI に製品紹介の草稿を書かせ、セールスポイントを自分で補う手順。
 - [【EMS 起業・イノベーションオンライン講演】卒業生・鄭緯筌さん「心を動かすコンテンツマーケティング：商品やサービスの物語を語る」](https://www.youtube.com/watch?v=JCDC_B2uewo)（講演・臺大EMS臺大跨領域整合與創新高階主管碩士在職專班、2020）：内容で心を動かすマーケティングで、商品とサービスの物語を語る。
 
-## ポッドキャスト（19）
+## ポッドキャスト（24）
 
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.162 作文ゼロ点から執筆の王者へ feat.『人生の幸運は、すべて書くことから起きた』著者 郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（ポッドキャスト・Vista Cheng、2025）：作文ゼロ点から執筆の王者へ。主題文と加点論法の一つの書き方を学ぶ。
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：宋怡慧談創作靈感與寫作人生課。
 - [ポッドキャスト『Vista的小聲音』 EP.95 書くことで人生を書き換える feat.『7分間で心が豊かになる書く習慣』著者 劉滄碩](https://www.youtube.com/watch?v=d6JYLw4U-xA)（ポッドキャスト・Vista Cheng、2022）：『7分間で心が豊かになる書く習慣』を例に、書くことで自分を知る方法を語る。
+- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（ポッドキャスト・Vista的小聲音、2022）：少女凱倫談精進寫作技巧，以書寫展現個人品牌。
+- [《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z)（ポッドキャスト・Vista的小聲音、2022）：Lily 老師分享如何協助小朋友學好作文。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.75 書き手の題材選び、執筆、推敲 feat. 「編笑邊哭。」ファンページ運営者 B 編](https://www.youtube.com/watch?v=JfwGayBTTGA)（ポッドキャスト・Vista Cheng、2022）：題材選びから執筆、推敲まで、書き手の一連の流れを語る。
 - [ポッドキャスト『Vista的小聲音』 EP.56 行動喚起の設計をもう一度](https://www.youtube.com/watch?v=DhnLUwR2Rp0)（ポッドキャスト・Vista Cheng、2022）：行動喚起の設計を見直し、コピーを読んだ人が実際に動くようにする。
 - [ポッドキャスト『Vista的小聲音』 EP.55 コンテンツマーケティングの始め方](https://www.youtube.com/watch?v=0SMXHcT2flo)（ポッドキャスト・Vista Cheng、2022）：コンテンツマーケティングとは何か、どう始めるかを知る。
@@ -46,6 +50,7 @@
 - [ポッドキャスト『Vista的小聲音』 EP.42 なぜ今もブログを運営するのか](https://www.youtube.com/watch?v=1tSP4SCBjms)（ポッドキャスト・Vista Cheng、2022）：SNS 全盛の今、ブログは時代遅れか。続ける価値を考える。
 - [ポッドキャスト『Vista的小聲音』 EP.27 自分の文体の育て方](https://www.youtube.com/watch?v=ZIDmPaeICYU)（ポッドキャスト・Vista Cheng、2022）：性格、趣味、価値観を作品に込めて、自分の文体を育てる。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.25 読者の目を引くタイトルの書き方](https://www.youtube.com/watch?v=BovTJxOSsZM)（ポッドキャスト・Vista Cheng、2022）：読者の目を引くタイトルの書き方を学ぶ。
+- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（ポッドキャスト・Vista的小聲音、2022）：行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
 - [ポッドキャスト『Vista的小聲音』 EP.18 目を引く商品コピーの書き方](https://www.youtube.com/watch?v=1nPEfgoD49o)（ポッドキャスト・Vista Cheng、2022）：対象読者など三つの観点から、目を引く商品コピーを書く。
 - [ポッドキャスト『Vista的小聲音』 EP.17 書くことに味わいを加える方法](https://www.youtube.com/watch?v=AaqnDeyt8VM)（ポッドキャスト・Vista Cheng、2022）：理屈だけでなく感情を加えて、文章に味わいを出す。
 - [ポッドキャスト『Vista的小聲音』 EP.16 効果的な執筆の流れの作り方](https://www.youtube.com/watch?v=ynm0IHhw37I)（ポッドキャスト・Vista Cheng、2022）：コピー、資料、企画を書く前に、目的と対象読者を明確にする。

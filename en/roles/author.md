@@ -13,6 +13,7 @@ Follow the stations in this order. Pick a few items at each station, and open th
 You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
 
 - [Inspiration is a bonus, but ability is your duty: nine fields and a set of workflows where writing coaches proactively collect creative inspiration](https://www.vista.tw/en/blog/how-to-collect-creative-inspiration) (2026): Build a lasting inspiration bank from nine places to look and four things to observe.
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
 - ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) (2023): Use the nine-grid thinking method to develop stories and content.
 - [Topic Scaffold](https://writers.tw/tools/topic-scaffold/) (Tool): Fill in four fields to narrow an idea into a topic you can finish writing.
 - [Inspiration Passbook](https://lab.vista.tw/m/vault/) (Tool): Deposit ideas as they come; withdraw them by type when you write.
@@ -28,10 +29,10 @@ You write whatever comes to mind and readers drop off. Learn to arrange structur
 - ⭐ [Vista's Little Voice EP.75: How Writers Gather Material, Draft and Refine, feat. B-Bian, Who Runs the Facebook Page "編笑邊哭。"](https://www.youtube.com/watch?v=JfwGayBTTGA) (Podcast · Vista Cheng, 2022): A writer's full process, from gathering material to drafting and refining.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) (2024): Lay out scenes and details so your writing has pictures.
 - [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) (2024): Give your writing texture and layers through grainy, specific detail.
+- [Vista電子報 No.33：找到獨特視角，建構長文的論述能力](https://iamvista.substack.com/p/vista-no33) (2023): 黃惠如分享如何找到獨特視角，建構長文論述。
 - ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) (2023): Use the nine-grid thinking method to develop stories and content.
 - [Vista's Little Voice EP.17: How to Add Flavor to Your Writing](https://www.youtube.com/watch?v=AaqnDeyt8VM) (Podcast · Vista Cheng, 2022): Don't only reason; add emotion to give your writing flavor.
 - ["Vista Cocoon Diary": Write your own story](https://www.vista.tw/en/blog/vista-cocoon-diary-write-your-own) (2021): Learn to turn your own experiences into stories.
-- [Improving description skills: Learn from Banana Yoshimoto and create a sense of space in readers’ minds](https://www.vista.tw/en/blog/improving-description-skills-learn-from-banana) (2019): Learn description techniques that build a sense of space in the reader's mind.
 
 Everything at this station: [Station 02 · Structure and Storytelling](../stations/02-structure.md)
 
@@ -45,8 +46,8 @@ You want to write a book: from the proposal and pitching publishers to building 
 - [What the publishing industry really lacks is not exposure, but relationships](https://www.vista.tw/en/blog/publishing-industry-crisis) (2026): Why book marketing fades fast, and how nurturing reader relationships extends a new book's life.
 - [From book promotion to building an ecosystem of loyal fans: Pat Flynn’s all-round funnel marketing](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) (2025): From pre-launch groundwork to ongoing marketing, learn how authors build a loyal fan ecosystem.
 - [Creating Wealth with Words: What’s the Charm of Publishing a Book?](https://www.vista.tw/en/blog/creating-wealth-with-words-whats-the) (2024): Understand what publishing offers an author before deciding to write a book.
-- [High-Efficiency Life Business School New Book Interview, EP.008: "Copywriting Is Your Cash Superpower" (Author: Vista Cheng)](https://www.youtube.com/watch?v=ALQyfJkGi88) (Interview · Vista Cheng, 2022): New-book interview: which writing blocks this copywriting book tackles.
-- [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol) (Podcast · Vista的小聲音, 2024): 弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb) (Podcast · Vista的小聲音, 2023): 宋怡慧談創作靈感與寫作人生課。
 
 Everything at this station: [Station 07 · Publishing a Book and Author Career](../stations/07-book.md)
 
@@ -59,9 +60,9 @@ Turn writing into income: from freelancing and monetizing knowledge to running y
 - [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): Compare eight ways to monetize knowledge and estimate what to adjust for the Taiwan market.
 - [What creators really sell is not words: Listen to Lin Yutang's "Creator's Awakening Day." Realization Class", recalibrate your three-layer realization logic](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): Break earning from writing into three layers and see why the business model is the real leverage.
 - [Use the ABZ program to improve your writing skills](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): Use three plans, A, B and Z, to give your writing path both an offensive and a fallback strategy.
+- [Vista電子報 No.41：邁向獨立記者、撰稿者之路](https://iamvista.substack.com/p/vista-no41) (2023): 朱淑娟談從寫作到經營，成為獨立記者。
 - [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
 - [How Do You Start a Business from an Interest? The Writing Professional's Slash Career, ft. Writing Coach Vista (Polly's Slash Path #49)](https://www.youtube.com/watch?v=pSY2Sed5S6k) (Interview · 波莉的自主生活, 2021): One writer's experience of turning an interest into a slash career.
-- [Knowledge Paid Content Subscription Summit: You Shufan talks about five insights into engaging in paid knowledge services](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) (2019): Field observations on paid knowledge and content subscriptions, to help you judge whether it suits you.
 
 Everything at this station: [Station 09 · Writing as a Career](../stations/09-career.md)
 

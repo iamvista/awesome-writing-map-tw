@@ -4,7 +4,7 @@
 
 **这一站回答什么**：想到哪写到哪、读者看不下去，学会安排架构，把故事说得动人。
 
-共 41 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 43 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章（32）
+## 文章（34）
 
 - ⭐ [你不是不会说故事，只是没人告诉你故事有结构](https://www.vista.tw/blog/story-generator)（2026）：故事有结构，学会它就能把经验说得动人。
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把脑中网状想法转成读者走得完的线性文章。
@@ -42,8 +42,10 @@
 - [笔尖下的奇幻旅程：如何写出生动的旅游心得](https://www.vista.tw/blog/a-fantastic-journey-at-the-tip)（2024）：用生动细节写出让人想出发的旅游心得。
 - [营造生动的写作场景，从精心铺陈细节开始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：铺陈场景与细节，让文字有画面。
 - [掌握写作的细节，从雕琢颗粒感与层次感开始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用细节的颗粒感与层次感，让文字更立体。
+- [Vista电子报 No.33：找到独特视角，建构长文的论述能力](https://iamvista.substack.com/p/vista-no33)（2023）：黄惠如分享如何找到独特视角，建构长文论述。
 - [前《康健》杂志总编辑黄惠如谈长篇文章的写作方法](https://www.vista.tw/blog/huang-huiru-long-form-writing-method)（2023）：拆解长篇文章的写作方法与结构安排。
 - [《吃史》Podcast节目主持人詹皓宇谈如何运用「九宫格思考法」构思故事](https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu)（2023）：用九宫格思考法构思故事与内容。
+- [Vista电子报 No.13：拟定内容策略，让文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光写还不够，先拟定内容策略再产出。
 - [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大纲是为了确立方向，不必拘泥格式。
 - [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把开场白当成邀请函，用它抓住读者。
 - [告别「起承转合」，善用四个逻辑写出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference)（2022）：告别起承转合，用四种逻辑写商品文案。

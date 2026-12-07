@@ -4,7 +4,7 @@
 
 **这一站回答什么**：把写作变成收入，从接案、知识变现到经营自己的写作事业。
 
-共 21 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 22 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章（17）
+## 文章（18）
 
 - ⭐ [电子报经营完全指南：从选题、平台、成长到变现，写了 149 期之后的实战笔记](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：从选题、平台到变现，一份写电子报的完整做法。
 - [你的作品放在谁的地盘上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：专栏停刊的教训：把作品搬回自有通路，不押注别人的版面。
@@ -38,6 +38,7 @@
 - [透过写作，增加你的运气面积](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的观点，看写作如何增加被机会找到的机率。
 - [运用ABZ计划来精进写作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套计划，替写作这条路留好进攻与后备方案。
 - [媒体人朱淑娟：从写作到经营，如何成为专业型的记者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1)（2024）：了解记者如何从写作走到经营，成为专业工作者。
+- [Vista电子报 No.41：迈向独立记者、撰稿者之路](https://iamvista.substack.com/p/vista-no41)（2023）：朱淑娟谈从写作到经营，成为独立记者。
 - [经营企业自媒体，从化身「成长编辑」开始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming)（2022）：了解成长编辑的角色，用编辑思维经营企业自媒体。
 - [出版自己的书，当名片对外自我介绍](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的书当名片，建立对外的专业身分。
 - [《波莉的斜杠路》Podcast专访：Vista的写作职人路](https://www.vista.tw/blog/paulie-slash-path-podcast-interview)（2021）：了解写作职人的转型路径与接案经验。

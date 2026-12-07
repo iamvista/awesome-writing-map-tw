@@ -6,7 +6,7 @@
 
 **What this station answers**: Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.
 
-57 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+65 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (39)
+## Articles (46)
 
 - ⭐ [Why do copywriting written by AI always look like the editor's? It will be different if you add the four elements of role, mission, context and format.](https://www.vista.tw/en/blog/ai-copywriting-four-elements) (2026): Add role, task, context and format so AI copy stops sounding generic.
 - ⭐ [Four-step methodology for AI copywriting: from “correct but cold” to “making people want to click”](https://www.vista.tw/en/blog/ai-copywriting-method) (2026): Four steps that take apart copy structure and give AI drafts more warmth.
@@ -39,6 +39,8 @@ The maintainer's suggested order. Skip around as you need.
 - [Four steps to master the magic of copywriting](https://www.vista.tw/en/blog/four-steps-copywriting-magic) (2026): Write copy in four repeatable steps instead of school-essay improvisation.
 - [Welcome to "Vista Copywriting Health Check Tool"](https://www.vista.tw/en/blog/vista-copywriting-check-tool-release) (2026): Use the copy health check to find blind spots and tune copy that converts.
 - [Exclusive interview with Hansheng Radio's "FB News" program: Writing coach Vista teaches you to use ChatGPT to write engaging sales copy](https://www.vista.tw/en/blog/exclusive-interview-with-hansheng-radios-fb-news) (2025): Follow a writing coach to write engaging sales copy with ChatGPT.
+- [Vista電子報 No.85：用 AI 打造直擊人心的文案](https://iamvista.substack.com/p/vista-no85-ai) (2025): 讓 AI 成為創意夥伴，寫出直擊人心的文案。
+- [Vista電子報 No.83：你的行銷文案為何無法吸引眼球？](https://iamvista.substack.com/p/vista-no83) (2025): 行銷文案為何吸不到眼球，附百年模型搭配 AI 的用法。
 - [Grasp the five directions and write attractive product copy](https://www.vista.tw/en/blog/grasp-the-five-directions-and-write) (2025): Five directions for writing product copy that makes people want to buy.
 - ["Queen of Copywriting" Li Xinpin: Write a unique point of view so that everyone can see the beauty in front of us](https://www.vista.tw/en/blog/queen-of-copywriting-li-xinpin-write) (2025): Learn from an interview with a leading copywriter how to develop a distinct viewpoint.
 - [Understanding copywriting: starting from form, attributes and timing of use](https://www.vista.tw/en/blog/understanding-copywriting-starting-from-form-attributes) (2025): Understand copy's forms, attributes and when to use each.
@@ -47,6 +49,11 @@ The maintainer's suggested order. Skip around as you need.
 - [How to write copy for real estate advertising flyers](https://www.vista.tw/en/blog/how-to-write-copy-for-real) (2024): Write real-estate flyer copy that catches a passerby within two seconds.
 - [How to write opening copy? Create an irresistible celebration temptation](https://www.vista.tw/en/blog/how-to-write-opening-copy-create) (2024): Use details and incentives to write opening-day posts that draw people in.
 - [When writing social posts, don’t forget about emotional connection and brand integration](https://www.vista.tw/en/blog/when-writing-social-posts-dont-forget) (2024): Add an emotional connection to social posts and weave in the brand naturally.
+- [Vista電子報 No.44：掌握慢讀秒懂的原則，協助您寫出爆紅文章](https://iamvista.substack.com/p/vista-no44) (2023): 慢讀秒懂原則：文案力等於表達、說服與感動。
+- [Vista電子報 No.40：感動人心的品牌故事該如何寫？](https://iamvista.substack.com/p/vista-no40) (2023): 品牌故事如何寫，連結人並加深印象。
+- [Vista電子報 No.30：打造吸睛文案的內容策略](https://iamvista.substack.com/p/vista-no30) (2023): 文案設計與數位行銷講座，談吸睛文案的內容策略。
+- [Vista電子報 No.29：AI寫作煉金術](https://iamvista.substack.com/p/vista-no29ai) (2023): 益品書屋講座精華：AI 寫作的做法。
+- [Vista電子報 No.7：寫作，其實沒有那麼困難](https://iamvista.substack.com/p/vista-no7) (2022): 寫作沒那麼難，從現在培養文案力開始。
 - [How to write a great opening line?](https://www.vista.tw/en/blog/how-to-write-a-great-opening) (2022): Treat your opening as an invitation and use it to hook readers.
 - [Say goodbye to "original inheritance, transference", and make good use of four logics to write eye-catching product copy](https://www.vista.tw/en/blog/say-goodbye-to-original-inheritance-transference) (2022): Drop the four-part essay form and use four kinds of logic for product copy.
 - [Write a touching title to catch your eye.](https://www.vista.tw/en/blog/write-a-touching-title-to-catch) (2022): Write a title that moves readers and catches the eye.
@@ -68,7 +75,7 @@ The maintainer's suggested order. Skip around as you need.
 - [How to write copy for a sales page? Take the online course "Content Power: The Super Power of Building Brands" as an example](https://www.vista.tw/en/blog/how-to-write-copy-for-a) (2018): Use an online course as an example to take apart sales-page copy.
 - [The philosophy of news subscripting: before writing, think for three seconds](https://www.vista.tw/en/blog/the-philosophy-of-news-subscripting-before) (2017): Think for three seconds before titling, so news headlines don't confuse readers.
 
-## Videos, interviews and talks (16)
+## Videos, interviews and talks (17)
 
 - ⭐ [Vista's Little Voice EP.25: How to Write Titles That Catch Readers' Eyes](https://www.youtube.com/watch?v=BovTJxOSsZM) (Podcast · Vista Cheng, 2022): Learn to write titles that catch readers' eyes.
 - [A Bestselling Author Shows You How to Master AI Copywriting](https://www.youtube.com/watch?v=e4DXYaYPooE) (Own channel · Vista Cheng, 2024): Learn to ask AI specific, clear questions, and meet the chain-of-thought prompting framework.
@@ -83,6 +90,7 @@ The maintainer's suggested order. Skip around as you need.
 - [High-Efficiency Life Business School New Book Interview, EP.008: "Copywriting Is Your Cash Superpower" (Author: Vista Cheng)](https://www.youtube.com/watch?v=ALQyfJkGi88) (Interview · Vista Cheng, 2022): New-book interview: which writing blocks this copywriting book tackles.
 - [Vista's Little Voice EP.56: More on Designing Calls to Action](https://www.youtube.com/watch?v=DhnLUwR2Rp0) (Podcast · Vista Cheng, 2022): Design a call to action that gets readers to act after reading your copy.
 - [Vista's Little Voice EP.51: How to Write a Moving Brand Story](https://www.youtube.com/watch?v=50zfFEkej48) (Podcast · Vista Cheng, 2022): Learn what a brand story is and how to write a moving one.
+- [《Vista的小聲音》 EP.19 如何設計有效的行動呼籲](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d) (Podcast · Vista的小聲音, 2022): 行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。
 - [Vista's Little Voice EP.18: How to Write Eye-Catching Product Copy](https://www.youtube.com/watch?v=1nPEfgoD49o) (Podcast · Vista Cheng, 2022): Cover three aspects, including target audience, to write product copy that draws people in.
 - [An Editor-in-Chief Teaches You to Write Copy](https://www.youtube.com/watch?v=mhrjfHi_fIQ) (Own channel · Vista Cheng, 2019): Learn copy that moves people and the principles behind fan-page posts that convert.
 - [How Is Moving Copy Made? How to Write Eye-Catching, High-Converting Copy: Interview with Writing Expert Vista (M Perspective Chat Room #22)](https://www.youtube.com/watch?v=AlynSz-pd6E) (Interview · M觀點, 2018): Copy that moves people and converts starts with the audience and the benefit.

@@ -6,7 +6,7 @@
 
 **このステップで答えること**：書きたいのに書けない、数本で止まってしまう人へ。まず書くことを毎日できる小さな習慣にします。
 
-無料リソース 52 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 59 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（39）
+## 記事（44）
 
 - ⭐ [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration)（2026）：プロの書き手はひらめきを待たず、手順と習慣で書き始める。
 - ⭐ [フリーライティング：ライティングスキルを向上させるための最も低い敷居、食後5分で練習できる](https://www.vista.tw/ja/blog/freewriting-five-minute-start)（2026）：食後の五分間フリーライティングは、最もハードルの低い入門練習。
@@ -40,6 +40,7 @@
 - [アイデアは一度聞くと忘れてしまいますか?ライティングの規律を今日から使える 2 つの無料ツールに変えました](https://www.vista.tw/ja/blog/writing-discipline-tools)（2026）：二つの無料ツールで、書く規律を毎日できる練習に変える。
 - [字は醜いけど尊い 消えた墨跡に真実が隠されている](https://www.vista.tw/ja/blog/imperfect-writing-is-precious)（2026）：粗い下書きを受け入れ、修正と書き直しの中で書く力を鍛える。
 - [ツールへの不安に別れを告げる: ライターがシンプルなライティングに戻るために Ulysses を選ぶ理由](https://www.vista.tw/ja/blog/why-i-choose-ulysses-writing-app)（2026）：道具への不安を手放し、シンプルな環境で書くことに集中する。
+- [Vista電子報 No.102：告別工具焦慮，我選擇了大道至簡的寫作方式](https://iamvista.substack.com/p/vista-no102)（2026）：選用讓你忘記工具存在的寫作方式。
 - [ChatGPT をあなたのライティングコーチにしましょう!創造的なインスピレーションを始めるための 5 つのステップ](https://www.vista.tw/ja/blog/chatgpt-writing-coach)（2026）：五段階で ChatGPT を執筆コーチにし、ひらめきのスイッチを入れる。
 - [ライティングスキルを向上させるにはどうすればよいですか?](https://www.vista.tw/ja/blog/how-to-improve-writing-skills)（2025）：まず通じる表現を目指し、少しずつ書く力を伸ばす。
 - [自分の快適ゾーンから一歩出て、より多様な書き方やスタイルに挑戦してください](https://www.vista.tw/ja/blog/step-out-of-your-comfort-zone)（2025）：物語で理解を深め、より多様な書き方に挑戦する。
@@ -60,7 +61,11 @@
 - [コンテンツの作成は、思考、観察、そして多くの練習から始まります](https://www.vista.tw/ja/blog/content-creation-starts-with-thinking-observation)（2023）：コンテンツ作りは、思考、観察、そして多くの練習から始まる。
 - [上手に書くことを学びたいですか？ この 3 つの死角を避けるために注意してください](https://www.vista.tw/ja/blog/want-to-learn-to-write-well-1)（2023）：よくある三つの盲点を避け、文章修業の遠回りを防ぐ。
 - [効果的な執筆プロセスを作成する方法](https://www.vista.tw/ja/blog/how-to-create-an-effective-writing)（2023）：効果的な執筆の流れを作り、感じたことや情景を読者に伝える。
+- [Vista電子報 No.9：現在是學習寫作最好的時機](https://iamvista.substack.com/p/vista-no9)（2022）：現在就是學寫作的好時機，練習不會騙人。
 - [書く前にアウトラインを作成する必要がありますか?](https://www.vista.tw/ja/blog/do-you-need-to-make-an)（2022）：アウトラインは方向を定めるためのもので、形式にこだわらなくてよい。
+- [Vista電子報 No.8：善用文字的力量，讓夢想展翅高飛](https://iamvista.substack.com/p/vista-no8)（2022）：用文字連結各地讀者，讓夢想有出口。
+- [Vista電子報 No.7：寫作，其實沒有那麼困難](https://iamvista.substack.com/p/vista-no7)（2022）：寫作沒那麼難，從現在培養文案力開始。
+- [Vista電子報 No.6：踏上你的寫作新旅程](https://iamvista.substack.com/p/vista-no6)（2022）：後疫情時代，用文字表達觀點的寫作起步提醒。
 - [会社員なら必ず身につけておきたい「文章力」](https://www.vista.tw/ja/blog/writing-skills-that-every-office-worker)（2022）：会社員にとって文章力は、職場コミュニケーションの核になる力。
 - [「エコーメソッド」を使って素敵な記事を書いてみましょう](https://www.vista.tw/ja/blog/use-the-echo-method-to-help)（2022）：エコー法で手本を真似て学び、自分の文章を練る。
 - [コンテンツ作成の最初のレッスン: 卓越性を求める前に何かを追求し、出力して共有する勇気を持ちましょう](https://www.vista.tw/ja/blog/the-first-lesson-in-content-creation)（2022）：まず作ってから磨く。アウトプットと共有を恐れない。
@@ -68,7 +73,7 @@
 - [「ジョシー コーヒー サロン」ポッドキャスト インタビュー: Vista が語る、日常生活でライティング スキルを養う方法とは？ なぜ書くことはあらゆる分野で不可欠なスキルなのでしょうか?](https://www.vista.tw/ja/blog/josie-coffee-salon-podcast-interview-vista)（2021）：日々の積み重ねで書く力を養い、あらゆる仕事に書く力が必要な理由を知る。
 - [小学生に作文指導をして気づいた、作文の3原則](https://www.vista.tw/ja/blog/teaching-primary-school-students-to-write)（2019）：小学生に作文を教えて気づいた、三つの書く原則を紹介。
 
-## 動画・インタビュー・講演（10）
+## 動画・インタビュー・講演（12）
 
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.162 作文ゼロ点から執筆の王者へ feat.『人生の幸運は、すべて書くことから起きた』著者 郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（ポッドキャスト・Vista Cheng、2025）：作文ゼロ点から執筆の王者へ。主題文と加点論法の一つの書き方を学ぶ。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.75 書き手の題材選び、執筆、推敲 feat. 「編笑邊哭。」ファンページ運営者 B 編](https://www.youtube.com/watch?v=JfwGayBTTGA)（ポッドキャスト・Vista Cheng、2022）：題材選びから執筆、推敲まで、書き手の一連の流れを語る。
@@ -78,6 +83,8 @@
 - [読書人特集読書会『コピー力はあなたの稼ぐ力』インタビュー：ライティングコーチ Vista](https://www.youtube.com/watch?v=-j1IoxQ7BsI)（インタビュー・閱讀人 鄭俊德、2022）：『コピー力はあなたの稼ぐ力』と、書けない壁の突破について語る。
 - [ポッドキャスト『Vista的小聲音』 EP.95 書くことで人生を書き換える feat.『7分間で心が豊かになる書く習慣』著者 劉滄碩](https://www.youtube.com/watch?v=d6JYLw4U-xA)（ポッドキャスト・Vista Cheng、2022）：『7分間で心が豊かになる書く習慣』を例に、書くことで自分を知る方法を語る。
 - [Vista に学ぶ執筆：四つのシンプルな心得](https://www.youtube.com/watch?v=9BUvqt5WHTY)（自主制作・Vista Cheng、2022）：書く際の三つの盲点を避け、四つのシンプルな心得で書き始める。
+- [《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（ポッドキャスト・Vista的小聲音、2022）：少女凱倫談精進寫作技巧，以書寫展現個人品牌。
+- [《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z)（ポッドキャスト・Vista的小聲音、2022）：Lily 老師分享如何協助小朋友學好作文。
 - [ポッドキャスト『Vista的小聲音』 EP.16 効果的な執筆の流れの作り方](https://www.youtube.com/watch?v=ynm0IHhw37I)（ポッドキャスト・Vista Cheng、2022）：コピー、資料、企画を書く前に、目的と対象読者を明確にする。
 - [ポッドキャスト『Vista的小聲音』 EP.13 記事を速く上手に書く方法](https://www.youtube.com/watch?v=H619uR5qASc)（ポッドキャスト・Vista Cheng、2022）：一本の記事に何時間もかかる悩みに、速く書くコツを学ぶ。
 

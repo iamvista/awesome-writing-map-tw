@@ -4,7 +4,7 @@
 
 **这一站回答什么**：想写却写不出来，或写了几篇就停，先把写作变成每天做得到的小事。
 
-共 52 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 59 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章（39）
+## 文章（44）
 
 - ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
 - ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
@@ -38,6 +38,7 @@
 - [观念听过就忘？我把写作纪律，做成了两个你今天就能用的免费工具](https://www.vista.tw/blog/writing-discipline-tools)（2026）：用两个免费工具，把写作纪律变成每天可做的练习。
 - [写得丑，反而珍贵：那些涂改的墨渍里，藏着写作的真相](https://www.vista.tw/blog/imperfect-writing-is-precious)（2026）：接受粗糙的草稿，从涂改与重写中练出写作力。
 - [Ulysses 使用心得：一个作家为何告别工具焦虑，选择 Ulysses 回归简单写作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app)（2026）：放下工具焦虑，用简单环境专心动笔。
+- [Vista电子报 No.102：告别工具焦虑，我选择了大道至简的写作方式](https://iamvista.substack.com/p/vista-no102)（2026）：选用让你忘记工具存在的写作方式。
 - [让 ChatGPT 当你的写作教练！五步骤启动创作灵感](https://www.vista.tw/blog/chatgpt-writing-coach)（2026）：用五步骤让 ChatGPT 担任写作教练并启动灵感。
 - [如何提升写作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills)（2025）：先求通顺表达，再逐步练习提升写作能力。
 - [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用说故事强化认知，尝试更多元的写作型态。
@@ -58,7 +59,11 @@
 - [内容创作，从思考、观摩与大量练习开始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation)（2023）：内容创作从思考、观摩与大量练习开始。
 - [想学好写作？请小心避免这三个盲点](https://www.vista.tw/blog/want-to-learn-to-write-well-1)（2023）：避开三个常见盲点，写作学习才不走冤枉路。
 - [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的写作流程，把感受与场景写给读者。
+- [Vista电子报 No.9：现在是学习写作最好的时机](https://iamvista.substack.com/p/vista-no9)（2022）：现在就是学写作的好时机，练习不会骗人。
 - [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大纲是为了确立方向，不必拘泥格式。
+- [Vista电子报 No.8：善用文字的力量，让梦想展翅高飞](https://iamvista.substack.com/p/vista-no8)（2022）：用文字连结各地读者，让梦想有出口。
+- [Vista电子报 No.7：写作，其实没有那么困难](https://iamvista.substack.com/p/vista-no7)（2022）：写作没那么难，从现在培养文案力开始。
+- [Vista电子报 No.6：踏上你的写作新旅程](https://iamvista.substack.com/p/vista-no6)（2022）：后疫情时代，用文字表达观点的写作起步提醒。
 - [上班族都应该具备的「写作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要写作力，这是职场沟通的核心能力。
 - [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿写学习对象，练出自己的文章。
 - [内容创作的第一堂课：先求有再求好，勇于输出与分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation)（2022）：先求有再求好，勇于输出与分享。
@@ -66,7 +71,7 @@
 - [「乔西咖啡沙龙」Podcast专访：Vista谈如何在日常中培养写作力？为何写作是各行各业必备能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista)（2021）：从日常培养写作力，理解为何各行各业都需要写作。
 - [教小学生写作文，让我体会三个写作的原则](https://www.vista.tw/blog/teaching-primary-school-students-to-write)（2019）：从教小学生写作文，体会三个写作原则。
 
-## 影片、访谈与讲座（10）
+## 影片、访谈与讲座（12）
 
 - ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
 - ⭐ [《Vista的小声音》 EP.75 写作者如何取材、执笔和推敲 feat. 「编笑边哭。」粉丝专页经营者B编](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：从取材、执笔到推敲，谈写作者的完整写作流程
@@ -76,6 +81,8 @@
 - [阅读人专题读书会 《文案力就是你的钞能力》专访 写作教练Vista](https://www.youtube.com/watch?v=-j1IoxQ7BsI)（访谈・阅读人 郑俊德，2022）：谈《文案力就是你的钞能力》与突破写作瓶颈
 - [《Vista的小声音》 EP.95 如何透过写作改写人生 feat. 《7分钟丰盛心灵写作》作者刘沧硕](https://www.youtube.com/watch?v=d6JYLw4U-xA)（Podcast・Vista Cheng，2022）：从《7分钟丰盛心灵写作》谈如何透过写作认识自己
 - [跟Vista学写作：四个简单心法与你分享](https://www.youtube.com/watch?v=9BUvqt5WHTY)（自制节目・Vista Cheng，2022）：避开写作三个盲点，用四个简单心法开始动笔
+- [《Vista的小声音》 EP.90 如何透过书写展现力量 feat. 《15分钟写出爆红千字文》作者少女凯伦](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（Podcast・Vista的小声音，2022）：少女凯伦谈精进写作技巧，以书写展现个人品牌。
+- [《Vista的小声音》 EP.81 小朋友如何学好作文 feat. 「Like创思作文教室」创办人Lily老师](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z)（Podcast・Vista的小声音，2022）：Lily 老师分享如何协助小朋友学好作文。
 - [《Vista的小声音》 EP.16 如何建立有效的写作流程](https://www.youtube.com/watch?v=ynm0IHhw37I)（Podcast・Vista Cheng，2022）：写文案、简报或企划前，先想清楚目的与目标受众
 - [《Vista的小声音》 EP.13 如何快速写好文章](https://www.youtube.com/watch?v=H619uR5qASc)（Podcast・Vista Cheng，2022）：针对写一篇文章动辄花数小时的困扰，学习快速写好文章
 

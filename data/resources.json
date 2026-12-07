@@ -3567,6 +3567,421 @@
     "paid": false
   },
   {
+    "id": "nl-vista-no6",
+    "kind": "article",
+    "title": "Vista電子報 No.6：踏上你的寫作新旅程",
+    "url": "https://iamvista.substack.com/p/vista-no6",
+    "date": "2022-10-19",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "後疫情時代，用文字表達觀點的寫作起步提醒。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no7",
+    "kind": "article",
+    "title": "Vista電子報 No.7：寫作，其實沒有那麼困難",
+    "url": "https://iamvista.substack.com/p/vista-no7",
+    "date": "2022-10-26",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "copywriting"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "寫作沒那麼難，從現在培養文案力開始。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no8",
+    "kind": "article",
+    "title": "Vista電子報 No.8：善用文字的力量，讓夢想展翅高飛",
+    "url": "https://iamvista.substack.com/p/vista-no8",
+    "date": "2022-11-02",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用文字連結各地讀者，讓夢想有出口。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no9",
+    "kind": "article",
+    "title": "Vista電子報 No.9：現在是學習寫作最好的時機",
+    "url": "https://iamvista.substack.com/p/vista-no9",
+    "date": "2022-11-09",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "現在就是學寫作的好時機，練習不會騙人。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no10",
+    "kind": "article",
+    "title": "Vista電子報 No.10：打造長青內容，讓你被全世界看見",
+    "url": "https://iamvista.substack.com/p/vista-no10",
+    "date": "2022-11-16",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "好內容需要時間發酵，打造長青內容的觀念。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no13",
+    "kind": "article",
+    "title": "Vista電子報 No.13：擬定內容策略，讓文章更吸睛",
+    "url": "https://iamvista.substack.com/p/vista-no13",
+    "date": "2022-12-07",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "光寫還不夠，先擬定內容策略再產出。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no16",
+    "kind": "article",
+    "title": "Vista電子報 No.16：尋找寫作的靈感，從這裡開始做起",
+    "url": "https://iamvista.substack.com/p/vista-no16",
+    "date": "2022-12-28",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "建立靈感資料庫，讓寫作點子信手拈來。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no22",
+    "kind": "article",
+    "title": "Vista電子報 No.22：揭秘！搜集靈感的好方法",
+    "url": "https://iamvista.substack.com/p/vista-no22",
+    "date": "2023-02-10",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "介紹搜集寫作靈感的好方法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no29ai",
+    "kind": "article",
+    "title": "Vista電子報 No.29：AI寫作煉金術",
+    "url": "https://iamvista.substack.com/p/vista-no29ai",
+    "date": "2023-06-30",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "益品書屋講座精華：AI 寫作的做法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no30",
+    "kind": "article",
+    "title": "Vista電子報 No.30：打造吸睛文案的內容策略",
+    "url": "https://iamvista.substack.com/p/vista-no30",
+    "date": "2023-07-08",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "文案設計與數位行銷講座，談吸睛文案的內容策略。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no33",
+    "kind": "article",
+    "title": "Vista電子報 No.33：找到獨特視角，建構長文的論述能力",
+    "url": "https://iamvista.substack.com/p/vista-no33",
+    "date": "2023-08-01",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "黃惠如分享如何找到獨特視角，建構長文論述。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no39",
+    "kind": "article",
+    "title": "Vista電子報 No.39：建立靈感資料庫，讓神奇的點子信手拈來",
+    "url": "https://iamvista.substack.com/p/vista-no39",
+    "date": "2023-09-14",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "學習觀察與整理資訊，突破創作瓶頸。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no40",
+    "kind": "article",
+    "title": "Vista電子報 No.40：感動人心的品牌故事該如何寫？",
+    "url": "https://iamvista.substack.com/p/vista-no40",
+    "date": "2023-09-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "品牌故事如何寫，連結人並加深印象。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no41",
+    "kind": "article",
+    "title": "Vista電子報 No.41：邁向獨立記者、撰稿者之路",
+    "url": "https://iamvista.substack.com/p/vista-no41",
+    "date": "2023-10-27",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "朱淑娟談從寫作到經營，成為獨立記者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no43",
+    "kind": "article",
+    "title": "Vista電子報 No.43：協助規劃發文方向，讓你的內容閃閃發光",
+    "url": "https://iamvista.substack.com/p/vista-no43",
+    "date": "2023-11-22",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用內容行事曆規劃發文方向。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no44",
+    "kind": "article",
+    "title": "Vista電子報 No.44：掌握慢讀秒懂的原則，協助您寫出爆紅文章",
+    "url": "https://iamvista.substack.com/p/vista-no44",
+    "date": "2023-11-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "慢讀秒懂原則：文案力等於表達、說服與感動。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no59ai",
+    "kind": "article",
+    "title": "Vista電子報 No.59：擁抱AI寫作，從點點點到思維鏈的應用",
+    "url": "https://iamvista.substack.com/p/vista-no59ai",
+    "date": "2024-06-20",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "從簡單提示到思維鏈，運用 AI 協助寫作。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no83",
+    "kind": "article",
+    "title": "Vista電子報 No.83：你的行銷文案為何無法吸引眼球？",
+    "url": "https://iamvista.substack.com/p/vista-no83",
+    "date": "2025-06-07",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "行銷文案為何吸不到眼球，附百年模型搭配 AI 的用法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no85-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.85：用 AI 打造直擊人心的文案",
+    "url": "https://iamvista.substack.com/p/vista-no85-ai",
+    "date": "2025-06-20",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "讓 AI 成為創意夥伴，寫出直擊人心的文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no93",
+    "kind": "article",
+    "title": "Vista電子報 No.93：打開你的好奇心，靈感就會靠過來",
+    "url": "https://iamvista.substack.com/p/vista-no93",
+    "date": "2025-10-10",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "打開好奇心，練出可複製的創作工作流。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no102",
+    "kind": "article",
+    "title": "Vista電子報 No.102：告別工具焦慮，我選擇了大道至簡的寫作方式",
+    "url": "https://iamvista.substack.com/p/vista-no102",
+    "date": "2026-01-24",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "選用讓你忘記工具存在的寫作方式。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no106-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.106：我用 AI 搭出內容生產線，讓產能直接翻倍",
+    "url": "https://iamvista.substack.com/p/vista-no106-ai",
+    "date": "2026-02-16",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "分享用 AI 搭出內容生產線的做法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-vista-no113-prompt-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.113：從下 Prompt 到建立系統，你的內容產製該升級了",
+    "url": "https://iamvista.substack.com/p/vista-no113-prompt-ai",
+    "date": "2026-05-03",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "從單次下提示升級為內容產製系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "writers-deai-checklist",
     "kind": "handbook",
     "title": "中文寫作去 AI 味檢查表",
@@ -5290,6 +5705,108 @@
       "creator"
     ],
     "takeaway": "聊為何要經營自媒體，以及如何分享興趣與專業",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pod-ep141",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista的小聲音",
+    "title": "《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹",
+    "url": "https://open.firstory.me/story/clrppbav701x601033n36hgol",
+    "date": "2024-01-23",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "book"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "弘丹分享讀書變現與維持高品質內容產出。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pod-ep137",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista的小聲音",
+    "title": "《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧",
+    "url": "https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb",
+    "date": "2023-11-16",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "book"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "宋怡慧談創作靈感與寫作人生課。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pod-ep90",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista的小聲音",
+    "title": "《Vista的小聲音》 EP.90 如何透過書寫展現力量 feat. 《15分鐘寫出爆紅千字文》作者少女凱倫",
+    "url": "https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5",
+    "date": "2022-09-13",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "少女凱倫談精進寫作技巧，以書寫展現個人品牌。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pod-ep81",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista的小聲音",
+    "title": "《Vista的小聲音》 EP.81 小朋友如何學好作文 feat. 「Like創思作文教室」創辦人Lily老師",
+    "url": "https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z",
+    "date": "2022-07-19",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "Lily 老師分享如何協助小朋友學好作文。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pod-ep19",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista的小聲音",
+    "title": "《Vista的小聲音》 EP.19 如何設計有效的行動呼籲",
+    "url": "https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d",
+    "date": "2022-01-19",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "行動呼籲怎麼寫、怎麼設計，才能讓讀者採取行動。",
     "featured": false,
     "paid": false
   },

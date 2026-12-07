@@ -6,7 +6,7 @@
 
 **このステップで答えること**：書くことを収入に変えます。案件の受注、知識の収益化から、自分の執筆事業の運営まで。
 
-無料リソース 21 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 22 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（17）
+## 記事（18）
 
 - ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)（2026）：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
 - [あなたの作品は誰の縄張りにありますか？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：連載終了の教訓：他人の紙面に賭けず、作品を自分のチャネルに移す。
@@ -40,6 +40,7 @@
 - [書くことで幸運の領域を拡大する](https://www.vista.tw/ja/blog/increase-your-luck-area-through-writing)（2024）：Naval の考え方から、書くことが機会に見つけてもらう確率を上げる理由を知る。
 - [ABZ プログラムを使用してライティング スキルを向上させましょう](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。
 - [メディア関係者 朱樹娟: 執筆からマネジメントまで、プロのジャーナリストになるには](https://www.vista.tw/ja/blog/media-person-zhu-shujuan-from-writing-1)（2024）：記者が書く仕事から運営へ進む道のりと、プロとしての姿勢を知る。
+- [Vista電子報 No.41：邁向獨立記者、撰稿者之路](https://iamvista.substack.com/p/vista-no41)（2023）：朱淑娟談從寫作到經營，成為獨立記者。
 - [企業のセルフメディア運営は「グロースエディター」になることから始まる](https://www.vista.tw/ja/blog/managing-corporate-self-media-starts-from-becoming)（2022）：グロースエディターの役割を知り、編集の視点で企業の自分メディアを運営する。
 - [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
 - [ポッドキャスト「Polly's Slash Path」インタビュー: ビスタのライターへの道](https://www.vista.tw/ja/blog/paulie-slash-path-podcast-interview)（2021）：書き手の転身の道のりと、案件を受ける経験を知る。

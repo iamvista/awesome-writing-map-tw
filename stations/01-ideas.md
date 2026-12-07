@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：不知道要寫什麼，或寫出來跟別人都一樣，從觀察、筆記到找出自己的觀點。
 
-共 27 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 32 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（20）
+## 文章（24）
 
 - ⭐ [沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門](https://www.vista.tw/blog/writing-without-inspiration)（2026）：專業寫作者不等靈感，靠流程與習慣動筆。
 - [讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記](https://www.vista.tw/blog/output-note)（2026）：把讀過的書寫成可行動的輸出筆記。
@@ -32,6 +32,7 @@
 - [靈感是加分，能力才是本分：寫作教練主動收集創作靈感的九個場域與一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration)（2026）：用九個場域與四個觀察重點，建立長期可用的靈感庫。
 - [AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬運與原創，用深度與真實站穩個人內容。
 - [搜集靈感，從善用 ChatGPT 開始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making)（2025）：用 ChatGPT 協助搜集與延伸寫作靈感。
+- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
 - [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)（2025）：採訪時以終為始記錄，並把筆記轉成深度報導。
 - [「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：從文案天后的訪談，學習如何寫出獨特觀點。
 - [打造職場寫作力，從做筆記開始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with)（2025）：從做筆記練起，簡明記錄會議與講座重點。
@@ -43,13 +44,17 @@
 - [提升寫作能力，從打造輸入與輸出系統開始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building)（2024）：建立輸入與輸出系統，穩定提升寫作能力。
 - [透過水平思考精進寫作：來一場思維的冒險](https://www.vista.tw/blog/improving-writing-through-lateral-thinking-a)（2024）：用水平思考打破慣性，找到新的寫作角度。
 - [解鎖靈感：找到你的寫作主題和方向](https://www.vista.tw/blog/unlock-inspiration-find-your-writing-theme)（2024）：從興趣與經驗中，找到寫作主題與方向。
+- [Vista電子報 No.39：建立靈感資料庫，讓神奇的點子信手拈來](https://iamvista.substack.com/p/vista-no39)（2023）：學習觀察與整理資訊，突破創作瓶頸。
 - [《吃史》Podcast節目主持人詹皓宇談如何運用「九宮格思考法」構思故事](https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu)（2023）：用九宮格思考法構思故事與內容。
+- [Vista電子報 No.22：揭秘！搜集靈感的好方法](https://iamvista.substack.com/p/vista-no22)（2023）：介紹搜集寫作靈感的好方法。
+- [Vista電子報 No.16：尋找寫作的靈感，從這裡開始做起](https://iamvista.substack.com/p/vista-no16)（2022）：建立靈感資料庫，讓寫作點子信手拈來。
 - [你會組織靈感嗎？Vista教你打造靈感資料庫](https://www.vista.tw/blog/can-you-organize-inspiration-vista-teaches)（2022）：建立靈感資料庫，讓素材隨時可取用。
 - [如何讓文章更有內涵？以利他為核心，透過書寫傳遞價值](https://www.vista.tw/blog/how-to-make-the-article-more)（2018）：以利他為核心，透過書寫傳遞價值。
 
-## 影片、訪談與講座（3）
+## 影片、訪談與講座（4）
 
 - [探索靈感的奇妙旅程：與Vista一起運用生成式AI工具來搜集靈感](https://www.youtube.com/watch?v=WHbZJXqWqa8)（自製節目・Vista Cheng，2024）：示範用生成式 AI 工具，搜集日常生活中稍縱即逝的靈感
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（Podcast・Vista的小聲音，2023）：宋怡慧談創作靈感與寫作人生課。
 - [搜集靈感的六個方法](https://www.youtube.com/watch?v=S0IbShZwBmo)（自製節目・Vista Cheng，2022）：用六個方法搜集靈感，例如觀摩標語文案、逛生活消費場域
 - [《Vista的小聲音》 EP.14 如何建立靈感資料庫](https://www.youtube.com/watch?v=ATCecQuS-Ys)（Podcast・Vista Cheng，2022）：建立靈感資料庫，不必過度依賴靈感也能穩定創作
 

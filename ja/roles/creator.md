@@ -32,9 +32,9 @@
 - [インスピレーションはボーナスですが、能力はあなたの義務です: ライティング コーチが創造的なインスピレーションを積極的に収集する 9 つのフィールドと一連のワークフロー](https://www.vista.tw/ja/blog/how-to-collect-creative-inspiration)（2026）：九つの場と四つの観察ポイントで、長く使えるアイデア帳を作る。
 - [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation)（2026）：転載と独自性を見分け、深さと本物らしさで個人の発信を立てる。
 - [インスピレーションを集めて、ChatGPT を上手に活用して始めましょう](https://www.vista.tw/ja/blog/gather-inspiration-and-start-by-making)（2025）：ChatGPT を使って、執筆のひらめきを集め、広げる。
+- [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
 - [「コピーライティングの女王」リー・シンピン：誰もが目の前の美しさを理解できるように、独自の視点を書いてください](https://www.vista.tw/ja/blog/queen-of-copywriting-li-xinpin-write)（2025）：コピーの女王へのインタビューから、独自の視点の書き方を学ぶ。
 - [自分の意見を表明し、記事をはっきりと伝える勇気を持ってください](https://www.vista.tw/ja/blog/have-the-courage-to-express-your)（2025）：意見を表明する勇気を持てば、文章に重みが出る。
-- [カードボックスのメモ取り方法を使用して知識の複利を生み出す](https://www.vista.tw/ja/blog/use-the-card-box-note-taking-method)（2024）：カードボックス式メモ術で知識を蓄え、執筆の素材にする。
 
 このステップのすべてのリソース：[ステップ 01｜題材と視点を見つける](../stations/01-ideas.md)
 

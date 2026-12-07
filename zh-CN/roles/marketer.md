@@ -47,7 +47,7 @@
 - [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把报表数据讲成商业故事，说服决策者。
 - [食品行销，善用 AI 说故事](https://www.vista.tw/blog/food-marketing-make-good-use-of)（2025）：用 AI 协助食品品牌发想并写出行销故事。
 - [探索文字的力量：让你的故事感动全世界](https://www.vista.tw/blog/discover-the-power-of-words-let)（2024）：示范社群故事文案的写作要点。
-- [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把开场白当成邀请函，用它抓住读者。
+- [Vista电子报 No.13：拟定内容策略，让文章更吸睛](https://iamvista.substack.com/p/vista-no13)（2022）：光写还不够，先拟定内容策略再产出。
 
 看这一站的全部资源：[第 02 站｜结构与说故事](../stations/02-structure.md)
 

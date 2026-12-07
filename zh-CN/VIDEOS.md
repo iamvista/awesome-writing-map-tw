@@ -2,7 +2,7 @@
 
 # 影片、访谈与讲座
 
-共 55 支，依类型分组，新的在前。著作权属于各频道。
+共 60 支，依类型分组，新的在前。著作权属于各频道。
 
 ## 访谈（12）
 
@@ -29,10 +29,14 @@
 - [「叫ChatGPT帮你做行销」系列之六：如何让AI聊天机器人帮你写产品简介？](https://www.youtube.com/watch?v=PPVyBed6UZI)（讲座・AI好好用，2023）：示范让 AI 起草产品简介，再由你补上卖点
 - [【EMS创业创新线上演讲】郑纬筌校友分享「内容感动行销：帮你的商品、服务说个好故事」](https://www.youtube.com/watch?v=JCDC_B2uewo)（讲座・台大EMS台大跨领域整合与创新高阶主管硕士在职专班，2020）：用内容感动行销，帮商品与服务说个好故事
 
-## Podcast（19）
+## Podcast（24）
 
 - ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
+- [《Vista的小声音》 EP.141 如何透过读书变现 feat. 《读书变现的创作法则》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（Podcast・Vista的小声音，2024）：弘丹分享读书变现与维持高品质内容产出。
+- [《Vista的小声音》 EP.137 跟着宋怡慧老师踏上创作之旅 feat. 《一笔入魂：怡慧老师的创作人生课》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（Podcast・Vista的小声音，2023）：宋怡慧谈创作灵感与写作人生课。
 - [《Vista的小声音》 EP.95 如何透过写作改写人生 feat. 《7分钟丰盛心灵写作》作者刘沧硕](https://www.youtube.com/watch?v=d6JYLw4U-xA)（Podcast・Vista Cheng，2022）：从《7分钟丰盛心灵写作》谈如何透过写作认识自己
+- [《Vista的小声音》 EP.90 如何透过书写展现力量 feat. 《15分钟写出爆红千字文》作者少女凯伦](https://open.firstory.me/story/cl7zwm2nm0aqc01wi9pha39h5)（Podcast・Vista的小声音，2022）：少女凯伦谈精进写作技巧，以书写展现个人品牌。
+- [《Vista的小声音》 EP.81 小朋友如何学好作文 feat. 「Like创思作文教室」创办人Lily老师](https://open.firstory.me/story/cl5ritymd046701zx67ez2o4z)（Podcast・Vista的小声音，2022）：Lily 老师分享如何协助小朋友学好作文。
 - ⭐ [《Vista的小声音》 EP.75 写作者如何取材、执笔和推敲 feat. 「编笑边哭。」粉丝专页经营者B编](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：从取材、执笔到推敲，谈写作者的完整写作流程
 - [《Vista的小声音》 EP.56 再谈行动呼吁的设计](https://www.youtube.com/watch?v=DhnLUwR2Rp0)（Podcast・Vista Cheng，2022）：设计行动呼吁，激发读者看完文案后真正采取行动
 - [《Vista的小声音》 EP.55 如何开始做内容行销](https://www.youtube.com/watch?v=0SMXHcT2flo)（Podcast・Vista Cheng，2022）：认识什么是内容行销，以及如何开始做
@@ -44,6 +48,7 @@
 - [《Vista的小声音》 EP.42 为何现在还要经营部落格](https://www.youtube.com/watch?v=1tSP4SCBjms)（Podcast・Vista Cheng，2022）：社群兴起后部落格是否过时，为何仍值得经营
 - [《Vista的小声音》 EP.27 如何营造个人的写作风格](https://www.youtube.com/watch?v=ZIDmPaeICYU)（Podcast・Vista Cheng，2022）：把性格、趣味与价值观融入作品，营造个人写作风格
 - ⭐ [《Vista的小声音》 EP.25 如何写出能够抓住读者眼球的标题](https://www.youtube.com/watch?v=BovTJxOSsZM)（Podcast・Vista Cheng，2022）：学习写出能抓住读者眼球的标题
+- [《Vista的小声音》 EP.19 如何设计有效的行动呼吁](https://open.firstory.me/story/ckykubl5q0g3r0934n1jjo39d)（Podcast・Vista的小声音，2022）：行动呼吁怎么写、怎么设计，才能让读者采取行动。
 - [《Vista的小声音》 EP.18 如何写出吸睛的商品文案](https://www.youtube.com/watch?v=1nPEfgoD49o)（Podcast・Vista Cheng，2022）：掌握目标受众等三个面向，写出吸引人的商品文案
 - [《Vista的小声音》 EP.17 如何为写作增添风味](https://www.youtube.com/watch?v=AaqnDeyt8VM)（Podcast・Vista Cheng，2022）：文章别只讲道理，加入情感为写作增添风味
 - [《Vista的小声音》 EP.16 如何建立有效的写作流程](https://www.youtube.com/watch?v=ynm0IHhw37I)（Podcast・Vista Cheng，2022）：写文案、简报或企划前，先想清楚目的与目标受众

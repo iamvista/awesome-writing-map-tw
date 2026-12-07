@@ -49,7 +49,7 @@ You write whatever comes to mind and readers drop off. Learn to arrange structur
 - [Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI ​​era](https://www.vista.tw/en/blog/precise-data-storytelling-monetize-reports) (2026): Turn report data into a business story that persuades decision-makers.
 - [Food marketing, making good use of AI to tell stories](https://www.vista.tw/en/blog/food-marketing-make-good-use-of) (2025): Use AI to brainstorm for a food brand and write its marketing story.
 - [Discover the power of words: let your story touch the world](https://www.vista.tw/en/blog/discover-the-power-of-words-let) (2024): Shows the key points of writing story-driven social copy.
-- [How to write a great opening line?](https://www.vista.tw/en/blog/how-to-write-a-great-opening) (2022): Treat your opening as an invitation and use it to hook readers.
+- [Vista電子報 No.13：擬定內容策略，讓文章更吸睛](https://iamvista.substack.com/p/vista-no13) (2022): 光寫還不夠，先擬定內容策略再產出。
 
 Everything at this station: [Station 02 · Structure and Storytelling](../stations/02-structure.md)
 

@@ -2,9 +2,9 @@
 
 # 全部文章
 
-共 194 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
+共 217 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
 
-## 2026（56）
+## 2026（59）
 
 | 文章 | 站别 |
 |---|---|
@@ -42,12 +42,14 @@
 | [灵感不会等你：用 MCP 串接 Voicenotes 与内容产制 Skills，把语音变成文章的完整方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [创作者真正在卖的不是文字：听林郁棠《创作者觉醒日．变现班》，重新校准你的三层变现逻辑](https://www.vista.tw/blog/creator-awakening-monetization-levels) | [09](stations/09-career.md)、[05](stations/05-content.md) |
 | [AI 时代真正拉开差距的，从来不是一问一答，而是建立内容产制系统](https://www.vista.tw/blog/ai-content-production-system) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
+| [Vista电子报 No.113：从下 Prompt 到建立系统，你的内容产制该升级了](https://iamvista.substack.com/p/vista-no113-prompt-ai) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports) | [08](stations/08-professional.md)、[02](stations/02-structure.md) |
 | ⭐ [AI 文案写作的四步骤方法论：从写得正确但没温度，到让人想多看两眼](https://www.vista.tw/blog/ai-copywriting-method) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | [我如何设计一套 AI 发布流水线：6 个阶段，让写文章从 4 小时缩短到 40 分钟](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [当 AI 感文章满天飞：你不是写得不够好，而是太容易被替代](https://www.vista.tw/blog/ai-feeling-content-irreplaceable) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | ⭐ [黄惠如谈写作心法：养一座池塘，让精练短文信手拈来](https://www.vista.tw/blog/huang-huiru-short-writing-method) | [04](stations/04-editing.md)、[08](stations/08-professional.md) |
 | [我读《社会科学研究与论文写作》的八个醒脑瞬间：从认知校正到投稿系统化](https://www.vista.tw/blog/social-science-research-writing-tsai) | [08](stations/08-professional.md) |
+| [Vista电子报 No.106：我用 AI 搭出内容生产线，让产能直接翻倍](https://iamvista.substack.com/p/vista-no106-ai) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [当 AI 不只帮你写，还帮你研究、排版和发布：我用 Claude Code 打造的内容生产线](https://www.vista.tw/blog/claude-code-content-creation-workflow) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [我用 AI 搭建一整条内容生产线：让一篇文章自动变成六种产出](https://www.vista.tw/blog/ai-content-factory-system) | [05](stations/05-content.md)、[06](stations/06-ai.md) |
 | [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation) | [05](stations/05-content.md)、[01](stations/01-ideas.md) |
@@ -58,6 +60,7 @@
 | [周末完成论文初稿的秘密：从 Prof. David Stuckler 学到的「逆写备料」五步流程](https://www.vista.tw/blog/weekend-paper-writing-five-step-method) | [08](stations/08-professional.md) |
 | [从选择期刊到掌控学术命运：一套可复制的投稿策略](https://www.vista.tw/blog/journal-selection-strategy) | [08](stations/08-professional.md)、[07](stations/07-book.md) |
 | [Ulysses 使用心得：一个作家为何告别工具焦虑，选择 Ulysses 回归简单写作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app) | [00](stations/00-start.md) |
+| [Vista电子报 No.102：告别工具焦虑，我选择了大道至简的写作方式](https://iamvista.substack.com/p/vista-no102) | [00](stations/00-start.md) |
 | [当 AI 成为我的编辑：一位创作者如何用 AI 找回被搁置多年的内容计划](https://www.vista.tw/blog/ai-as-my-editor) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | [Ulysses + Claude + MCP：打造 AI 驱动的智慧写作系统，让产出效率翻倍](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow) | [06](stations/06-ai.md) |
 | ⭐ [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability) | [03](stations/03-copywriting.md)、[06](stations/06-ai.md) |
@@ -65,7 +68,7 @@
 | [让 ChatGPT 当你的写作教练！五步骤启动创作灵感](https://www.vista.tw/blog/chatgpt-writing-coach) | [06](stations/06-ai.md)、[00](stations/00-start.md) |
 | [欢迎使用「Vista 文案健检工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release) | [03](stations/03-copywriting.md)、[06](stations/06-ai.md) |
 
-## 2025（24）
+## 2025（27）
 
 | 文章 | 站别 |
 |---|---|
@@ -73,10 +76,13 @@
 | [汉声广播电台《FB 新鲜事》节目专访：写作教练 Vista 教你用 ChatGPT 写出引人入胜的销售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news) | [03](stations/03-copywriting.md)、[06](stations/06-ai.md) |
 | [你想打造个人品牌吗？可以从经营部落格开始](https://www.vista.tw/blog/do-you-want-to-build-a) | [05](stations/05-content.md)、[09](stations/09-career.md) |
 | [搜集灵感，从善用 ChatGPT 开始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making) | [01](stations/01-ideas.md)、[06](stations/06-ai.md) |
+| [Vista电子报 No.93：打开你的好奇心，灵感就会靠过来](https://iamvista.substack.com/p/vista-no93) | [01](stations/01-ideas.md)、[05](stations/05-content.md) |
 | [与AI协作写一篇充满干货的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an) | [06](stations/06-ai.md) |
 | [从新书宣传到打造铁粉生态圈：Pat Flynn 的全方位漏斗行销](https://www.vista.tw/blog/from-book-promotion-to-building-an) | [07](stations/07-book.md)、[05](stations/05-content.md) |
 | [AI 不是你的主子，而是灵感的副手：莫言用 AI 写诗的启示](https://www.vista.tw/blog/ai-is-not-your-master-but-the) | [06](stations/06-ai.md) |
+| [Vista电子报 No.85：用 AI 打造直击人心的文案](https://iamvista.substack.com/p/vista-no85-ai) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | [食品行销，善用 AI 说故事](https://www.vista.tw/blog/food-marketing-make-good-use-of) | [02](stations/02-structure.md)、[06](stations/06-ai.md) |
+| [Vista电子报 No.83：你的行销文案为何无法吸引眼球？](https://iamvista.substack.com/p/vista-no83) | [03](stations/03-copywriting.md) |
 | [当 AI 成为写作助手：我的真实体验与未来展望](https://www.vista.tw/blog/when-ai-becomes-a-writing-assistant-my) | [06](stations/06-ai.md) |
 | [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters) | [08](stations/08-professional.md)、[01](stations/01-ideas.md) |
 | [2025 年必学的写作策略：如何让你的内容脱颖而出？](https://www.vista.tw/blog/must-learn-writing-strategies-in-2025-how) | [05](stations/05-content.md) |
@@ -94,7 +100,7 @@
 | [运用三个阶段，打造 SEO 思维的内容策略](https://www.vista.tw/blog/use-three-stages-to-create-an) | [05](stations/05-content.md) |
 | [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your) | [01](stations/01-ideas.md)、[00](stations/00-start.md) |
 
-## 2024（37）
+## 2024（38）
 
 | 文章 | 站别 |
 |---|---|
@@ -103,6 +109,7 @@
 | [食记该怎么写才能引人入胜](https://www.vista.tw/blog/how-to-write-food-notes-to) | [05](stations/05-content.md)、[02](stations/02-structure.md) |
 | [运用卡片盒笔记法来创造知识复利](https://www.vista.tw/blog/use-the-card-box-note-taking-method) | [01](stations/01-ideas.md) |
 | [善用反思备忘录，写出精采的听讲笔记](https://www.vista.tw/blog/make-good-use-of-reflection-memos) | [01](stations/01-ideas.md)、[05](stations/05-content.md) |
+| [Vista电子报 No.59：拥抱AI写作，从点点点到思维链的应用](https://iamvista.substack.com/p/vista-no59ai) | [06](stations/06-ai.md) |
 | [探索文字的力量：让你的故事感动全世界](https://www.vista.tw/blog/discover-the-power-of-words-let) | [02](stations/02-structure.md)、[05](stations/05-content.md) |
 | [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and) | [01](stations/01-ideas.md)、[00](stations/00-start.md) |
 | [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown) | [00](stations/00-start.md)、[02](stations/02-structure.md) |
@@ -136,33 +143,49 @@
 | [撰写社群贴文，别忘了情感连结与品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget) | [05](stations/05-content.md)、[03](stations/03-copywriting.md) |
 | [善用求知心、好奇心与同理心，写出吸睛的演讲心得、活动纪录](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity) | [05](stations/05-content.md)、[08](stations/08-professional.md) |
 
-## 2023（14）
+## 2023（23）
 
 | 文章 | 站别 |
 |---|---|
+| [Vista电子报 No.44：掌握慢读秒懂的原则，协助您写出爆红文章](https://iamvista.substack.com/p/vista-no44) | [03](stations/03-copywriting.md) |
 | [掌握八个步骤，协助您写出爆红文章](https://www.vista.tw/blog/master-eight-steps-to-help-you) | [05](stations/05-content.md) |
+| [Vista电子报 No.43：协助规划发文方向，让你的内容闪闪发光](https://iamvista.substack.com/p/vista-no43) | [05](stations/05-content.md) |
 | [活用内容行事历（附模板），为您的内容策略找到方向](https://www.vista.tw/blog/use-the-content-calendar-with-template) | [05](stations/05-content.md) |
+| [Vista电子报 No.41：迈向独立记者、撰稿者之路](https://iamvista.substack.com/p/vista-no41) | [09](stations/09-career.md) |
 | [掌握五个基本原则，帮你写出一篇吸睛的新闻稿](https://www.vista.tw/blog/master-five-basic-principles-to-help) | [08](stations/08-professional.md)、[05](stations/05-content.md) |
+| [Vista电子报 No.40：感动人心的品牌故事该如何写？](https://iamvista.substack.com/p/vista-no40) | [03](stations/03-copywriting.md)、[05](stations/05-content.md) |
+| [Vista电子报 No.39：建立灵感资料库，让神奇的点子信手拈来](https://iamvista.substack.com/p/vista-no39) | [01](stations/01-ideas.md) |
 | [中华自媒体暨部落客协会理事长钟婷谈AI自媒体创作](https://www.vista.tw/blog/zhong-ting-chairman-of-china-self-media) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
+| [Vista电子报 No.33：找到独特视角，建构长文的论述能力](https://iamvista.substack.com/p/vista-no33) | [02](stations/02-structure.md) |
 | [前《康健》杂志总编辑黄惠如谈长篇文章的写作方法](https://www.vista.tw/blog/huang-huiru-long-form-writing-method) | [02](stations/02-structure.md)、[08](stations/08-professional.md) |
 | [寻找生活重心，拥抱写作从建立仪式感开始](https://www.vista.tw/blog/finding-the-focus-of-life-and) | [00](stations/00-start.md) |
 | [《吃史》Podcast节目主持人詹皓宇谈如何运用「九宫格思考法」构思故事](https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu) | [02](stations/02-structure.md)、[01](stations/01-ideas.md) |
+| [Vista电子报 No.30：打造吸睛文案的内容策略](https://iamvista.substack.com/p/vista-no30) | [03](stations/03-copywriting.md)、[05](stations/05-content.md) |
 | [从媒体观点看养粉诀窍：《天下杂志》副总主笔王一芝谈网路社群的经营](https://www.vista.tw/blog/the-secret-to-cultivating-followers-from) | [05](stations/05-content.md) |
 | [如何营造个人的写作风格](https://www.vista.tw/blog/how-to-create-a-personal-writing) | [04](stations/04-editing.md)、[00](stations/00-start.md) |
+| [Vista电子报 No.29：AI写作炼金术](https://iamvista.substack.com/p/vista-no29ai) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | ⭐ [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing) | [03](stations/03-copywriting.md) |
 | [内容创作，从思考、观摩与大量练习开始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation) | [00](stations/00-start.md) |
 | ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use) | [08](stations/08-professional.md)、[03](stations/03-copywriting.md) |
 | [想学好写作？请小心避免这三个盲点](https://www.vista.tw/blog/want-to-learn-to-write-well-1) | [00](stations/00-start.md) |
+| [Vista电子报 No.22：揭秘！搜集灵感的好方法](https://iamvista.substack.com/p/vista-no22) | [01](stations/01-ideas.md) |
 | [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing) | [00](stations/00-start.md)、[05](stations/05-content.md) |
 
-## 2022（21）
+## 2022（28）
 
 | 文章 | 站别 |
 |---|---|
+| [Vista电子报 No.16：寻找写作的灵感，从这里开始做起](https://iamvista.substack.com/p/vista-no16) | [01](stations/01-ideas.md) |
+| [Vista电子报 No.13：拟定内容策略，让文章更吸睛](https://iamvista.substack.com/p/vista-no13) | [05](stations/05-content.md)、[02](stations/02-structure.md) |
+| [Vista电子报 No.10：打造长青内容，让你被全世界看见](https://iamvista.substack.com/p/vista-no10) | [05](stations/05-content.md) |
 | ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to) | [07](stations/07-book.md) |
 | [打造长青内容，发挥内容行销影响力](https://www.vista.tw/blog/create-everlasting-content-and-leverage-content) | [05](stations/05-content.md) |
+| [Vista电子报 No.9：现在是学习写作最好的时机](https://iamvista.substack.com/p/vista-no9) | [00](stations/00-start.md) |
 | [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an) | [02](stations/02-structure.md)、[00](stations/00-start.md) |
+| [Vista电子报 No.8：善用文字的力量，让梦想展翅高飞](https://iamvista.substack.com/p/vista-no8) | [00](stations/00-start.md) |
+| [Vista电子报 No.7：写作，其实没有那么困难](https://iamvista.substack.com/p/vista-no7) | [00](stations/00-start.md)、[03](stations/03-copywriting.md) |
 | [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
+| [Vista电子报 No.6：踏上你的写作新旅程](https://iamvista.substack.com/p/vista-no6) | [00](stations/00-start.md) |
 | [告别「起承转合」，善用四个逻辑写出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
 | [写出有感标题，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch) | [03](stations/03-copywriting.md) |
 | [上班族都应该具备的「写作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker) | [08](stations/08-professional.md)、[00](stations/00-start.md) |

@@ -13,6 +13,7 @@
 何を書けばいいかわからない、書いても他の人と同じになる人へ。観察とメモから自分の視点を見つけます。
 
 - [インスピレーションはボーナスですが、能力はあなたの義務です: ライティング コーチが創造的なインスピレーションを積極的に収集する 9 つのフィールドと一連のワークフロー](https://www.vista.tw/ja/blog/how-to-collect-creative-inspiration)（2026）：九つの場と四つの観察ポイントで、長く使えるアイデア帳を作る。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：宋怡慧談創作靈感與寫作人生課。
 - [ポッドキャスト「Eating History」のホスト Zhan Haoyu が、「九功格思考法」を使ってストーリーを考える方法について語ります。](https://www.vista.tw/ja/blog/eating-history-podcast-host-zhan-haoyu)（2023）：九マス思考法で、物語とコンテンツを構想する。
 - [テーマ選びの足場ツール](https://writers.tw/tools/topic-scaffold/)（ツール）：四つの欄を埋めて、思いつきを書き切れるテーマに絞り込む。
 - [ひらめき通帳](https://lab.vista.tw/m/vault/)（ツール）：思いついたら貯め、書くときにタイプ別に引き出すアイデア預金。
@@ -28,10 +29,10 @@
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.75 書き手の題材選び、執筆、推敲 feat. 「編笑邊哭。」ファンページ運営者 B 編](https://www.youtube.com/watch?v=JfwGayBTTGA)（ポッドキャスト・Vista Cheng、2022）：題材選びから執筆、推敲まで、書き手の一連の流れを語る。
 - [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。
 - [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting)（2024）：細部の粒立ちと層で、文章に立体感を持たせる。
+- [Vista電子報 No.33：找到獨特視角，建構長文的論述能力](https://iamvista.substack.com/p/vista-no33)（2023）：黃惠如分享如何找到獨特視角，建構長文論述。
 - [ポッドキャスト「Eating History」のホスト Zhan Haoyu が、「九功格思考法」を使ってストーリーを考える方法について語ります。](https://www.vista.tw/ja/blog/eating-history-podcast-host-zhan-haoyu)（2023）：九マス思考法で、物語とコンテンツを構想する。
 - [ポッドキャスト『Vista的小聲音』 EP.17 書くことに味わいを加える方法](https://www.youtube.com/watch?v=AaqnDeyt8VM)（ポッドキャスト・Vista Cheng、2022）：理屈だけでなく感情を加えて、文章に味わいを出す。
 - [「ビスタコクーンダイアリー」：あなただけの物語を書いてください](https://www.vista.tw/ja/blog/vista-cocoon-diary-write-your-own)（2021）：自分の経験を物語として書く方法を学ぶ。
-- [描写力の向上：よしもとばななに学び、読者の心に空間を与える](https://www.vista.tw/ja/blog/improving-description-skills-learn-from-banana)（2019）：読み手の頭の中に空間を作る描写の技術を学ぶ。
 
 このステップのすべてのリソース：[ステップ 02｜構成と物語](../stations/02-structure.md)
 
@@ -45,8 +46,8 @@
 - [出版業界に本当に欠けているのは露出ではなく人間関係だ](https://www.vista.tw/ja/blog/publishing-industry-crisis)（2026）：出版マーケティングが短命な理由を理解し、読者との関係づくりで新刊の寿命を延ばす。
 - [本のプロモーションから忠実なファンのエコシステム構築まで: パット・フリンのオールラウンドファネルマーケティング](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an)（2025）：出版前の仕込みから発売後の継続的な販促まで、著者が熱心なファンの輪を築く方法を学ぶ。
 - [言葉で豊かさを創る：本出版の魅力とは？](https://www.vista.tw/ja/blog/creating-wealth-with-words-whats-the)（2024）：出版が著者にもたらす価値を知ったうえで、本を出すか決める。
-- [『高効率人生ビジネススクール』新刊インタビュー｜EP.008『コピー力はあなたの稼ぐ力』（著者：鄭緯筌 Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（インタビュー・Vista Cheng、2022）：新刊インタビュー：このコピーの本が解決する、書けない悩み。
-- [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：宋怡慧談創作靈感與寫作人生課。
 
 このステップのすべてのリソース：[ステップ 07｜本を出す・著者としての活動](../stations/07-book.md)
 
@@ -59,9 +60,9 @@
 - [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan)（2026）：知識を収益化する八つの方法を比べ、台湾市場に合わせて見直す点を見積もる。
 - [クリエイターが本当に売っているのは言葉ではありません。Lin Yutang の「Creator's Awakening Day」を聞いてください。 実現クラス」では、3 層の実現ロジックを再調整します。](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：文章で稼ぐことを三層に分け、ビジネスモデルこそ本当のてこだと見極める。
 - [ABZ プログラムを使用してライティング スキルを向上させましょう](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。
+- [Vista電子報 No.41：邁向獨立記者、撰稿者之路](https://iamvista.substack.com/p/vista-no41)（2023）：朱淑娟談從寫作到經營，成為獨立記者。
 - [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
 - [趣味で起業するには？パラレルキャリアのライティング職人の道 ft. ライティングコーチ Vista｜ポリーのパラレルキャリア #49](https://www.youtube.com/watch?v=pSY2Sed5S6k)（インタビュー・波莉的自主生活、2021）：趣味から始めて、書くことをパラレルキャリアに育てた経験談。
-- [ナレッジ有料コンテンツ サブスクリプション サミット: You Shufan が有料ナレッジ サービスへの参加に関する 5 つの洞察について語ります](https://www.vista.tw/ja/blog/knowledge-paid-content-subscription-summit-you)（2019）：有料の知識コンテンツとサブスクの現場の知見をまとめ、自分に向くか見極める。
 
 このステップのすべてのリソース：[ステップ 09｜書くことを仕事にする](../stations/09-career.md)
 

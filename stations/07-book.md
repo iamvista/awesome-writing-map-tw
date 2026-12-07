@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：想出一本書，從企劃、投稿出版社到上市後的作者經營。
 
-共 12 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 14 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -37,8 +37,10 @@
 - [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒體投稿並被採用。
 - [想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream)（2019）：出書前先理解潛在讀者、試寫內容並評估賣相。
 
-## 影片、訪談與講座（2）
+## 影片、訪談與講座（4）
 
+- [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（Podcast・Vista的小聲音，2024）：弘丹分享讀書變現與維持高品質內容產出。
+- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（Podcast・Vista的小聲音，2023）：宋怡慧談創作靈感與寫作人生課。
 - [《高效人生商學院》新書訪談｜EP.008《文案力就是你的鈔能力》（作者：鄭緯筌Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（訪談・Vista Cheng，2022）：新書訪談：這本文案書想解決哪些寫作卡關
 - [周詳 新書快報 內容感動行銷 方言文化 鄭緯筌 文字還有力量嗎？寫部落格還有人看嗎？](https://www.youtube.com/watch?v=GP7ydYUMXyQ)（訪談・周詳，2019）：影像時代寫部落格還有人看嗎，談文字的力量
 
