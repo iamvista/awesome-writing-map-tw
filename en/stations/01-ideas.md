@@ -16,13 +16,13 @@ The maintainer's suggested order. Skip around as you need.
 2. [Have the courage to express your opinions and make your articles loud and clear](https://www.vista.tw/en/blog/have-the-courage-to-express-your): Move from raw material to a viewpoint, and say what only you can say
 3. [Forgetting after reading is not because of your poor memory: turn every book into an "output note" for action](https://www.vista.tw/en/blog/output-note): Turn what you read into your own words and build up raw material
 
-## 15-minute exercise: 一個題材，三個角度
+## 15-minute exercise: One Topic, Three Angles
 
-1. 3 分鐘：從最近一週讀到、聽到或遇到的事情裡挑一件。
-2. 9 分鐘：分別站在新手、內行人與反對者的位置，各寫一句他們會怎麼看這件事。
-3. 3 分鐘：挑你最有話說、別人比較少寫的那個角度，寫成一行標題。
+1. 3 min: Pick one thing you read, heard or ran into in the past week.
+2. 9 min: Take the stance of a beginner, an expert and a skeptic, and write one sentence each on how they would see it.
+3. 3 min: Choose the angle you have the most to say about and few others have written, and turn it into a one-line headline.
 
-**What done looks like**: 三句不同立場的觀點，加上一行標題。
+**What done looks like**: Three sentences from different standpoints, plus a one-line headline.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 

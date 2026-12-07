@@ -573,7 +573,7 @@
   },
   "writing-eye-catching-line-messages-starts-with": {
     "title": "Writing eye-catching LINE@ messages starts with refining a unique value proposition",
-    "takeaway": "To write eye-catching LINE@ messages, first refine your value proposition."
+    "takeaway": "Refine your unique value proposition first, then write your LINE Official Account messages."
   },
   "want-to-write-a-book-this": {
     "title": "Want to write a book? This Kickstarter platform for publishing can help you!",
@@ -637,7 +637,7 @@
   },
   "how-to-make-the-headlines-on": {
     "title": "How to make the headlines on LINE Today? Using personal experience, the designer teaches you the six key points you must master to write popular articles.",
-    "takeaway": "Six points for writing articles that can reach LINE Today's headlines."
+    "takeaway": "Set a goal before posting, and use headline, subheadline and a punchy line to boost spread."
   },
   "a-new-tool-to-improve-your": {
     "title": "A new tool to improve natural search rankings: Make good use of topic clusters to consolidate your content power",
@@ -649,7 +649,7 @@
   },
   "carefully-create-popular-articles-grasp-the": {
     "title": "Carefully create popular articles: grasp the hot spots and focus, and let your works be seen",
-    "takeaway": "Catch the hot topics and the focus so your work gets seen."
+    "takeaway": "When chasing trends, find your angle through speed, depth and perspective."
   },
   "make-good-use-of-issue-packaging": {
     "title": "Make good use of issue packaging and amateur tweets, and you can also write industry supporting articles that netizens will strongly support.",
@@ -689,7 +689,7 @@
   },
   "content-monetization-a-brief-discussion-on": {
     "title": "Content monetization: A brief discussion on the business model and mentality of blog writing",
-    "takeaway": "Understand the business models and mindset behind blog writing."
+    "takeaway": "To earn from a blog, develop your own distinct voice first instead of just chasing traffic."
   },
   "the-philosophy-of-news-subscripting-before": {
     "title": "The philosophy of news subscripting: before writing, think for three seconds",
@@ -1086,5 +1086,97 @@
   "paulie-slash-path-podcast-interview": {
     "title": "\"Polly's Slash Path\" Podcast Interview: Vista's Path to a Writing Profession",
     "takeaway": "Learn a writing professional's career transition and freelancing experience."
+  },
+  "publishing-industry-crisis": {
+    "title": "What the publishing industry really lacks is not exposure, but relationships",
+    "takeaway": "Why book marketing fades fast, and how nurturing reader relationships extends a new book's life."
+  },
+  "from-book-promotion-to-building-an": {
+    "title": "From book promotion to building an ecosystem of loyal fans: Pat Flynn’s all-round funnel marketing",
+    "takeaway": "From pre-launch groundwork to ongoing marketing, learn how authors build a loyal fan ecosystem."
+  },
+  "from-persistence-to-excellence-the-creative": {
+    "title": "From persistence to excellence: the creative reinvention of writing",
+    "takeaway": "Let the first draft cool, cut boldly, and tighten your prose through revision."
+  },
+  "creator-awakening-monetization-levels": {
+    "title": "What creators really sell is not words: Listen to Lin Yutang's \"Creator's Awakening Day.\" Realization Class\", recalibrate your three-layer realization logic",
+    "takeaway": "Break earning from writing into three layers and see why the business model is the real leverage."
+  },
+  "owned-channels-where-your-work-lives": {
+    "title": "Whose turf does your work sit on?",
+    "takeaway": "Lesson from a discontinued column: move your work to channels you own instead of betting on someone else's page."
+  },
+  "ai-freelance-survival-guide": {
+    "title": "A cruel watershed in the AI ​​era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?",
+    "takeaway": "See how AI is pushing down copywriting freelance rates, and what the people who thrive are doing right."
+  },
+  "knowledge-monetization-8-paths-taiwan": {
+    "title": "8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan",
+    "takeaway": "Compare eight ways to monetize knowledge and estimate what to adjust for the Taiwan market."
+  },
+  "knowledge-paid-content-subscription-summit-you": {
+    "title": "Knowledge Paid Content Subscription Summit: You Shufan talks about five insights into engaging in paid knowledge services",
+    "takeaway": "Field observations on paid knowledge and content subscriptions, to help you judge whether it suits you."
+  },
+  "how-to-seize-fragmented-time-for": {
+    "title": "How to seize fragmented time for writing",
+    "takeaway": "Five ways to turn ten spare minutes into a steady writing slot."
+  },
+  "abz-plan-improve-writing-skills": {
+    "title": "Use the ABZ program to improve your writing skills",
+    "takeaway": "Use three plans, A, B and Z, to give your writing path both an offensive and a fallback strategy."
+  },
+  "lead-readers-to-explore-the-unknown": {
+    "title": "Lead readers to explore the unknown world through writing",
+    "takeaway": "Four starting points for writing: freewriting, knowing your readers, structure and perspective."
+  },
+  "the-secret-to-cultivating-followers-from": {
+    "title": "The secret to cultivating followers from a media perspective: Wang Yizhi, deputy chief writer of \"Tianxia Magazine\" talks about the management of online communities",
+    "takeaway": "A veteran media editor shares how to run a column and grow followers, for the long term."
+  },
+  "ai-content-flywheel": {
+    "title": "Never run out of inspiration, effortless publishing: Build your content flywheel with free AI tools",
+    "takeaway": "Link nine steps with free AI tools to build a content line you can sustain."
+  },
+  "social-science-research-writing-tsai": {
+    "title": "Eight enlightening moments when I read \"Social Science Research and Thesis Writing\": From cognitive correction to systematic submission",
+    "takeaway": "Follow eight key points to take a thesis from topic choice and writing to submission and response."
+  },
+  "deck-abstract-writing-guide": {
+    "title": "What should a thesis abstract actually say? A guide for first-time thesis writers",
+    "takeaway": "Seven steps and a checklist for an abstract readers will want to keep reading."
+  },
+  "deck-literature-review-guide": {
+    "title": "What does a literature review actually do? A guide for first-time thesis writers",
+    "takeaway": "From literature matrix to concept-centered argument: seven steps to a solid literature review."
+  },
+  "deck-literature-review-chinese-terms": {
+    "title": "How do you say \"literature review\" in Chinese? Telling 文獻探討, 文獻回顧 and 文獻綜述 apart",
+    "takeaway": "Tell the Chinese terms for literature review apart, so you know which one to search with."
+  },
+  "deck-grad-school-term-paper-guide": {
+    "title": "Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis",
+    "takeaway": "Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place."
+  },
+  "deck-first-submission-playbook": {
+    "title": "For first-time submitters: a practical guide from conference to journal",
+    "takeaway": "From conference to journal: four hurdles, choosing a journal and answering reviewers, explained together."
+  },
+  "deck-thesis-procrastination-treatment": {
+    "title": "Understanding writing resistance: a recovery handbook for thesis procrastinators",
+    "takeaway": "Break \"I don't want to write\" into six causes, each with a two-week plan you can actually follow."
+  },
+  "deck-research-handbooks": {
+    "title": "2029: will you still be the one writing your thesis? Eight handbooks for researchers",
+    "takeaway": "Eight stages map to eight handbooks: AI asks and checks, while judgment and writing stay with you."
+  },
+  "deck-research-copilot": {
+    "title": "Let an AI agent be your research copilot: AI-powered academic research and writing",
+    "takeaway": "Draw the line between an AI copilot and a ghostwriter, and use an agent to read the literature."
+  },
+  "deck-ai-academic-pitfalls": {
+    "title": "What is wrong with the prompt that claims to write a thesis in one hour",
+    "takeaway": "Use a widely shared thesis prompt as a counterexample to see the structural risks of writing with AI."
   }
 }

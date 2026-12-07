@@ -16,35 +16,35 @@ The maintainer's suggested order. Skip around as you need.
 2. [Content monetization: A brief discussion on the business model and mentality of blog writing](https://www.vista.tw/en/blog/content-monetization-a-brief-discussion-on): Learn the business models and mindset behind blog writing
 3. [Earning $3 million a year, let’s see how Ben Thompson builds his writing empire](https://www.vista.tw/en/blog/earning-3-million-a-year-lets): See how Ben Thompson built a business out of writing
 
-## 15-minute exercise: 寫一頁服務介紹
+## 15-minute exercise: Write a One-Page Service Overview
 
-1. 4 分鐘：寫下你最擅長的一種寫作（例如新聞稿、電子報、產品文案），以及最適合的客戶。
-2. 7 分鐘：挑三篇代表作，各寫一句它替誰解決了什麼問題。
-3. 4 分鐘：寫出服務內容、交件時間與聯絡方式，讓客戶不用問就知道怎麼合作。
+1. 4 min: Write down the one kind of writing you do best (for example press releases, newsletters or product copy) and the client it suits best.
+2. 7 min: Pick three representative pieces and write one sentence each on whom it helped and what problem it solved.
+3. 4 min: Write out your services, delivery times and contact details, so clients know how to work with you without asking.
 
-**What done looks like**: 一頁可以放上網站或傳給潛在客戶的服務介紹。
+**What done looks like**: A one-page service overview you can put on a website or send to prospective clients.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
 ## Articles (17)
 
 - ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) (2026): A complete approach to newsletters, from picking topics and platforms to earning from them.
-- [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): 專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
-- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): 比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
+- [Whose turf does your work sit on?](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): Lesson from a discontinued column: move your work to channels you own instead of betting on someone else's page.
+- [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): Compare eight ways to monetize knowledge and estimate what to adjust for the Taiwan market.
 - [The content dividend is not over yet, but the admission price has become higher: the copywriting power, content power and brand power of creators in the AI ​​era](https://www.vista.tw/en/blog/content-dividend-three-forces) (2026): Content in the AI era rests on three strengths: copywriting, content and brand.
-- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): 把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
+- [What creators really sell is not words: Listen to Lin Yutang's "Creator's Awakening Day." Realization Class", recalibrate your three-layer realization logic](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): Break earning from writing into three layers and see why the business model is the real leverage.
 - [From Twitter to X: Returning after twenty years, long-form writing is the bankbook of trust](https://www.vista.tw/en/blog/twitter-to-x-long-form-writing) (2026): Return to long-form writing to build readers' trust over time.
-- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): 看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
+- [A cruel watershed in the AI ​​era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): See how AI is pushing down copywriting freelance rates, and what the people who thrive are doing right.
 - [Do you want to build a personal brand? You can start by running a blog](https://www.vista.tw/en/blog/do-you-want-to-build-a) (2025): Start by blogging to build a personal brand and lasting influence.
 - [Earning $3 million a year, let’s see how Ben Thompson builds his writing empire](https://www.vista.tw/en/blog/earning-3-million-a-year-lets) (2024): Break down how Ben Thompson runs a business on writing and subscriptions.
 - [Increase your luck area through writing](https://www.vista.tw/en/blog/increase-your-luck-area-through-writing) (2024): Through Naval's ideas, see how writing raises the odds that opportunities find you.
-- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): 用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
+- [Use the ABZ program to improve your writing skills](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): Use three plans, A, B and Z, to give your writing path both an offensive and a fallback strategy.
 - [Media person Zhu Shujuan: From writing to management, how to become a professional journalist](https://www.vista.tw/en/blog/media-person-zhu-shujuan-from-writing-1) (2024): Learn how a journalist moved from writing to management and became a professional.
 - [Managing corporate self-media starts from becoming a "growth editor"](https://www.vista.tw/en/blog/managing-corporate-self-media-starts-from-becoming) (2022): Run corporate self-media with an editor's mindset, as a growth editor does.
 - [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
 - ["Polly's Slash Path" Podcast Interview: Vista's Path to a Writing Profession](https://www.vista.tw/en/blog/paulie-slash-path-podcast-interview) (2021): Learn a writing professional's career transition and freelancing experience.
-- [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) (2019): 整理知識付費與內容訂閱的實戰觀察，評估自己適不適合做。
-- [Content monetization: A brief discussion on the business model and mentality of blog writing](https://www.vista.tw/en/blog/content-monetization-a-brief-discussion-on) (2017): Understand the business models and mindset behind blog writing.
+- [Knowledge Paid Content Subscription Summit: You Shufan talks about five insights into engaging in paid knowledge services](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) (2019): Field observations on paid knowledge and content subscriptions, to help you judge whether it suits you.
+- [Content monetization: A brief discussion on the business model and mentality of blog writing](https://www.vista.tw/en/blog/content-monetization-a-brief-discussion-on) (2017): To earn from a blog, develop your own distinct voice first instead of just chasing traffic.
 
 ## Videos, interviews and talks (4)
 

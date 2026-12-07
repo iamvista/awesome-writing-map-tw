@@ -64,7 +64,7 @@ Use AI to speed up ideation, organizing and revising while keeping your own voic
 - [AI can write, why do you still need to learn writing? The third edition of "Slow Reading and Understanding in Seconds" starts again](https://www.vista.tw/en/blog/writing-still-matters-ai-era) (2026): Even when AI can ghostwrite, learning to write still builds your viewpoint and judgment.
 - [Inspiration can only write 500 words, discipline can write 100,000 words: In the AI ​​era, why writing is more important](https://www.vista.tw/en/blog/discipline-beats-inspiration-ai-era) (2026): Inspiration can't carry a long work; discipline is what builds a hundred thousand words.
 - [Welcome to "Vista Copywriting Health Check Tool"](https://www.vista.tw/en/blog/vista-copywriting-check-tool-release) (2026): Use the copy health check to find blind spots and tune copy that converts.
-- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): 看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
+- [A cruel watershed in the AI ​​era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): See how AI is pushing down copywriting freelance rates, and what the people who thrive are doing right.
 
 Everything at this station: [Station 06 · Writing with AI](../stations/06-ai.md)
 

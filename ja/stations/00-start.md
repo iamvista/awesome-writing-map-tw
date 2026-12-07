@@ -16,13 +16,13 @@
 2. [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration)：ひらめきを待たず、書くことを毎日の仕事にする
 3. [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical)：一回ごとの練習を、続けられる習慣に変える
 
-## 15分間の練習：十分鐘不停筆
+## 15分間の練習：10分間、手を止めない
 
-1. 2 分鐘：寫下今天印象最深的一件事當題目，計時器設 10 分鐘。
-2. 10 分鐘：一直寫，不刪、不查資料、不回頭改；卡住就寫「我想說的是」再接下去。
-3. 3 分鐘：圈出最喜歡的一句，當成下一篇的開頭。
+1. 2分：今日いちばん印象に残った出来事をお題として書き出し、タイマーを10分にセットする。
+2. 10分：ひたすら書く。消さない、調べない、戻って直さない。詰まったら「私が言いたいのは」と書いて続ける。
+3. 3分：いちばん気に入った一文に丸をつけ、次の文章の書き出しにする。
 
-**できあがりの目安**：一段 300 字以上的草稿，加上一句可以延伸成下一篇的句子。
+**できあがりの目安**：300字以上の下書きと、次の文章に広げられる一文。
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
@@ -46,13 +46,13 @@
 - [「テコ」を上手に使って書く](https://www.vista.tw/ja/blog/use-leverage-skillfully-to-write)（2025）：「てこ」の考え方で、長年積み上げた執筆の成果を大きくする。
 - [自分の意見を表明し、記事をはっきりと伝える勇気を持ってください](https://www.vista.tw/ja/blog/have-the-courage-to-express-your)（2025）：意見を表明する勇気を持てば、文章に重みが出る。
 - [日常生活の題材を描き、書く楽しみを味わう](https://www.vista.tw/ja/blog/draw-materials-from-daily-life-and)（2024）：日常から題材を拾い、考えや気持ちを文字にする。
-- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/ja/blog/lead-readers-to-explore-the-unknown)（2024）：從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
+- [文章を通して読者を未知の世界へ導きます](https://www.vista.tw/ja/blog/lead-readers-to-explore-the-unknown)（2024）：自由に書く、読者を知る、構成、視点という四つの書き出しの起点を押さえる。
 - [書くことで幸運の領域を拡大する](https://www.vista.tw/ja/blog/increase-your-luck-area-through-writing)（2024）：Naval の考え方から、書くことが機会に見つけてもらう確率を上げる理由を知る。
 - [ライティングスキルの向上は入出力システムの構築から始まります](https://www.vista.tw/ja/blog/improving-writing-skills-starts-with-building)（2024）：インプットとアウトプットの仕組みを作り、安定して書く力を伸ばす。
 - [効率的に文章を書くための 4 つの方法をマスターする](https://www.vista.tw/ja/blog/master-four-methods-to-help-you)（2024）：四つの方法と AI を組み合わせ、執筆の効率を上げる。
-- [如何把握零碎時間從事寫作](https://www.vista.tw/ja/blog/how-to-seize-fragmented-time-for)（2024）：用五個方法把十分鐘零碎時間變成穩定的寫作時段。
+- [断片化した時間を執筆のために活用する方法](https://www.vista.tw/ja/blog/how-to-seize-fragmented-time-for)（2024）：五つの方法で、10 分のすき間時間を安定した執筆時間に変える。
 - [「7 日間のライトニング ライティング キャンプ」開始前に執筆: 正しいライティングの考え方を確立することから始めましょう](https://www.vista.tw/ja/blog/written-before-the-start-of-the)（2024）：書く前に正しい心構えを整えることは、技術より大切。
-- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
+- [ABZ プログラムを使用してライティング スキルを向上させましょう](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。
 - [ペン先に勇気を 書くことへの恐怖を打ち破り、本来の創作意図を見つける](https://www.vista.tw/ja/blog/courage-on-the-tip-of-the)（2024）：白紙への恐れに向き合い、小さな一歩で創作の原点を取り戻す。
 - [自己規律と意図的な練習から始めて、執筆を進めるための基礎を築く](https://www.vista.tw/ja/blog/lay-the-foundation-for-writing-progress)（2024）：自己規律と意図的な練習で、上達の土台を作る。
 - [人生の焦点を見つけて書くことを受け入れることは、儀式の感覚を確立することから始まります](https://www.vista.tw/ja/blog/finding-the-focus-of-life-and)（2023）：書く儀式で生活の軸を作り、書き始めを安定させる。
@@ -83,7 +83,7 @@
 
 ## スライド（1）
 
-- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
+- [書く抵抗を読み解く：論文先延ばし症のための回復ハンドブック](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：「書きたくない」を六つの原因に分け、二週間で実行できる対処プランを添える。
 
 ## 無料ツール・ガイド・講座（2）
 

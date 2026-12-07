@@ -573,7 +573,7 @@
   },
   "writing-eye-catching-line-messages-starts-with": {
     "title": "目を引く LINE@ メッセージを書くには、独自の価値提案を洗練することから始まります",
-    "takeaway": "LINE@ のメッセージは、まず価値提案を磨いてから書く。"
+    "takeaway": "まず独自の価値提案を磨いてから、LINE 公式アカウントのメッセージを書く。"
   },
   "want-to-write-a-book-this": {
     "title": "本を書きたいですか？ この Kickstarter 出版プラットフォームが役に立ちます。",
@@ -637,7 +637,7 @@
   },
   "how-to-make-the-headlines-on": {
     "title": "今日のLINEで見出しを作るにはどうすればよいですか？ デザイナーが自身の経験をもとに、人気記事を書くためにマスターすべき6つのポイントを教えます。",
-    "takeaway": "六つのポイントで、LINE Today に載る記事を書く。"
+    "takeaway": "投稿前に目標を決め、見出し・小見出し・名言で拡散力を高める。"
   },
   "a-new-tool-to-improve-your": {
     "title": "自然検索ランキングを向上させる新しいツール: トピック クラスターを上手に活用してコンテンツの力を統合します",
@@ -649,7 +649,7 @@
   },
   "carefully-create-popular-articles-grasp-the": {
     "title": "人気記事を丁寧に作る：話題のスポットを把握して集中して作品を見てもらいましょう",
-    "takeaway": "話題と焦点を押さえ、作品を見つけてもらう。"
+    "takeaway": "話題を追うときは、スピード・深さ・切り口から入り口を探す。"
   },
   "make-good-use-of-issue-packaging": {
     "title": "問題のパッケージ化とアマチュアのツイートをうまく活用し、ネット民が強く支持する業界支援記事を書くこともできます。",
@@ -689,7 +689,7 @@
   },
   "content-monetization-a-brief-discussion-on": {
     "title": "コンテンツの収益化: ビジネス モデルとブログ執筆の考え方についての簡単な説明",
-    "takeaway": "ブログ執筆のビジネスモデルと心構えを知る。"
+    "takeaway": "ブログで稼ぐには、アクセス狙いより先に自分らしさを書き出す。"
   },
   "the-philosophy-of-news-subscripting-before": {
     "title": "ニュース購読の哲学: 書く前に 3 秒間考えてください",
@@ -1086,5 +1086,97 @@
   "paulie-slash-path-podcast-interview": {
     "title": "ポッドキャスト「Polly's Slash Path」インタビュー: ビスタのライターへの道",
     "takeaway": "書き手の転身の道のりと、案件を受ける経験を知る。"
+  },
+  "publishing-industry-crisis": {
+    "title": "出版業界に本当に欠けているのは露出ではなく人間関係だ",
+    "takeaway": "出版マーケティングが短命な理由を理解し、読者との関係づくりで新刊の寿命を延ばす。"
+  },
+  "from-book-promotion-to-building-an": {
+    "title": "本のプロモーションから忠実なファンのエコシステム構築まで: パット・フリンのオールラウンドファネルマーケティング",
+    "takeaway": "出版前の仕込みから発売後の継続的な販促まで、著者が熱心なファンの輪を築く方法を学ぶ。"
+  },
+  "from-persistence-to-excellence-the-creative": {
+    "title": "粘り強さから卓越性へ: ライティングの創造的な再発明",
+    "takeaway": "初稿を寝かせて思い切って削り、推敲で文章を引き締める。"
+  },
+  "creator-awakening-monetization-levels": {
+    "title": "クリエイターが本当に売っているのは言葉ではありません。Lin Yutang の「Creator's Awakening Day」を聞いてください。 実現クラス」では、3 層の実現ロジックを再調整します。",
+    "takeaway": "文章で稼ぐことを三層に分け、ビジネスモデルこそ本当のてこだと見極める。"
+  },
+  "owned-channels-where-your-work-lives": {
+    "title": "あなたの作品は誰の縄張りにありますか？",
+    "takeaway": "連載終了の教訓：他人の紙面に賭けず、作品を自分のチャネルに移す。"
+  },
+  "ai-freelance-survival-guide": {
+    "title": "AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?",
+    "takeaway": "AI がコピーライティング案件の相場を押し下げる仕組みと、うまくいっている人の共通点を知る。"
+  },
+  "knowledge-monetization-8-paths-taiwan": {
+    "title": "知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります",
+    "takeaway": "知識を収益化する八つの方法を比べ、台湾市場に合わせて見直す点を見積もる。"
+  },
+  "knowledge-paid-content-subscription-summit-you": {
+    "title": "ナレッジ有料コンテンツ サブスクリプション サミット: You Shufan が有料ナレッジ サービスへの参加に関する 5 つの洞察について語ります",
+    "takeaway": "有料の知識コンテンツとサブスクの現場の知見をまとめ、自分に向くか見極める。"
+  },
+  "how-to-seize-fragmented-time-for": {
+    "title": "断片化した時間を執筆のために活用する方法",
+    "takeaway": "五つの方法で、10 分のすき間時間を安定した執筆時間に変える。"
+  },
+  "abz-plan-improve-writing-skills": {
+    "title": "ABZ プログラムを使用してライティング スキルを向上させましょう",
+    "takeaway": "A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。"
+  },
+  "lead-readers-to-explore-the-unknown": {
+    "title": "文章を通して読者を未知の世界へ導きます",
+    "takeaway": "自由に書く、読者を知る、構成、視点という四つの書き出しの起点を押さえる。"
+  },
+  "the-secret-to-cultivating-followers-from": {
+    "title": "メディアの視点から見たフォロワー育成の秘訣：「天霞雑誌」副主筆王宜志氏が語るオンラインコミュニティ運営について",
+    "takeaway": "ベテランのメディア人から、連載運営とファンの育て方を学び、長く読者と付き合う。"
+  },
+  "ai-content-flywheel": {
+    "title": "インスピレーションを枯渇させることなく、簡単に公開: 無料の AI ツールを使用してコンテンツ フライホイールを構築します",
+    "takeaway": "無料の AI ツールで九つの工程をつなぎ、続けられるコンテンツ制作ラインを作る。"
+  },
+  "social-science-research-writing-tsai": {
+    "title": "『社会科学の研究と論文執筆』を読んで啓発された8つの瞬間: 認知矯正から体系的な提出まで",
+    "takeaway": "八つの要点に沿って、論文をテーマ選びと執筆から投稿・回答まで進める。"
+  },
+  "deck-abstract-writing-guide": {
+    "title": "論文の要旨には何を書くのか？ 論文を書き始めたあなたへ",
+    "takeaway": "七つのステップとチェックリストで、読者が読み進めたくなる要旨に仕上げる。"
+  },
+  "deck-literature-review-guide": {
+    "title": "先行研究レビューとは何をするものか？ 論文を書き始めたあなたへ",
+    "takeaway": "文献マトリクスから概念中心の論証まで、七つのステップで先行研究レビューを書く。"
+  },
+  "deck-literature-review-chinese-terms": {
+    "title": "「literature review」は中国語で何と言う？ 文獻探討・文獻回顧・文獻綜述の違い",
+    "takeaway": "文献レビューを指す中国語の言い方を区別し、検索ではどれを使うか分かるようにする。"
+  },
+  "deck-grad-school-term-paper-guide": {
+    "title": "大学院の期末レポートの書き方：提出するだけで終わらせず、論文の土台にする",
+    "takeaway": "期末レポートを論文の土台にする：テーマ、構成案、六週間の計画をそろえる。"
+  },
+  "deck-first-submission-playbook": {
+    "title": "初めて投稿する大学院生へ：学会発表からジャーナル掲載までの実践ガイド",
+    "takeaway": "学会からジャーナルまで、四つの関門、投稿先の選び方、査読への回答をまとめて解説する。"
+  },
+  "deck-thesis-procrastination-treatment": {
+    "title": "書く抵抗を読み解く：論文先延ばし症のための回復ハンドブック",
+    "takeaway": "「書きたくない」を六つの原因に分け、二週間で実行できる対処プランを添える。"
+  },
+  "deck-research-handbooks": {
+    "title": "2029 年、論文はまだあなたが書いていますか？ 研究者のための八冊のハンドブック",
+    "takeaway": "八つの関門に八冊のハンドブックを対応させ、AI は問いかけと確認、判断と執筆は自分が担う。"
+  },
+  "deck-research-copilot": {
+    "title": "AI エージェントを研究の副操縦士に：AI で学術研究と執筆を強化する",
+    "takeaway": "AI 副操縦士と代筆の境界を見分け、エージェントで文献を読む。"
+  },
+  "deck-ai-academic-pitfalls": {
+    "title": "「1 時間で論文が書ける」プロンプトの何が間違っているのか",
+    "takeaway": "出回っている論文用プロンプトを反面教師に、AI で論文を書く構造的なリスクを見極める。"
   }
 }

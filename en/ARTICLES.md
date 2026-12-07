@@ -14,12 +14,12 @@
 | [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools) | [08](stations/08-professional.md) |
 | ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) | [05](stations/05-content.md), [09](stations/09-career.md) |
 | [Stop Using AI as a Q&A Machine: How a Five-Layer Content System Keeps a One-Person, Multi-Platform Operation Running](https://www.vista.tw/en/blog/ai-content-five-layer-system) | [06](stations/06-ai.md), [05](stations/05-content.md) |
-| [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) | [09](stations/09-career.md), [05](stations/05-content.md) |
+| [Whose turf does your work sit on?](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) | [09](stations/09-career.md), [05](stations/05-content.md) |
 | [AI search rewrites the rules of content marketing: from eye-catching bait to standard answers cited by AI](https://www.vista.tw/en/blog/ai-search-rewrites-content-marketing-rules) | [05](stations/05-content.md) |
 | [AI can write, why do you still need to learn writing? The third edition of "Slow Reading and Understanding in Seconds" starts again](https://www.vista.tw/en/blog/writing-still-matters-ai-era) | [00](stations/00-start.md), [06](stations/06-ai.md) |
 | ⭐ [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book) | [07](stations/07-book.md) |
 | [Not being able to explain yourself clearly is rarely an eloquence problem: the 3-minute note-taking method from "Learn Precise Expression in 5 Days"](https://www.vista.tw/en/blog/precise-expression-3-minute-note-taking) | [02](stations/02-structure.md) |
-| [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) | [09](stations/09-career.md) |
+| [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) | [09](stations/09-career.md) |
 | ⭐ [Why do copywriting written by AI always look like the editor's? It will be different if you add the four elements of role, mission, context and format.](https://www.vista.tw/en/blog/ai-copywriting-four-elements) | [06](stations/06-ai.md), [03](stations/03-copywriting.md) |
 | [How to balance six platforms? What you need is not writing, but an efficient production line](https://www.vista.tw/en/blog/six-platforms-content-production-line) | [05](stations/05-content.md), [06](stations/06-ai.md) |
 | [An AEO Getting Started Guide for Creators](https://www.vista.tw/en/blog/aeo-for-content-creators) | [05](stations/05-content.md) |
@@ -35,28 +35,28 @@
 | [Do you forget ideas once you hear them? I turned writing discipline into two free tools you can use today](https://www.vista.tw/en/blog/writing-discipline-tools) | [00](stations/00-start.md) |
 | [Instead of forcing yourself to come up with ideas, start by writing a press release from the future](https://www.vista.tw/en/blog/future-press-release-tool) | [01](stations/01-ideas.md), [02](stations/02-structure.md) |
 | [Instead of improving your writing skills, it’s better to learn to tell a good story first: before selling products, learn to sell yourself first](https://www.vista.tw/en/blog/tell-a-good-story-sell-yourself) | [02](stations/02-structure.md), [03](stations/03-copywriting.md) |
-| [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/en/blog/ai-content-flywheel) | [06](stations/06-ai.md), [05](stations/05-content.md) |
+| [Never run out of inspiration, effortless publishing: Build your content flywheel with free AI tools](https://www.vista.tw/en/blog/ai-content-flywheel) | [06](stations/06-ai.md), [05](stations/05-content.md) |
 | [The writing is ugly, but it is precious: the truth of writing is hidden in those erased ink stains](https://www.vista.tw/en/blog/imperfect-writing-is-precious) | [00](stations/00-start.md) |
 | ⭐ [Free writing: the lowest threshold for improving your writing skills, you can practice it in 5 minutes after a meal](https://www.vista.tw/en/blog/freewriting-five-minute-start) | [00](stations/00-start.md) |
 | [Inspiration is a bonus, but ability is your duty: nine fields and a set of workflows where writing coaches proactively collect creative inspiration](https://www.vista.tw/en/blog/how-to-collect-creative-inspiration) | [01](stations/01-ideas.md) |
 | ⭐ [The three most common bottlenecks in writing: mediocrity, blandness, and flatness, and the way I’ve overcome them over the years](https://www.vista.tw/en/blog/writing-three-flats-bottleneck) | [00](stations/00-start.md), [04](stations/04-editing.md) |
 | ⭐ [The two foundations of writing: the sense of object and the sense of picture, let your words pass through the screen and live in the reader's mind](https://www.vista.tw/en/blog/writing-sense-of-audience-and-imagery) | [04](stations/04-editing.md) |
 | [Inspiration will not wait for you: Use MCP to connect Voicenotes and content production Skills, a complete method to turn voices into articles](https://www.vista.tw/en/blog/voicenotes-mcp-content-production-pipeline) | [06](stations/06-ai.md), [05](stations/05-content.md) |
-| [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) | [09](stations/09-career.md), [05](stations/05-content.md) |
+| [What creators really sell is not words: Listen to Lin Yutang's "Creator's Awakening Day." Realization Class", recalibrate your three-layer realization logic](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) | [09](stations/09-career.md), [05](stations/05-content.md) |
 | [What really widens the gap in the AI ​​era is never questions and answers, but the establishment of a content production system](https://www.vista.tw/en/blog/ai-content-production-system) | [06](stations/06-ai.md), [05](stations/05-content.md) |
 | [Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI ​​era](https://www.vista.tw/en/blog/precise-data-storytelling-monetize-reports) | [08](stations/08-professional.md), [02](stations/02-structure.md) |
 | ⭐ [Four-step methodology for AI copywriting: from “correct but cold” to “making people want to click”](https://www.vista.tw/en/blog/ai-copywriting-method) | [06](stations/06-ai.md), [03](stations/03-copywriting.md) |
 | [How I designed an AI publishing pipeline: 6 stages to shorten article writing from 4 hours to 40 minutes](https://www.vista.tw/en/blog/how-i-designed-ai-publish-pipeline) | [06](stations/06-ai.md), [05](stations/05-content.md) |
 | [When articles about AI are flying everywhere: It’s not that you don’t write well enough, but that you are too easily replaced.](https://www.vista.tw/en/blog/ai-feeling-content-irreplaceable) | [06](stations/06-ai.md), [04](stations/04-editing.md) |
 | ⭐ [Huang Huiru talks about writing methods: raise a pond and have concise short articles at your fingertips](https://www.vista.tw/en/blog/huang-huiru-short-writing-method) | [04](stations/04-editing.md), [08](stations/08-professional.md) |
-| [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/en/blog/social-science-research-writing-tsai) | [08](stations/08-professional.md) |
+| [Eight enlightening moments when I read "Social Science Research and Thesis Writing": From cognitive correction to systematic submission](https://www.vista.tw/en/blog/social-science-research-writing-tsai) | [08](stations/08-professional.md) |
 | [When AI not only helps you write, but also helps you research, format and publish: the content production line I built with Claude Code](https://www.vista.tw/en/blog/claude-code-content-creation-workflow) | [06](stations/06-ai.md), [05](stations/05-content.md) |
 | [I use AI to build an entire content production line: let one article automatically turn into six outputs](https://www.vista.tw/en/blog/ai-content-factory-system) | [05](stations/05-content.md), [06](stations/06-ai.md) |
 | [In the age of AI, should you follow the trend and transfer knowledge, or delve deeper into originality? A survival guide for content creators](https://www.vista.tw/en/blog/ai-original-vs-curation) | [05](stations/05-content.md), [01](stations/01-ideas.md) |
 | ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough) | [02](stations/02-structure.md), [04](stations/04-editing.md) |
 | [From Twitter to X: Returning after twenty years, long-form writing is the bankbook of trust](https://www.vista.tw/en/blog/twitter-to-x-long-form-writing) | [05](stations/05-content.md), [09](stations/09-career.md) |
 | [When Ulysses meets AI: How I created a low-friction creative workflow](https://www.vista.tw/en/blog/ulysses-ai-writing-workflow) | [06](stations/06-ai.md) |
-| [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/en/blog/publishing-industry-crisis) | [07](stations/07-book.md) |
+| [What the publishing industry really lacks is not exposure, but relationships](https://www.vista.tw/en/blog/publishing-industry-crisis) | [07](stations/07-book.md) |
 | [The secret to completing the first draft of your paper over the weekend: the five-step process of "writing backwards and preparing materials" learned from Prof. David Stuckler](https://www.vista.tw/en/blog/weekend-paper-writing-five-step-method) | [08](stations/08-professional.md) |
 | [From choosing a journal to controlling your academic destiny: a replicable submission strategy](https://www.vista.tw/en/blog/journal-selection-strategy) | [08](stations/08-professional.md), [07](stations/07-book.md) |
 | [Say goodbye to tool anxiety: why a writer chooses Ulysses to return to simple writing](https://www.vista.tw/en/blog/why-i-choose-ulysses-writing-app) | [00](stations/00-start.md) |
@@ -71,12 +71,12 @@
 
 | Article | Station |
 |---|---|
-| [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/en/blog/ai-freelance-survival-guide) | [09](stations/09-career.md), [06](stations/06-ai.md) |
+| [A cruel watershed in the AI ​​era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide) | [09](stations/09-career.md), [06](stations/06-ai.md) |
 | [Exclusive interview with Hansheng Radio's "FB News" program: Writing coach Vista teaches you to use ChatGPT to write engaging sales copy](https://www.vista.tw/en/blog/exclusive-interview-with-hansheng-radios-fb-news) | [03](stations/03-copywriting.md), [06](stations/06-ai.md) |
 | [Do you want to build a personal brand? You can start by running a blog](https://www.vista.tw/en/blog/do-you-want-to-build-a) | [05](stations/05-content.md), [09](stations/09-career.md) |
 | [Gather inspiration and start by making good use of ChatGPT](https://www.vista.tw/en/blog/gather-inspiration-and-start-by-making) | [01](stations/01-ideas.md), [06](stations/06-ai.md) |
 | [Collaborate with AI to write an exciting article full of useful information!](https://www.vista.tw/en/blog/collaborate-with-ai-to-write-an) | [06](stations/06-ai.md) |
-| [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) | [07](stations/07-book.md), [05](stations/05-content.md) |
+| [From book promotion to building an ecosystem of loyal fans: Pat Flynn’s all-round funnel marketing](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) | [07](stations/07-book.md), [05](stations/05-content.md) |
 | [AI is not your master, but a deputy of inspiration: inspiration from Mo Yan’s use of AI to write poems](https://www.vista.tw/en/blog/ai-is-not-your-master-but-the) | [06](stations/06-ai.md) |
 | [Food marketing, making good use of AI to tell stories](https://www.vista.tw/en/blog/food-marketing-make-good-use-of) | [02](stations/02-structure.md), [06](stations/06-ai.md) |
 | [When AI becomes a writing assistant: My real experience and future prospects](https://www.vista.tw/en/blog/when-ai-becomes-a-writing-assistant-my) | [06](stations/06-ai.md) |
@@ -107,17 +107,17 @@
 | [Make good use of reflection memos to write excellent lecture notes](https://www.vista.tw/en/blog/make-good-use-of-reflection-memos) | [01](stations/01-ideas.md), [05](stations/05-content.md) |
 | [Discover the power of words: let your story touch the world](https://www.vista.tw/en/blog/discover-the-power-of-words-let) | [02](stations/02-structure.md), [05](stations/05-content.md) |
 | [Draw materials from daily life and enjoy the fun of writing](https://www.vista.tw/en/blog/draw-materials-from-daily-life-and) | [01](stations/01-ideas.md), [00](stations/00-start.md) |
-| [用寫作帶領讀者探索未知的世界](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) | [00](stations/00-start.md), [02](stations/02-structure.md) |
+| [Lead readers to explore the unknown world through writing](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) | [00](stations/00-start.md), [02](stations/02-structure.md) |
 | [A fantastic journey at the tip of the pen: how to write vivid travel experiences](https://www.vista.tw/en/blog/a-fantastic-journey-at-the-tip) | [05](stations/05-content.md), [02](stations/02-structure.md) |
 | [The power of visuals: Make your informative articles more vivid and interesting](https://www.vista.tw/en/blog/the-power-of-visuals-make-your) | [05](stations/05-content.md) |
 | [Increase your luck area through writing](https://www.vista.tw/en/blog/increase-your-luck-area-through-writing) | [09](stations/09-career.md), [00](stations/00-start.md) |
 | [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) | [02](stations/02-structure.md), [04](stations/04-editing.md) |
-| [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative) | [04](stations/04-editing.md) |
+| [From persistence to excellence: the creative reinvention of writing](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative) | [04](stations/04-editing.md) |
 | [Improving writing skills starts with building an input and output system](https://www.vista.tw/en/blog/improving-writing-skills-starts-with-building) | [00](stations/00-start.md), [01](stations/01-ideas.md) |
 | [How to write a touching reading experience](https://www.vista.tw/en/blog/how-to-write-a-touching-reading) | [05](stations/05-content.md), [04](stations/04-editing.md) |
 | [Best-selling author teaches you to become a master of AI copywriting](https://www.vista.tw/en/blog/best-selling-author-teaches-you-to-become) | [06](stations/06-ai.md), [03](stations/03-copywriting.md) |
 | [Master four methods to help you write efficiently](https://www.vista.tw/en/blog/master-four-methods-to-help-you) | [06](stations/06-ai.md), [00](stations/00-start.md) |
-| [如何把握零碎時間從事寫作](https://www.vista.tw/en/blog/how-to-seize-fragmented-time-for) | [00](stations/00-start.md) |
+| [How to seize fragmented time for writing](https://www.vista.tw/en/blog/how-to-seize-fragmented-time-for) | [00](stations/00-start.md) |
 | [Creating Wealth with Words: What’s the Charm of Publishing a Book?](https://www.vista.tw/en/blog/creating-wealth-with-words-whats-the) | [07](stations/07-book.md) |
 | [How to write copy for real estate advertising flyers](https://www.vista.tw/en/blog/how-to-write-copy-for-real) | [03](stations/03-copywriting.md) |
 | [Written before the start of the "Seven-Day Lightning Writing Camp": Let's start by establishing a correct writing mentality](https://www.vista.tw/en/blog/written-before-the-start-of-the) | [00](stations/00-start.md) |
@@ -125,7 +125,7 @@
 | ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique) | [05](stations/05-content.md), [00](stations/00-start.md) |
 | [Improving writing through lateral thinking: a thinking adventure](https://www.vista.tw/en/blog/improving-writing-through-lateral-thinking-a) | [01](stations/01-ideas.md) |
 | [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) | [04](stations/04-editing.md), [02](stations/02-structure.md) |
-| [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) | [09](stations/09-career.md), [00](stations/00-start.md) |
+| [Use the ABZ program to improve your writing skills](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) | [09](stations/09-career.md), [00](stations/00-start.md) |
 | [Workplace Revolution: Build an Impeccable Resume with ChatGPT](https://www.vista.tw/en/blog/workplace-revolution-build-an-impeccable-resume) | [08](stations/08-professional.md), [06](stations/06-ai.md) |
 | [Unlock inspiration: find your writing theme and direction](https://www.vista.tw/en/blog/unlock-inspiration-find-your-writing-theme) | [01](stations/01-ideas.md) |
 | [Courage on the tip of the pen: Break through the fear of writing and find your original intention of creation](https://www.vista.tw/en/blog/courage-on-the-tip-of-the) | [00](stations/00-start.md) |
@@ -149,7 +149,7 @@
 | [Former "Health" magazine editor-in-chief Huang Huiru talks about writing methods of long articles](https://www.vista.tw/en/blog/huang-huiru-long-form-writing-method) | [02](stations/02-structure.md), [08](stations/08-professional.md) |
 | [Finding the focus of life and embracing writing starts with establishing a sense of ritual](https://www.vista.tw/en/blog/finding-the-focus-of-life-and) | [00](stations/00-start.md) |
 | ["Eating History" Podcast host Zhan Haoyu talks about how to use the "Nine-Gong Ge Thinking Method" to conceive stories](https://www.vista.tw/en/blog/eating-history-podcast-host-zhan-haoyu) | [02](stations/02-structure.md), [01](stations/01-ideas.md) |
-| [從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營](https://www.vista.tw/en/blog/the-secret-to-cultivating-followers-from) | [05](stations/05-content.md) |
+| [The secret to cultivating followers from a media perspective: Wang Yizhi, deputy chief writer of "Tianxia Magazine" talks about the management of online communities](https://www.vista.tw/en/blog/the-secret-to-cultivating-followers-from) | [05](stations/05-content.md) |
 | [How to create a personal writing style](https://www.vista.tw/en/blog/how-to-create-a-personal-writing) | [04](stations/04-editing.md), [00](stations/00-start.md) |
 | ⭐ [The first lesson in copywriting: utilizing FAB sales rules](https://www.vista.tw/en/blog/the-first-lesson-in-copywriting-utilizing) | [03](stations/03-copywriting.md) |
 | [Content creation starts with thinking, observation and lots of practice](https://www.vista.tw/en/blog/content-creation-starts-with-thinking-observation) | [00](stations/00-start.md) |
@@ -208,7 +208,7 @@
 
 | Article | Station |
 |---|---|
-| [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) | [09](stations/09-career.md) |
+| [Knowledge Paid Content Subscription Summit: You Shufan talks about five insights into engaging in paid knowledge services](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) | [09](stations/09-career.md) |
 | [Three steps to easily produce high-quality content: the writing skills I learned from "Content Touch Marketing"](https://www.vista.tw/en/blog/three-steps-to-easily-produce-high-quality) | [05](stations/05-content.md) |
 | [Marketing relies on stories, whatever you sell will sell like crazy](https://www.vista.tw/en/blog/marketing-with-stories-sells-anything) | [02](stations/02-structure.md), [03](stations/03-copywriting.md) |
 | [Improving description skills: Learn from Banana Yoshimoto and create a sense of space in readers’ minds](https://www.vista.tw/en/blog/improving-description-skills-learn-from-banana) | [02](stations/02-structure.md), [04](stations/04-editing.md) |

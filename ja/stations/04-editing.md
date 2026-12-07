@@ -16,13 +16,13 @@
 2. [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling)：漠然とした形容を、具体的な細部に置き換える
 3. [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1)：最後に句読点を見直し、文にリズムを持たせる
 
-## 15分間の練習：刪掉兩成
+## 15分間の練習：二割削る
 
-1. 2 分鐘：拿出一篇 500 字左右的舊稿，記下字數。
-2. 8 分鐘：刪贅字（例如「進行」「一個」「的」）、合併重複的句子、把長句拆短，目標刪掉兩成。
-3. 5 分鐘：出聲念一遍，念起來卡住的地方再改。
+1. 2分：500字ほどの古い原稿を用意し、文字数を控える。
+2. 8分：余分な言葉（例：「進行」「一個」「的」）を削り、重複する文をまとめ、長い文を短く分けて、二割削ることを目指す。
+3. 5分：声に出して読み、引っかかるところをさらに直す。
 
-**できあがりの目安**：字數少了兩成、意思不變的修改稿。
+**できあがりの目安**：意味はそのままで、文字数が二割減った改稿。
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
@@ -38,7 +38,7 @@
 - [AI に関する記事があちこちに飛び交うとき: それは、あなたが十分にうまく書けていないのではなく、あまりにも簡単に置き換えられてしまうのです。](https://www.vista.tw/ja/blog/ai-feeling-content-irreplaceable)（2026）：AI っぽい文章の原因を見極め、ワークフローで個性を出す。
 - [AI が私の編集者になったとき: クリエイターが AI を活用して何年も棚上げされていたコンテンツ計画を復活させた方法](https://www.vista.tw/ja/blog/ai-as-my-editor)（2026）：AI に編集者を任せ、何年も眠っていた旧稿を整理して蘇らせる。
 - [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。
-- [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative)（2024）：學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
+- [粘り強さから卓越性へ: ライティングの創造的な再発明](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative)（2024）：初稿を寝かせて思い切って削り、推敲で文章を引き締める。
 - [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading)（2024）：読書感想は本と対話し、自分の視点で書く。
 - [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting)（2024）：細部の粒立ちと層で、文章に立体感を持たせる。
 - [句読点を強調して、記事をより朗らかかつ力強く読めるようにします](https://www.vista.tw/ja/blog/enhance-punctuation-to-make-your-article)（2024）：句読点を変えて、文章を力強く読みやすくする。
@@ -55,7 +55,7 @@
 
 ## スライド（1）
 
-- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
+- [論文の要旨には何を書くのか？ 論文を書き始めたあなたへ](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：七つのステップとチェックリストで、読者が読み進めたくなる要旨に仕上げる。
 
 ## 無料ツール・ガイド・講座（6）
 

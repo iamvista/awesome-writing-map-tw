@@ -18,7 +18,7 @@ You want to write but can't, or you quit after a few pieces. Start by making wri
 - ⭐ [Vista's Little Voice EP.162: From a Zero on an Essay to Writing Champion, feat. Guo Suiqi, Author of "All the Good Luck in My Life Happened Because of Writing"](https://www.youtube.com/watch?v=afVsUfRkV8Q) (Podcast · Vista Cheng, 2025): From a failing essay to a writing champion: a one-move method built on topic sentences and supporting arguments.
 - ⭐ [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical) (2024): Concrete practices for building a daily writing habit.
 - [No Topic Yet? You Can Still Start Writing Your Thesis: A Four-Step Cycle of Read, Note, Think, Write](https://www.youtube.com/watch?v=VIih6kkd8_4) (Own channel · Vista Cheng, 2026): Even without a set topic, build up your thesis with a four-step read-note-think-write cycle.
-- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): 把不想寫論文拆成六種病因，配上兩週可執行的療程表。
+- [Understanding writing resistance: a recovery handbook for thesis procrastinators](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): Break "I don't want to write" into six causes, each with a two-week plan you can actually follow.
 - [AI can write, why do you still need to learn writing? The third edition of "Slow Reading and Understanding in Seconds" starts again](https://www.vista.tw/en/blog/writing-still-matters-ai-era) (2026): Even when AI can ghostwrite, learning to write still builds your viewpoint and judgment.
 
 Everything at this station: [Station 00 · Start Writing](../stations/00-start.md)
@@ -29,9 +29,9 @@ You write whatever comes to mind and readers drop off. Learn to arrange structur
 
 - ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough) (2026): Turn the web of ideas in your head into a linear article readers can follow to the end.
 - ⭐ [Vista's Little Voice EP.162: From a Zero on an Essay to Writing Champion, feat. Guo Suiqi, Author of "All the Good Luck in My Life Happened Because of Writing"](https://www.youtube.com/watch?v=afVsUfRkV8Q) (Podcast · Vista Cheng, 2025): From a failing essay to a writing champion: a one-move method built on topic sentences and supporting arguments.
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): 把期末報告當論文基石：選題、題綱、六週時程一次備齊。
-- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): 從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
-- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) (2024): 從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
+- [Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place.
+- [What does a literature review actually do? A guide for first-time thesis writers](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): From literature matrix to concept-centered argument: seven steps to a solid literature review.
+- [Lead readers to explore the unknown world through writing](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) (2024): Four starting points for writing: freewriting, knowing your readers, structure and perspective.
 - [Do you need to create an outline before writing?](https://www.vista.tw/en/blog/do-you-need-to-make-an) (2022): An outline sets direction; don't get stuck on its format.
 - ["Reporteristics" class taught by the Department of Taiwanese Language and Literature at Jinri University: How to develop good interviewing and reporting skills?](https://www.vista.tw/en/blog/reporteristics-class-taught-by-the-department) (2021): Learn to plan, interview and write a profile feature.
 - ["Vista Cocoon Diary": Make good use of mind maps to plan writing structure](https://www.vista.tw/en/blog/vista-cocoon-diary-make-good-use) (2021): Use mind maps to plan an article's structure.
@@ -44,8 +44,8 @@ You finished a draft but don't know how to improve it. Learn to cut, refine and 
 
 - ⭐ [The three most common bottlenecks in writing: mediocrity, blandness, and flatness, and the way I’ve overcome them over the years](https://www.vista.tw/en/blog/writing-three-flats-bottleneck) (2026): Breaks down three bottlenecks (mediocre, bland, flat) and offers a five-step fix.
 - ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough) (2026): Turn the web of ideas in your head into a linear article readers can follow to the end.
-- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): 用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
-- [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative) (2024): 學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
+- [What should a thesis abstract actually say? A guide for first-time thesis writers](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): Seven steps and a checklist for an abstract readers will want to keep reading.
+- [From persistence to excellence: the creative reinvention of writing](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative) (2024): Let the first draft cool, cut boldly, and tighten your prose through revision.
 - [How to write a touching reading experience](https://www.vista.tw/en/blog/how-to-write-a-touching-reading) (2024): In a reading response, talk with the book and state your own view.
 - [Use the "echo method" to help you write wonderful articles](https://www.vista.tw/en/blog/use-the-echo-method-to-help) (2022): Use the "echo method" to imitate a model and develop your own articles.
 
@@ -56,12 +56,12 @@ Everything at this station: [Station 04 · Editing and Word Choice](../stations/
 Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
 
 - ⭐ [Your Advisor Only Replies "Tell Me More"? Three Principles for Graduate Students Writing Emails](https://www.youtube.com/watch?v=VNKLajqEM1Y) (Own channel · Vista Cheng, 2026): Three principles for emailing your advisor: one question per email, state the action, put the date in the subject line.
-- [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/) (Slides, 2026): 八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
+- [2029: will you still be the one writing your thesis? Eight handbooks for researchers](https://deck.researcher.tw/decks/research-handbooks/) (Slides, 2026): Eight stages map to eight handbooks: AI asks and checks, while judgment and writing stay with you.
 - [No Topic Yet? You Can Still Start Writing Your Thesis: A Four-Step Cycle of Read, Note, Think, Write](https://www.youtube.com/watch?v=VIih6kkd8_4) (Own channel · Vista Cheng, 2026): Even without a set topic, build up your thesis with a four-step read-note-think-write cycle.
 - [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools) (2026): Plan backward from your defense date and keep the literature review from turning into a pile of summaries.
-- [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/) (Slides, 2026): 分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
-- [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/) (Slides, 2026): 分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): 把期末報告當論文基石：選題、題綱、六週時程一次備齊。
+- [Let an AI agent be your research copilot: AI-powered academic research and writing](https://deck.researcher.tw/decks/research-copilot/) (Slides, 2026): Draw the line between an AI copilot and a ghostwriter, and use an agent to read the literature.
+- [How do you say "literature review" in Chinese? Telling 文獻探討, 文獻回顧 and 文獻綜述 apart](https://deck.researcher.tw/decks/literature-review-chinese-terms/) (Slides, 2026): Tell the Chinese terms for literature review apart, so you know which one to search with.
+- [Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place.
 - [Can AI Write Your Thesis? A 60-Second Look at How Grad Students Use AI as a Co-pilot](https://www.youtube.com/watch?v=3sqr97mc9Dg) (Own channel · Vista Cheng, 2026): Let AI be a research co-pilot, not a ghostwriter; questions and judgment stay with you.
 
 Everything at this station: [Station 08 · Professional and Academic Writing](../stations/08-professional.md)

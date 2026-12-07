@@ -16,13 +16,13 @@
 2. [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write)：年末の業績自己評価を、上司に伝わる成果として書く
 3. [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)：取材メモと報道文の基本を押さえる
 
-## 15分間の練習：把結論搬到第一段
+## 15分間の練習：結論を第一段落に移す
 
-1. 3 分鐘：挑一份最近寫的報告、公告、新聞稿或論文摘要。
-2. 8 分鐘：把最重要的結論移到第一段，第一句就回答誰、做了什麼、結果如何，背景與細節往後放。
-3. 4 分鐘：刪掉讀者不知道也不影響行動的資訊，並確認每個數字都有出處。
+1. 3分：最近書いた報告書、お知らせ、プレスリリース、論文の要旨のどれかを選ぶ。
+2. 8分：いちばん大事な結論を第一段落に移し、最初の一文で誰が何をして結果がどうだったかを答える。背景と詳細は後ろに回す。
+3. 4分：読者が知らなくても行動に影響しない情報を削り、すべての数字に出典があるか確認する。
 
-**できあがりの目安**：讀者只看第一段也能掌握重點的版本。
+**できあがりの目安**：第一段落だけ読んでも要点がつかめる改稿。
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
@@ -35,7 +35,7 @@
 - [AI利用は恥ずかしいことではない、隠すだけがリスク：3分でわかるAI利用の公開と論文投稿の倫理的自己点検](https://www.vista.tw/ja/blog/ai-disclosure-ethics)（2026）：論文投稿時に、手順に沿って AI 利用の開示文を書く。
 - [AI に論文テーマの整理を手伝ってもらうのはやめましょう。調査質問足場を使用して、漠然としたアイデアを書き込み可能な調査質問に変えます。](https://www.vista.tw/ja/blog/research-prompt-scaffold)（2026）：問いの足場かけで、曖昧な思いつきを書き出せる研究課題に育てる。
 - [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
-- [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/ja/blog/social-science-research-writing-tsai)（2026）：跟著八個重點，把論文從選題、寫作走到投稿與回覆。
+- [『社会科学の研究と論文執筆』を読んで啓発された8つの瞬間: 認知矯正から体系的な提出まで](https://www.vista.tw/ja/blog/social-science-research-writing-tsai)（2026）：八つの要点に沿って、論文をテーマ選びと執筆から投稿・回答まで進める。
 - [週末に論文の初稿を完成させる秘訣：デービッド・スタックラー教授から学ぶ「逆に書いて資料を準備する」という5つのステップのプロセス](https://www.vista.tw/ja/blog/weekend-paper-writing-five-step-method)（2026）：逆算の準備五段階で、週末に論文の初稿を書き上げる。
 - [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy)（2026）：目標と適合度で学術誌を選び、再現できる投稿戦略を作る。
 - [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
@@ -67,15 +67,15 @@
 
 ## スライド（9）
 
-- [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/)（スライド、2026）：八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
-- [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/)（スライド、2026）：分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
-- [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（スライド、2026）：分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（スライド、2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
-- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
-- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
-- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/)（スライド、2026）：從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
-- [給第一次投稿的研究生：從研討會走到期刊的實戰攻略](https://deck.researcher.tw/decks/first-submission-playbook/)（スライド、2026）：從研討會到期刊，四道關卡、選期刊與回覆審查意見一次講清楚。
-- [一小時寫完論文的指令，錯在哪裡](https://deck.researcher.tw/decks/ai-academic-pitfalls/)（スライド、2026）：拿流傳的論文提示詞當反例，看清 AI 寫論文的結構性風險。
+- [2029 年、論文はまだあなたが書いていますか？ 研究者のための八冊のハンドブック](https://deck.researcher.tw/decks/research-handbooks/)（スライド、2026）：八つの関門に八冊のハンドブックを対応させ、AI は問いかけと確認、判断と執筆は自分が担う。
+- [AI エージェントを研究の副操縦士に：AI で学術研究と執筆を強化する](https://deck.researcher.tw/decks/research-copilot/)（スライド、2026）：AI 副操縦士と代筆の境界を見分け、エージェントで文献を読む。
+- [「literature review」は中国語で何と言う？ 文獻探討・文獻回顧・文獻綜述の違い](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（スライド、2026）：文献レビューを指す中国語の言い方を区別し、検索ではどれを使うか分かるようにする。
+- [大学院の期末レポートの書き方：提出するだけで終わらせず、論文の土台にする](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（スライド、2026）：期末レポートを論文の土台にする：テーマ、構成案、六週間の計画をそろえる。
+- [書く抵抗を読み解く：論文先延ばし症のための回復ハンドブック](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：「書きたくない」を六つの原因に分け、二週間で実行できる対処プランを添える。
+- [論文の要旨には何を書くのか？ 論文を書き始めたあなたへ](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：七つのステップとチェックリストで、読者が読み進めたくなる要旨に仕上げる。
+- [先行研究レビューとは何をするものか？ 論文を書き始めたあなたへ](https://deck.researcher.tw/decks/literature-review-guide/)（スライド、2026）：文献マトリクスから概念中心の論証まで、七つのステップで先行研究レビューを書く。
+- [初めて投稿する大学院生へ：学会発表からジャーナル掲載までの実践ガイド](https://deck.researcher.tw/decks/first-submission-playbook/)（スライド、2026）：学会からジャーナルまで、四つの関門、投稿先の選び方、査読への回答をまとめて解説する。
+- [「1 時間で論文が書ける」プロンプトの何が間違っているのか](https://deck.researcher.tw/decks/ai-academic-pitfalls/)（スライド、2026）：出回っている論文用プロンプトを反面教師に、AI で論文を書く構造的なリスクを見極める。
 
 ## 無料ツール・ガイド・講座（6）
 

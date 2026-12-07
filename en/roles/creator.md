@@ -46,7 +46,7 @@ Run a blog, social channels, a newsletter and SEO so your writing gets found, sh
 - ⭐ [Before you start writing, develop a content strategy](https://www.vista.tw/en/blog/before-you-start-writing-develop-a) (2025): Set a content strategy before you write: purpose and reader.
 - ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique) (2024): A fixed routine for finishing a blog post in half an hour.
 - [Stop Using AI as a Q&A Machine: How a Five-Layer Content System Keeps a One-Person, Multi-Platform Operation Running](https://www.vista.tw/en/blog/ai-content-five-layer-system) (2026): A five-layer system that sustains multi-platform output, instead of one-question-at-a-time prompting.
-- [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): 專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
+- [Whose turf does your work sit on?](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): Lesson from a discontinued column: move your work to channels you own instead of betting on someone else's page.
 - [AI search rewrites the rules of content marketing: from eye-catching bait to standard answers cited by AI](https://www.vista.tw/en/blog/ai-search-rewrites-content-marketing-rules) (2026): Put your conclusion in the first two sentences to improve your odds of being cited by AI search.
 - [How to balance six platforms? What you need is not writing, but an efficient production line](https://www.vista.tw/en/blog/six-platforms-content-production-line) (2026): Break writing into steps and build a line that turns one draft into six platform versions.
 - [An AEO Getting Started Guide for Creators](https://www.vista.tw/en/blog/aeo-for-content-creators) (2026): Adjust how you write so your content gets cited in AI search.
@@ -58,12 +58,12 @@ Everything at this station: [Station 05 · Content and Social Writing](../statio
 Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.
 
 - ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) (2026): A complete approach to newsletters, from picking topics and platforms to earning from them.
-- [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): 專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
-- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): 比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
+- [Whose turf does your work sit on?](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): Lesson from a discontinued column: move your work to channels you own instead of betting on someone else's page.
+- [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): Compare eight ways to monetize knowledge and estimate what to adjust for the Taiwan market.
 - [The content dividend is not over yet, but the admission price has become higher: the copywriting power, content power and brand power of creators in the AI ​​era](https://www.vista.tw/en/blog/content-dividend-three-forces) (2026): Content in the AI era rests on three strengths: copywriting, content and brand.
-- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): 把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
+- [What creators really sell is not words: Listen to Lin Yutang's "Creator's Awakening Day." Realization Class", recalibrate your three-layer realization logic](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): Break earning from writing into three layers and see why the business model is the real leverage.
 - [From Twitter to X: Returning after twenty years, long-form writing is the bankbook of trust](https://www.vista.tw/en/blog/twitter-to-x-long-form-writing) (2026): Return to long-form writing to build readers' trust over time.
-- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): 看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
+- [A cruel watershed in the AI ​​era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide) (2025): See how AI is pushing down copywriting freelance rates, and what the people who thrive are doing right.
 - [Do you want to build a personal brand? You can start by running a blog](https://www.vista.tw/en/blog/do-you-want-to-build-a) (2025): Start by blogging to build a personal brand and lasting influence.
 
 Everything at this station: [Station 09 · Writing as a Career](../stations/09-career.md)

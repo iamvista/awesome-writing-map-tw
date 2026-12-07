@@ -8,7 +8,16 @@
         "The lowest barrier: five minutes after a meal, just get your hand moving",
         "Don't wait for inspiration; treat writing as daily work",
         "Turn repeated practice into a habit that lasts"
-      ]
+      ],
+      "exercise": {
+        "title": "Ten Minutes Without Stopping",
+        "steps": [
+          "2 min: Write down the most memorable thing from today as your topic, and set a timer for 10 minutes.",
+          "10 min: Keep writing. Don't delete, look things up, or go back to edit; if you get stuck, write \"What I want to say is\" and carry on.",
+          "3 min: Circle your favorite sentence and use it as the opening of your next piece."
+        ],
+        "done": "A draft of 300+ characters, plus one sentence that could grow into your next piece."
+      }
     },
     "ideas": {
       "title": "Finding Topics and Viewpoints",
@@ -18,7 +27,16 @@
         "Set up nine places to collect inspiration so topics don't dry up",
         "Move from raw material to a viewpoint, and say what only you can say",
         "Turn what you read into your own words and build up raw material"
-      ]
+      ],
+      "exercise": {
+        "title": "One Topic, Three Angles",
+        "steps": [
+          "3 min: Pick one thing you read, heard or ran into in the past week.",
+          "9 min: Take the stance of a beginner, an expert and a skeptic, and write one sentence each on how they would see it.",
+          "3 min: Choose the angle you have the most to say about and few others have written, and turn it into a one-line headline."
+        ],
+        "done": "Three sentences from different standpoints, plus a one-line headline."
+      }
     },
     "structure": {
       "title": "Structure and Storytelling",
@@ -28,7 +46,16 @@
         "First learn to arrange the web of ideas in your head into a line",
         "Use story structure to shape the flow of a piece",
         "Apply storytelling to a brand and practice writing one complete piece"
-      ]
+      ],
+      "exercise": {
+        "title": "One-Sentence Thesis, Three-Part Skeleton",
+        "steps": [
+          "3 min: Write your thesis as \"I believe..., because...\" in 40 characters or fewer.",
+          "8 min: List three reasons that support the thesis, each with an example or a number.",
+          "4 min: Write the opening line (a question, a scene or a number, pick one), then the one thing you want readers to do at the end."
+        ],
+        "done": "A one-page outline that lets someone grasp your point from the outline alone."
+      }
     },
     "copywriting": {
       "title": "Copywriting and Headlines",
@@ -38,7 +65,16 @@
         "Lesson one: use FAB to turn features into benefits readers care about",
         "Before you write, get clear on who you are writing for",
         "Put copywriting back in the AI era: make yourself stronger first"
-      ]
+      ],
+      "exercise": {
+        "title": "Rewrite a Product Description with FABE",
+        "steps": [
+          "3 min: Pick a product or service description you have written.",
+          "8 min: Break it into four sentences by FABE: Feature, Advantage, Benefit (to the reader) and Evidence.",
+          "4 min: Write five headlines, using a number, a question and a named audience at least once each, then pick the one you would most want to click."
+        ],
+        "done": "A rewritten description plus one chosen headline."
+      }
     },
     "editing": {
       "title": "Editing and Word Choice",
@@ -48,7 +84,16 @@
         "Before revising, check two foundations: sense of audience and sense of imagery",
         "Replace vague description with concrete detail",
         "Finally check punctuation so sentences have rhythm"
-      ]
+      ],
+      "exercise": {
+        "title": "Cut Twenty Percent",
+        "steps": [
+          "2 min: Take an old draft of about 500 characters and note the word count.",
+          "8 min: Cut filler words (such as 進行, 一個 and 的), merge repeated sentences and split long ones, aiming to cut twenty percent.",
+          "5 min: Read it aloud and revise wherever you stumble."
+        ],
+        "done": "A revised draft that is twenty percent shorter with the same meaning."
+      }
     },
     "content": {
       "title": "Content and Social Writing",
@@ -58,7 +103,16 @@
         "Set a content strategy before you start writing",
         "A routine for writing a blog post in half an hour",
         "Build articles into a newsletter and nurture long-term readers"
-      ]
+      ],
+      "exercise": {
+        "title": "Split One Article into Three Posts",
+        "steps": [
+          "3 min: Pick a published article and find three points that can stand on their own.",
+          "9 min: Write one social post for each: the first line is the hook, the body is within 150 characters, and it ends with a question.",
+          "3 min: Decide the platform and publishing date for each post and put them on next week's calendar."
+        ],
+        "done": "Three posts ready to schedule."
+      }
     },
     "ai": {
       "title": "Writing with AI",
@@ -68,7 +122,16 @@
         "First learn to give AI a role, task, context and format",
         "Use four steps to bring warmth back into an AI draft",
         "Run a checklist before publishing to remove the AI tone"
-      ]
+      ],
+      "exercise": {
+        "title": "Let AI Be Your Editor, Not Your Writer",
+        "steps": [
+          "3 min: Prepare a draft you wrote yourself, 300 characters or fewer.",
+          "7 min: Ask the AI to do only three things: point out the least clear sentence, the weakest argument and what could be cut. Don't let it rewrite yet.",
+          "5 min: Revise it yourself based on the suggestions, and mark which suggestions you did not use and why."
+        ],
+        "done": "A revision you made yourself, plus a list of suggestions you adopted and did not adopt."
+      }
     },
     "book": {
       "title": "Publishing a Book and Author Career",
@@ -78,7 +141,16 @@
         "First get clear on your readers, sample content and how it will sell",
         "Write a publishing proposal and pitch it to publishers",
         "From topic to launch: see the whole publishing process"
-      ]
+      ],
+      "exercise": {
+        "title": "A One-Page Book Proposal",
+        "steps": [
+          "4 min: Write the book's main point in one sentence, then one more: \"Who is this book for, and what can they do after reading it?\"",
+          "7 min: List 8 to 12 chapter titles, each with one sentence on the problem that chapter solves.",
+          "4 min: List three similar books and write one sentence each on how yours differs."
+        ],
+        "done": "A one-page proposal draft you can take to an editor to discuss."
+      }
     },
     "professional": {
       "title": "Professional and Academic Writing",
@@ -88,7 +160,16 @@
         "Use the golden triangle to handle business emails and proposals",
         "Write your year-end self-review as results your manager can follow",
         "The basics of interview notes and reporting"
-      ]
+      ],
+      "exercise": {
+        "title": "Move the Conclusion to the First Paragraph",
+        "steps": [
+          "3 min: Pick a recent report, announcement, press release or paper abstract.",
+          "8 min: Move the most important conclusion to the first paragraph, with the first sentence answering who did what and with what result; push background and details later.",
+          "4 min: Cut information that readers don't need to know to act, and check that every number has a source."
+        ],
+        "done": "A version where readers get the point from the first paragraph alone."
+      }
     },
     "career": {
       "title": "Writing as a Career",
@@ -98,7 +179,16 @@
         "First see what opportunities writing can bring to your career",
         "Learn the business models and mindset behind blog writing",
         "See how Ben Thompson built a business out of writing"
-      ]
+      ],
+      "exercise": {
+        "title": "Write a One-Page Service Overview",
+        "steps": [
+          "4 min: Write down the one kind of writing you do best (for example press releases, newsletters or product copy) and the client it suits best.",
+          "7 min: Pick three representative pieces and write one sentence each on whom it helped and what problem it solved.",
+          "4 min: Write out your services, delivery times and contact details, so clients know how to work with you without asking."
+        ],
+        "done": "A one-page service overview you can put on a website or send to prospective clients."
+      }
     }
   },
   "roles": {

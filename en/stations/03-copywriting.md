@@ -16,13 +16,13 @@ The maintainer's suggested order. Skip around as you need.
 2. [Writing good copy starts with understanding the target audience](https://www.vista.tw/en/blog/writing-good-copy-starts-with-understanding): Before you write, get clear on who you are writing for
 3. [Copywriting power is your “money making ability”: before turning ChatGPT into a godly teammate, you must first make yourself stronger](https://www.vista.tw/en/blog/copywriting-is-your-cashability): Put copywriting back in the AI era: make yourself stronger first
 
-## 15-minute exercise: 用 FABE 改寫一段產品介紹
+## 15-minute exercise: Rewrite a Product Description with FABE
 
-1. 3 分鐘：挑一段你寫過的產品或服務介紹。
-2. 8 分鐘：照 FABE 拆成四句：特色（Feature）、優點（Advantage）、對讀者的好處（Benefit）、證據（Evidence）。
-3. 4 分鐘：寫五個標題，數字、提問、點名對象各至少用一次，再挑出你自己最想點的那個。
+1. 3 min: Pick a product or service description you have written.
+2. 8 min: Break it into four sentences by FABE: Feature, Advantage, Benefit (to the reader) and Evidence.
+3. 4 min: Write five headlines, using a number, a question and a named audience at least once each, then pick the one you would most want to click.
 
-**What done looks like**: 一段改寫後的介紹，加上一個選定的標題。
+**What done looks like**: A rewritten description plus one chosen headline.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
@@ -55,7 +55,7 @@ The maintainer's suggested order. Skip around as you need.
 - ["Vista Cocoon Diary": Five tips for good copywriting](https://www.vista.tw/en/blog/vista-cocoon-diary-five-tips-for) (2021): Five tips to make your copy catch the eye.
 - [How to write "About Us"? Start by telling a good brand story](https://www.vista.tw/en/blog/how-to-write-about-us-start) (2020): Use your brand story to write a good About Us page.
 - [Marketing relies on stories, whatever you sell will sell like crazy](https://www.vista.tw/en/blog/marketing-with-stories-sells-anything) (2019): Market with stories so people buy out of resonance.
-- [Writing eye-catching LINE@ messages starts with refining a unique value proposition](https://www.vista.tw/en/blog/writing-eye-catching-line-messages-starts-with) (2019): To write eye-catching LINE@ messages, first refine your value proposition.
+- [Writing eye-catching LINE@ messages starts with refining a unique value proposition](https://www.vista.tw/en/blog/writing-eye-catching-line-messages-starts-with) (2019): Refine your unique value proposition first, then write your LINE Official Account messages.
 - [Capture readers’ attention from copywriting and create the value of words](https://www.vista.tw/en/blog/capture-readers-attention-from-copywriting-and) (2019): Create value in words by first catching the reader's eye.
 - [How to write promotional copy for online courses to be eye-catching?](https://www.vista.tw/en/blog/how-to-write-promotional-copy-for) (2019): Write online-course promo copy from concrete benefits and pain points.
 - [The art of subscripting eye-catching copywriting: Start by setting the main topic and creating a sense of picture](https://www.vista.tw/en/blog/the-art-of-subscripting-eye-catching-copywriting) (2019): Set a topic thread and create imagery to write eye-catching headlines.

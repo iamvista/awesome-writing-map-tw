@@ -16,13 +16,13 @@ The maintainer's suggested order. Skip around as you need.
 2. [It’s not that you don’t know how to tell stories, it’s just that no one told you that stories have a structure.](https://www.vista.tw/en/blog/story-generator): Use story structure to shape the flow of a piece
 3. [How to Write a Brand Story: 4 Principles, 5 Steps, and Inspiring Examples](https://www.vista.tw/en/blog/how-to-write-a-brand-story): Apply storytelling to a brand and practice writing one complete piece
 
-## 15-minute exercise: 一句主旨加三段骨架
+## 15-minute exercise: One-Sentence Thesis, Three-Part Skeleton
 
-1. 3 分鐘：用「我認為……，因為……」寫出全文主旨，40 字以內。
-2. 8 分鐘：列三個支持主旨的理由，每個理由配一個例子或數字。
-3. 4 分鐘：寫開頭第一句（提問、場景或數字擇一），再寫結尾希望讀者做的一件事。
+1. 3 min: Write your thesis as "I believe..., because..." in 40 characters or fewer.
+2. 8 min: List three reasons that support the thesis, each with an example or a number.
+3. 4 min: Write the opening line (a question, a scene or a number, pick one), then the one thing you want readers to do at the end.
 
-**What done looks like**: 一頁大綱，別人只看大綱就知道你要說什麼。
+**What done looks like**: A one-page outline that lets someone grasp your point from the outline alone.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
@@ -40,7 +40,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Step out of your comfort zone and challenge more diverse writing styles and styles](https://www.vista.tw/en/blog/step-out-of-your-comfort-zone) (2025): Use storytelling to deepen understanding and try more kinds of writing.
 - [How to write food notes to make them engaging](https://www.vista.tw/en/blog/how-to-write-food-notes-to) (2024): For food write-ups, think of the audience first, then use details that make people want to go.
 - [Discover the power of words: let your story touch the world](https://www.vista.tw/en/blog/discover-the-power-of-words-let) (2024): Shows the key points of writing story-driven social copy.
-- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) (2024): 從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
+- [Lead readers to explore the unknown world through writing](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) (2024): Four starting points for writing: freewriting, knowing your readers, structure and perspective.
 - [A fantastic journey at the tip of the pen: how to write vivid travel experiences](https://www.vista.tw/en/blog/a-fantastic-journey-at-the-tip) (2024): Use vivid details to write travel pieces that make readers want to go.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) (2024): Lay out scenes and details so your writing has pictures.
 - [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) (2024): Give your writing texture and layers through grainy, specific detail.
@@ -71,8 +71,8 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Slides (2)
 
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): 把期末報告當論文基石：選題、題綱、六週時程一次備齊。
-- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): 從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
+- [Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place.
+- [What does a literature review actually do? A guide for first-time thesis writers](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): From literature matrix to concept-centered argument: seven steps to a solid literature review.
 
 ## Free tools, guides and courses (2)
 

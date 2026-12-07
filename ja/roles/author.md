@@ -42,8 +42,8 @@
 - ⭐ [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book)（2026）：テーマ選びから発売まで、本を出す流れを順を追ってたどる。
 - ⭐ [初めて出版社に企画書をうまく提出するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-submit-a-proposal-to)（2022）：編集者が見たいものを知り、出版社への企画提案を通りやすくする。
 - [私の友人の Yong Xi が AI を使って本を書くのを見てください: カード ボックスが 3 番目の手を育てるとき](https://www.vista.tw/ja/blog/yung-hsi-ai-book-thebrain)（2026）：カードボックスと AI のセマンティック検索で、原稿を本にまとめる様子を紹介。
-- [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/ja/blog/publishing-industry-crisis)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
-- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
+- [出版業界に本当に欠けているのは露出ではなく人間関係だ](https://www.vista.tw/ja/blog/publishing-industry-crisis)（2026）：出版マーケティングが短命な理由を理解し、読者との関係づくりで新刊の寿命を延ばす。
+- [本のプロモーションから忠実なファンのエコシステム構築まで: パット・フリンのオールラウンドファネルマーケティング](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an)（2025）：出版前の仕込みから発売後の継続的な販促まで、著者が熱心なファンの輪を築く方法を学ぶ。
 - [言葉で豊かさを創る：本出版の魅力とは？](https://www.vista.tw/ja/blog/creating-wealth-with-words-whats-the)（2024）：出版が著者にもたらす価値を知ったうえで、本を出すか決める。
 - [『高効率人生ビジネススクール』新刊インタビュー｜EP.008『コピー力はあなたの稼ぐ力』（著者：鄭緯筌 Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（インタビュー・Vista Cheng、2022）：新刊インタビュー：このコピーの本が解決する、書けない悩み。
 - [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
@@ -55,13 +55,13 @@
 書くことを収入に変えます。案件の受注、知識の収益化から、自分の執筆事業の運営まで。
 
 - ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)（2026）：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
-- [你的作品放在誰的地盤上？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
-- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan)（2026）：比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
-- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
-- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
+- [あなたの作品は誰の縄張りにありますか？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：連載終了の教訓：他人の紙面に賭けず、作品を自分のチャネルに移す。
+- [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan)（2026）：知識を収益化する八つの方法を比べ、台湾市場に合わせて見直す点を見積もる。
+- [クリエイターが本当に売っているのは言葉ではありません。Lin Yutang の「Creator's Awakening Day」を聞いてください。 実現クラス」では、3 層の実現ロジックを再調整します。](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：文章で稼ぐことを三層に分け、ビジネスモデルこそ本当のてこだと見極める。
+- [ABZ プログラムを使用してライティング スキルを向上させましょう](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills)（2024）：A・B・Z の三つの計画で、書く道に攻めの策と備えの策を用意する。
 - [自分の本を出版し、自分自身を外の世界に紹介するための名刺として使用します](https://www.vista.tw/ja/blog/publish-your-own-book-and-use)（2021）：自分の本を名刺代わりにして、対外的な専門家としての立場を築く。
 - [趣味で起業するには？パラレルキャリアのライティング職人の道 ft. ライティングコーチ Vista｜ポリーのパラレルキャリア #49](https://www.youtube.com/watch?v=pSY2Sed5S6k)（インタビュー・波莉的自主生活、2021）：趣味から始めて、書くことをパラレルキャリアに育てた経験談。
-- [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/ja/blog/knowledge-paid-content-subscription-summit-you)（2019）：整理知識付費與內容訂閱的實戰觀察，評估自己適不適合做。
+- [ナレッジ有料コンテンツ サブスクリプション サミット: You Shufan が有料ナレッジ サービスへの参加に関する 5 つの洞察について語ります](https://www.vista.tw/ja/blog/knowledge-paid-content-subscription-summit-you)（2019）：有料の知識コンテンツとサブスクの現場の知見をまとめ、自分に向くか見極める。
 
 このステップのすべてのリソース：[ステップ 09｜書くことを仕事にする](../stations/09-career.md)
 

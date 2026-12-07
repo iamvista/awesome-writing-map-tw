@@ -16,13 +16,13 @@ The maintainer's suggested order. Skip around as you need.
 2. [How to write your year-end performance self-evaluation?](https://www.vista.tw/en/blog/year-end-self-evaluation-how-to-write): Write your year-end self-review as results your manager can follow
 3. [Interview note-taking tips for novice reporters: How to efficiently capture key information and write in-depth reports](https://www.vista.tw/en/blog/interview-note-taking-tips-for-novice-reporters): The basics of interview notes and reporting
 
-## 15-minute exercise: 把結論搬到第一段
+## 15-minute exercise: Move the Conclusion to the First Paragraph
 
-1. 3 分鐘：挑一份最近寫的報告、公告、新聞稿或論文摘要。
-2. 8 分鐘：把最重要的結論移到第一段，第一句就回答誰、做了什麼、結果如何，背景與細節往後放。
-3. 4 分鐘：刪掉讀者不知道也不影響行動的資訊，並確認每個數字都有出處。
+1. 3 min: Pick a recent report, announcement, press release or paper abstract.
+2. 8 min: Move the most important conclusion to the first paragraph, with the first sentence answering who did what and with what result; push background and details later.
+3. 4 min: Cut information that readers don't need to know to act, and check that every number has a source.
 
-**What done looks like**: 讀者只看第一段也能掌握重點的版本。
+**What done looks like**: A version where readers get the point from the first paragraph alone.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
@@ -35,7 +35,7 @@ The maintainer's suggested order. Skip around as you need.
 - [There is no shame in using AI, only hiding it is risky: Disclosure of AI use and ethical self-examination for paper submission in 3 minutes](https://www.vista.tw/en/blog/ai-disclosure-ethics) (2026): Write the AI-use disclosure statement for a journal submission, step by step.
 - [Stop asking AI to help you sort out your thesis topic: Use research questioning scaffolding to turn vague ideas into writeable research questions](https://www.vista.tw/en/blog/research-prompt-scaffold) (2026): Use question scaffolds to turn a vague idea into a research question you can start writing.
 - [Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI ​​era](https://www.vista.tw/en/blog/precise-data-storytelling-monetize-reports) (2026): Turn report data into a business story that persuades decision-makers.
-- [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/en/blog/social-science-research-writing-tsai) (2026): 跟著八個重點，把論文從選題、寫作走到投稿與回覆。
+- [Eight enlightening moments when I read "Social Science Research and Thesis Writing": From cognitive correction to systematic submission](https://www.vista.tw/en/blog/social-science-research-writing-tsai) (2026): Follow eight key points to take a thesis from topic choice and writing to submission and response.
 - [The secret to completing the first draft of your paper over the weekend: the five-step process of "writing backwards and preparing materials" learned from Prof. David Stuckler](https://www.vista.tw/en/blog/weekend-paper-writing-five-step-method) (2026): A five-step backward-planning method to finish a paper draft in a weekend.
 - [From choosing a journal to controlling your academic destiny: a replicable submission strategy](https://www.vista.tw/en/blog/journal-selection-strategy) (2026): Choose journals by goals and fit, and build a repeatable submission strategy.
 - [Interview note-taking tips for novice reporters: How to efficiently capture key information and write in-depth reports](https://www.vista.tw/en/blog/interview-note-taking-tips-for-novice-reporters) (2025): Take interview notes with the end in mind, then turn them into in-depth reporting.
@@ -67,15 +67,15 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Slides (9)
 
-- [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/) (Slides, 2026): 八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
-- [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/) (Slides, 2026): 分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
-- [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/) (Slides, 2026): 分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): 把期末報告當論文基石：選題、題綱、六週時程一次備齊。
-- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): 把不想寫論文拆成六種病因，配上兩週可執行的療程表。
-- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): 用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
-- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): 從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
-- [給第一次投稿的研究生：從研討會走到期刊的實戰攻略](https://deck.researcher.tw/decks/first-submission-playbook/) (Slides, 2026): 從研討會到期刊，四道關卡、選期刊與回覆審查意見一次講清楚。
-- [一小時寫完論文的指令，錯在哪裡](https://deck.researcher.tw/decks/ai-academic-pitfalls/) (Slides, 2026): 拿流傳的論文提示詞當反例，看清 AI 寫論文的結構性風險。
+- [2029: will you still be the one writing your thesis? Eight handbooks for researchers](https://deck.researcher.tw/decks/research-handbooks/) (Slides, 2026): Eight stages map to eight handbooks: AI asks and checks, while judgment and writing stay with you.
+- [Let an AI agent be your research copilot: AI-powered academic research and writing](https://deck.researcher.tw/decks/research-copilot/) (Slides, 2026): Draw the line between an AI copilot and a ghostwriter, and use an agent to read the literature.
+- [How do you say "literature review" in Chinese? Telling 文獻探討, 文獻回顧 and 文獻綜述 apart](https://deck.researcher.tw/decks/literature-review-chinese-terms/) (Slides, 2026): Tell the Chinese terms for literature review apart, so you know which one to search with.
+- [Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place.
+- [Understanding writing resistance: a recovery handbook for thesis procrastinators](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): Break "I don't want to write" into six causes, each with a two-week plan you can actually follow.
+- [What should a thesis abstract actually say? A guide for first-time thesis writers](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): Seven steps and a checklist for an abstract readers will want to keep reading.
+- [What does a literature review actually do? A guide for first-time thesis writers](https://deck.researcher.tw/decks/literature-review-guide/) (Slides, 2026): From literature matrix to concept-centered argument: seven steps to a solid literature review.
+- [For first-time submitters: a practical guide from conference to journal](https://deck.researcher.tw/decks/first-submission-playbook/) (Slides, 2026): From conference to journal: four hurdles, choosing a journal and answering reviewers, explained together.
+- [What is wrong with the prompt that claims to write a thesis in one hour](https://deck.researcher.tw/decks/ai-academic-pitfalls/) (Slides, 2026): Use a widely shared thesis prompt as a counterexample to see the structural risks of writing with AI.
 
 ## Free tools, guides and courses (6)
 

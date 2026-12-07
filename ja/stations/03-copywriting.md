@@ -16,13 +16,13 @@
 2. [良いコピーを書くには、対象読者を理解することから始まります](https://www.vista.tw/ja/blog/writing-good-copy-starts-with-understanding)：書き始める前に、誰に向けて書くのかをはっきりさせる
 3. [コピーライティングの力はあなたの「お金を稼ぐ能力」です。ChatGPT を神のようなチームメイトにする前に、まず自分自身を強くする必要があります](https://www.vista.tw/ja/blog/copywriting-is-your-cashability)：AI 時代にコピー力を位置づけ直し、まず自分自身を強くする
 
-## 15分間の練習：用 FABE 改寫一段產品介紹
+## 15分間の練習：FABE で商品紹介を書き直す
 
-1. 3 分鐘：挑一段你寫過的產品或服務介紹。
-2. 8 分鐘：照 FABE 拆成四句：特色（Feature）、優點（Advantage）、對讀者的好處（Benefit）、證據（Evidence）。
-3. 4 分鐘：寫五個標題，數字、提問、點名對象各至少用一次，再挑出你自己最想點的那個。
+1. 3分：自分が書いた商品やサービスの紹介文を一つ選ぶ。
+2. 8分：FABE に沿って四文に分ける。特徴（Feature）、利点（Advantage）、読者にとっての利益（Benefit）、証拠（Evidence）。
+3. 4分：数字、問いかけ、読者の名指しをそれぞれ一回以上使ってタイトルを五つ書き、自分がいちばんクリックしたいものを選ぶ。
 
-**できあがりの目安**：一段改寫後的介紹，加上一個選定的標題。
+**できあがりの目安**：書き直した紹介文と、選んだタイトルが一つ。
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
@@ -55,7 +55,7 @@
 - [「Vista Cocoon Diary」: 優れたコピーライティングのための 5 つのヒント](https://www.vista.tw/ja/blog/vista-cocoon-diary-five-tips-for)（2021）：五つのコツで、コピーをもっと目を引くものにする。
 - [「私たちについて」はどうやって書くのですか？ 良いブランドストーリーを伝えることから始めましょう](https://www.vista.tw/ja/blog/how-to-write-about-us-start)（2020）：会社概要ページを、ブランドストーリーで書く。
 - [マーケティングはストーリーに依存し、何を売ろうとも爆発的に売れる](https://www.vista.tw/ja/blog/marketing-with-stories-sells-anything)（2019）：物語でマーケティングし、共感から購入につなげる。
-- [目を引く LINE@ メッセージを書くには、独自の価値提案を洗練することから始まります](https://www.vista.tw/ja/blog/writing-eye-catching-line-messages-starts-with)（2019）：LINE@ のメッセージは、まず価値提案を磨いてから書く。
+- [目を引く LINE@ メッセージを書くには、独自の価値提案を洗練することから始まります](https://www.vista.tw/ja/blog/writing-eye-catching-line-messages-starts-with)（2019）：まず独自の価値提案を磨いてから、LINE 公式アカウントのメッセージを書く。
 - [コピーライティングで読者の注目を集め、言葉の価値を生み出す](https://www.vista.tw/ja/blog/capture-readers-attention-from-copywriting-and)（2019）：読み手の目を引くところから、言葉の価値を生み出す。
 - [目を引くオンライン コースの宣伝コピーを作成するにはどうすればよいですか?](https://www.vista.tw/ja/blog/how-to-write-promotional-copy-for)（2019）：具体的な利益と悩みで、オンライン講座の告知文を書く。
 - [目を引くコピーライティングを添え字にする技術: メイントピックを設定し、イメージを作成することから始めます](https://www.vista.tw/ja/blog/the-art-of-subscripting-eye-catching-copywriting)（2019）：議題の軸を決め、画面を思い浮かべさせて、目を引くタイトルを書く。

@@ -21,7 +21,7 @@
 | 邀請演講、企業內訓 | https://www.vista.tw/speaking |
 | 大專校院、研究機構邀約 | https://researcher.tw/services/ |
 | 媒體採訪、書籍授權與其他合作 | 寫信到 iamvista@gmail.com |
-| 追蹤近況 | 電子報 https://www.vista.tw/newsletter |
+| 追蹤近況 | 電子報 https://iamvista.substack.com/ |
 
 我會親自回覆。
 
