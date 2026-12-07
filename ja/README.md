@@ -115,3 +115,4 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 ## メンテナー
 
 このマップは鄭緯筌（Vista Cheng）が管理しています。連絡先は [MAINTAINER.md](MAINTAINER.md) をご覧ください。姉妹マップ：[台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)、[台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)、[AI で拓く学術研究と論文執筆](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)。
+- 4 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。

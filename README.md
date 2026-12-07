@@ -11,6 +11,8 @@
 
 地圖從 Vista（鄭緯筌）三十年來寫過的文章、書、開過的課與接受過的訪談開始整理，也歡迎其他寫作老師與創作者[加入收錄](JOIN.md)，或[推薦你覺得有用的寫作資源](CONTRIBUTING.md)。
 
+> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外三張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+
 <!-- BEGIN:stats -->
 10 站寫作路線｜217 篇文章｜60 支影片｜9 份簡報｜24 項免費工具與課程｜9 項書與付費課程｜1 位作者
 <!-- END:stats -->

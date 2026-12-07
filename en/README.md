@@ -122,4 +122,5 @@ More open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged onto ten topic shelves by the problem you are trying to solve.
+- All four maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps). A searchable web version of this map (in Chinese) is at [writers.tw/map](https://writers.tw/map/).
 - [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/en/README.md): a ten-stage research route from framing a question and finding literature to writing, submission and AI disclosure.
