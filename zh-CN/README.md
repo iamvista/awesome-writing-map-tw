@@ -98,7 +98,7 @@
 - [付费延伸](PRODUCTS.md)：书与付费课程
 - [收录作者](CREATORS.md)：每位作者的网站与收录资源
 
-想找写作相关的好书，请看姊妹地图[台湾好书阅读地图的写作书架](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/02-writing.md)；论文与学术写作的 AI 工具，请看 [AI 赋能学术研究与写作资源地图](https://github.com/iamvista/awesome-ai-academic-research-zh)。
+想找写作相关的好书，请看姊妹地图[台湾好书阅读地图的写作书架](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/02-writing.md)；论文与学术写作的 AI 工具，请看 [台湾学术研究资源地图](https://github.com/iamvista/awesome-academic-map-tw)。
 
 ## 一起来分享
 
@@ -121,7 +121,7 @@
 同一位维护者整理的另外四张开源地图：
 
 - [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
-- [AI 赋能学术研究与写作：研究生与研究者的资源地图](https://github.com/iamvista/awesome-ai-academic-research-zh)：给研究生、博士后与大学教师的十站研究流程路线，从定题、找文献、写作到投稿与 AI 使用揭露。
+- [台湾学术研究资源地图](https://github.com/iamvista/awesome-academic-map-tw)：给研究生、博士后与大学教师的十站研究流程路线，从定题、找文献、写作到投稿，每站整理可用的 AI 工具与使用界线。
 - [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
 - [台湾创业资源地图](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知识变现与中小企业的十站创业路线，从想清楚再出发到长期经营。
 

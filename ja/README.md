@@ -98,7 +98,7 @@
 - [有料で深める](PRODUCTS.md)：本と有料講座
 - [掲載著者](CREATORS.md)：各作者のサイトと掲載リソース
 
-文章術の本を探している方は、姉妹マップ[台湾良書リーディングマップの「書く」の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/02-writing.md)をご覧ください。論文や学術ライティングに使える AI ツールは、[AI で拓く学術研究と論文執筆](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)をご覧ください。
+文章術の本を探している方は、姉妹マップ[台湾良書リーディングマップの「書く」の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/02-writing.md)をご覧ください。論文や学術ライティングに使える AI ツールは、[台湾学術研究リソースマップ](https://github.com/iamvista/awesome-academic-map-tw/blob/main/ja/README.md)をご覧ください。
 
 ## 一緒に広げる
 
@@ -121,7 +121,7 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 同じ管理者がまとめた、ほかの四つのオープンソースマップです。
 
 - [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
-- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。
+- [台湾学術研究リソースマップ](https://github.com/iamvista/awesome-academic-map-tw/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿まで、各ステージで使える AI ツールと利用の線引きを整理。
 - [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
 - [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。始める前の整理から長期経営まで。
 

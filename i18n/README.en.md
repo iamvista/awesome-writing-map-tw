@@ -58,7 +58,7 @@ The map starts from the articles, books, courses and interviews that Vista Cheng
 - [Paid extras](PRODUCTS.md): books and paid courses
 - [Listed authors](CREATORS.md): each author's website and the resources included
 
-For good books about writing, see the writing shelf of the sister map, the [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/02-writing.md). For AI tools for thesis and academic writing, see [AI for Academic Research and Writing](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/en/README.md).
+For good books about writing, see the writing shelf of the sister map, the [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/02-writing.md). For AI tools for thesis and academic writing, see the [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw/blob/main/en/README.md).
 
 ## Share with us
 
@@ -81,7 +81,7 @@ This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a 
 Four more open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
-- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing, submission and AI disclosure.
+- [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing and submission, with the AI tools and limits for each stage.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
 - [Taiwan Startup Resource Map](https://github.com/iamvista/awesome-startup-map-tw/blob/main/en/README.md): a ten-station route for one-person companies, freelancers, expertise businesses and small firms, from thinking it through before you start to running it for the long term.
 
