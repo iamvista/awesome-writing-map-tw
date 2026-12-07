@@ -44,10 +44,10 @@
 - ⭐ [動筆寫作前，請先擬定內容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a)（2025）：動筆前先訂內容策略，說清楚目的與讀者。
 - ⭐ [Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique)（2024）：用固定流程，半小時寫完一篇部落格文章。
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system)（2026）：用五層系統支撐多平臺內容產能，而不是只靠一問一答。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
 - [AI 搜尋改寫內容行銷規則：從吸睛誘餌到被 AI 引用的標準答案](https://www.vista.tw/blog/ai-search-rewrites-content-marketing-rules)（2026）：開頭兩句就給定論，提高文章被 AI 搜尋引用的機會。
 - [如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線](https://www.vista.tw/blog/six-platforms-content-production-line)（2026）：拆解寫作工序，建立一稿改寫成六個平臺的生產線。
 - [寫給創作者的 AEO 入門指南](https://www.vista.tw/blog/aeo-for-content-creators)（2026）：調整文章寫法，讓內容在 AI 搜尋中被引用。
-- [內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力](https://www.vista.tw/blog/content-dividend-three-forces)（2026）：AI 時代寫內容，要靠文案力、內容力與品牌力。
 
 看這一站的全部資源：[第 05 站｜內容與社群寫作](../stations/05-content.md)
 
@@ -56,13 +56,13 @@
 把寫作變成收入，從接案、知識變現到經營自己的寫作事業。
 
 - ⭐ [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：從選題、平臺到變現，一份寫電子報的完整做法。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
+- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan)（2026）：比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
 - [內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力](https://www.vista.tw/blog/content-dividend-three-forces)（2026）：AI 時代寫內容，要靠文案力、內容力與品牌力。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
 - [從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺](https://www.vista.tw/blog/twitter-to-x-long-form-writing)（2026）：回頭經營長文，累積讀者對你的信任。
+- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide)（2025）：看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
 - [你想打造個人品牌嗎？可以從經營部落格開始](https://www.vista.tw/blog/do-you-want-to-build-a)（2025）：從經營部落格起步，累積個人品牌與長期影響力。
-- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets)（2024）：拆解 Ben Thompson 如何靠寫作與訂閱經營事業。
-- [透過寫作，增加你的運氣面積](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的觀點，看寫作如何增加被機會找到的機率。
-- [如何打造個人品牌｜線上職涯講座【完整版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講座・1111人力銀行，2023）：非行銷人也能用寫作與自媒體經營個人品牌
-- [如何寫出吸引人的個人簡介](https://www.youtube.com/watch?v=HzWH9EOc49w)（自製節目・Vista Cheng，2022）：寫個人簡介時避免流水帳，先說明你是誰、做什麼
 
 看這一站的全部資源：[第 09 站｜以寫作為業](../stations/09-career.md)
 

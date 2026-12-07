@@ -34,7 +34,7 @@
 - [6 つのプラットフォームのバランスをどう取るか?必要なのは文章を書くことではなく、効率的な生産ラインです](https://www.vista.tw/ja/blog/six-platforms-content-production-line)（2026）：執筆工程を分解し、一つの原稿を六媒体に展開する仕組みを作る。
 - [クリエイターのための AEO スタートガイド](https://www.vista.tw/ja/blog/aeo-for-content-creators)（2026）：記事の書き方を整え、AI 検索で引用されやすくする。
 - [コンテンツの配当はまだ終わっていないが、入場料は高くなっている：AI時代のクリエイターのコピーライティング力、コンテンツ力、ブランド力](https://www.vista.tw/ja/blog/content-dividend-three-forces)（2026）：AI 時代のコンテンツは、コピー力・コンテンツ力・ブランド力で決まる。
-- [AI時代に本当に差を広げるのは問答ではなく、コンテンツ制作体制の確立である](https://www.vista.tw/ja/blog/ai-content-production-system)（2026）：コンテンツ制作の仕組みを作ることが、一問一答との差を広げる。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/ja/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 このステップのすべてのリソース：[ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md)
 
@@ -64,7 +64,7 @@ AI で発想、整理、推敲を速めながら、自分の語り口と判断�
 - ⭐ [AI の賢さを責めるのはやめよう：構造化した指示で、本当に欲しい内容を安定して出す](https://www.youtube.com/watch?v=xeb1tCMoUOc)（自主制作・Vista Cheng、2025）：構造化した指示で AI と対話し、コピー・企画・資料の内容を安定して作る。
 - [AIを質問応答マシンとして使うのはもうやめよう：一人で複数プラットフォームを運営するための「コンテンツ制作5層システム」](https://www.vista.tw/ja/blog/ai-content-five-layer-system)（2026）：AI を一問一答の道具で終わらせず、五層のシステムで複数プラットフォームの発信を支える。
 - [6 つのプラットフォームのバランスをどう取るか?必要なのは文章を書くことではなく、効率的な生産ラインです](https://www.vista.tw/ja/blog/six-platforms-content-production-line)（2026）：執筆工程を分解し、一つの原稿を六媒体に展開する仕組みを作る。
-- [AI時代に本当に差を広げるのは問答ではなく、コンテンツ制作体制の確立である](https://www.vista.tw/ja/blog/ai-content-production-system)（2026）：コンテンツ制作の仕組みを作ることが、一問一答との差を広げる。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/ja/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 このステップのすべてのリソース：[ステップ 06｜AI と一緒に書く](../stations/06-ai.md)
 

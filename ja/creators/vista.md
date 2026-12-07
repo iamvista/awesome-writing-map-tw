@@ -11,22 +11,22 @@
 - [vista.tw](https://www.vista.tw/)：個人サイト。ライティング、コピー、AI 活用の実践記事
 - [writers.tw](https://writers.tw/)：AI 時代の中国語ライティング。AI で速くしながら自分の語り口を残す
 - [著作書目](https://www.vista.tw/books)：これまでの著作一覧
-- [電子報](https://www.vista.tw/newsletter)：毎週届くライティングと AI 実践のニュースレター
+- [電子報](https://iamvista.substack.com/)：毎週届くライティングと AI 実践のニュースレター
 
 ## ステップ別の掲載数
 
 | ステップ | 無料 | 有料 |
 |---|---|---|
-| [ステップ 00｜書き始める](../stations/00-start.md) | 48 | 1 |
+| [ステップ 00｜書き始める](../stations/00-start.md) | 52 | 1 |
 | [ステップ 01｜題材と視点を見つける](../stations/01-ideas.md) | 27 | 2 |
-| [ステップ 02｜構成と物語](../stations/02-structure.md) | 38 | 3 |
-| [ステップ 03｜コピーとタイトル](../stations/03-copywriting.md) | 58 | 4 |
-| [ステップ 04｜推敲と言葉選び](../stations/04-editing.md) | 26 | 0 |
-| [ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md) | 79 | 4 |
-| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 57 | 3 |
-| [ステップ 07｜本を出す・著者としての活動](../stations/07-book.md) | 11 | 0 |
-| [ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md) | 38 | 3 |
-| [ステップ 09｜書くことを仕事にする](../stations/09-career.md) | 16 | 0 |
+| [ステップ 02｜構成と物語](../stations/02-structure.md) | 41 | 3 |
+| [ステップ 03｜コピーとタイトル](../stations/03-copywriting.md) | 57 | 4 |
+| [ステップ 04｜推敲と言葉選び](../stations/04-editing.md) | 28 | 0 |
+| [ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md) | 81 | 4 |
+| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 62 | 3 |
+| [ステップ 07｜本を出す・著者としての活動](../stations/07-book.md) | 12 | 0 |
+| [ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md) | 48 | 3 |
+| [ステップ 09｜書くことを仕事にする](../stations/09-career.md) | 21 | 0 |
 
 ---
 

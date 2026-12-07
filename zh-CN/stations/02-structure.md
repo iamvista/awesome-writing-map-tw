@@ -4,7 +4,7 @@
 
 **这一站回答什么**：想到哪写到哪、读者看不下去，学会安排架构，把故事说得动人。
 
-共 38 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 41 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -14,7 +14,17 @@
 2. [你不是不会说故事，只是没人告诉你故事有结构](https://www.vista.tw/blog/story-generator)：用故事结构安排起承转合
 3. [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story)：把说故事用在品牌，练习完整的一篇
 
-## 文章（31）
+## 15 分钟练习：一句主旨加三段骨架
+
+1. 3 分钟：用「我认为……，因为……」写出全文主旨，40 字以内。
+2. 8 分钟：列三个支持主旨的理由，每个理由配一个例子或数字。
+3. 4 分钟：写开头第一句（提问、场景或数字择一），再写结尾希望读者做的一件事。
+
+**完成的样子**：一页大纲，别人只看大纲就知道你要说什么。
+
+<sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
+
+## 文章（32）
 
 - ⭐ [你不是不会说故事，只是没人告诉你故事有结构](https://www.vista.tw/blog/story-generator)（2026）：故事有结构，学会它就能把经验说得动人。
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把脑中网状想法转成读者走得完的线性文章。
@@ -28,6 +38,7 @@
 - [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用说故事强化认知，尝试更多元的写作型态。
 - [食记该怎么写才能引人入胜](https://www.vista.tw/blog/how-to-write-food-notes-to)（2024）：写食记先想受众，再用细节让人想按图索骥。
 - [探索文字的力量：让你的故事感动全世界](https://www.vista.tw/blog/discover-the-power-of-words-let)（2024）：示范社群故事文案的写作要点。
+- [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown)（2024）：从自由书写、认识读者到结构与观点，掌握下笔的四个起点。
 - [笔尖下的奇幻旅程：如何写出生动的旅游心得](https://www.vista.tw/blog/a-fantastic-journey-at-the-tip)（2024）：用生动细节写出让人想出发的旅游心得。
 - [营造生动的写作场景，从精心铺陈细节开始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：铺陈场景与细节，让文字有画面。
 - [掌握写作的细节，从雕琢颗粒感与层次感开始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用细节的颗粒感与层次感，让文字更立体。
@@ -55,6 +66,11 @@
 - [《Vista的小声音》 EP.51 如何写一个感动人心的品牌故事](https://www.youtube.com/watch?v=50zfFEkej48)（Podcast・Vista Cheng，2022）：认识品牌故事，学习如何写出感动人心的品牌故事
 - [《Vista的小声音》 EP.17 如何为写作增添风味](https://www.youtube.com/watch?v=AaqnDeyt8VM)（Podcast・Vista Cheng，2022）：文章别只讲道理，加入情感为写作增添风味
 - [【EMS创业创新线上演讲】郑纬筌校友分享「内容感动行销：帮你的商品、服务说个好故事」](https://www.youtube.com/watch?v=JCDC_B2uewo)（讲座・台大EMS台大跨领域整合与创新高阶主管硕士在职专班，2020）：用内容感动行销，帮商品与服务说个好故事
+
+## 简报（2）
+
+- [研究所的期末报告怎么写：别只想交差，把它当成论文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（简报，2026）：把期末报告当论文基石：选题、题纲、六周时程一次备齐。
+- [文献探讨到底在做什么？给刚开始写论文的你](https://deck.researcher.tw/decks/literature-review-guide/)（简报，2026）：从文献矩阵到以概念为中心的论证，七步写好文献探讨。
 
 ## 免费工具、手册与课程（2）
 

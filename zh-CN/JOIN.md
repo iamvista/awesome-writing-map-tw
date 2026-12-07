@@ -27,6 +27,8 @@
 
 ## 怎么报名
 
+不熟 GitHub 也没关系，[给老师的说明](FOR-TEACHERS.md)有一份可以直接复制填写的范本。
+
 择一即可：
 
 1. **用 GitHub 表单**：到[申请成为收录作者](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=join-as-author.yml)填表送出。需要一个免费的 GitHub 帐号，不需要会写程式。

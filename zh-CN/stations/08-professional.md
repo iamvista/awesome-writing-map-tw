@@ -4,7 +4,7 @@
 
 **这一站回答什么**：报告、新闻稿、论文与商业文书，写得清楚、有根据、让人信服。
 
-共 38 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 48 项免费资源，另有 3 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -14,7 +14,17 @@
 2. [你的年终绩效自评，到底该怎么写](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)：年终绩效自评，写成主管看得懂的成果
 3. [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)：采访笔记与报导写作的基本功
 
-## 文章（25）
+## 15 分钟练习：把结论搬到第一段
+
+1. 3 分钟：挑一份最近写的报告、公告、新闻稿或论文摘要。
+2. 8 分钟：把最重要的结论移到第一段，第一句就回答谁、做了什么、结果如何，背景与细节往后放。
+3. 4 分钟：删掉读者不知道也不影响行动的资讯，并确认每个数字都有出处。
+
+**完成的样子**：读者只看第一段也能掌握重点的版本。
+
+<sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
+
+## 文章（26）
 
 - ⭐ [黄惠如谈写作心法：养一座池塘，让精练短文信手拈来](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：养素材池塘、设定座标，练出精练短文。
 - ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黄金三角法则，写好商务邮件与提案企画。
@@ -23,6 +33,7 @@
 - [用了 AI 不可耻，藏起来才有风险：3 分钟做好论文投稿的 AI 使用揭露与伦理自检](https://www.vista.tw/blog/ai-disclosure-ethics)（2026）：投稿论文时，照步骤写出 AI 使用揭露声明。
 - [别再叫 AI 帮你整理论文主题：用研究提问鹰架，把模糊念头问成能写的研究问题](https://www.vista.tw/blog/research-prompt-scaffold)（2026）：用提问鹰架，把模糊念头问成可以动笔的研究问题。
 - [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把报表数据讲成商业故事，说服决策者。
+- [我读《社会科学研究与论文写作》的八个醒脑瞬间：从认知校正到投稿系统化](https://www.vista.tw/blog/social-science-research-writing-tsai)（2026）：跟着八个重点，把论文从选题、写作走到投稿与回复。
 - [周末完成论文初稿的秘密：从 Prof. David Stuckler 学到的「逆写备料」五步流程](https://www.vista.tw/blog/weekend-paper-writing-five-step-method)（2026）：用逆写备料五步流程，周末就完成论文初稿。
 - [从选择期刊到掌控学术命运：一套可复制的投稿策略](https://www.vista.tw/blog/journal-selection-strategy)（2026）：依目标与适配度选期刊，建立可复制的投稿策略。
 - [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)（2025）：采访时以终为始记录，并把笔记转成深度报导。
@@ -51,6 +62,18 @@
 - [【大咖开讲Live！给企业人士的ChatGPT写作课】郑纬筌](https://www.youtube.com/watch?v=vaN4whcHs_Q)（讲座・ChatGPT应用社群，2023）：企业人士用 ChatGPT 提升写作品质与效率的做法
 - [用AI文案力行销自己！Vista的线上履历健诊](https://www.youtube.com/watch?v=pRKRoiabBpA)（讲座・AI好好用，2023）：用文案思维写履历自传，看个案改出重点
 - [用AI文案力行销自己！线上履历健诊｜线上讲座【上】](https://www.youtube.com/watch?v=KM1Sgbv_CHI)（讲座・1111人力银行，2023）：履历自传常见问题与修改方向，个案逐一示范
+
+## 简报（9）
+
+- [2029 年，论文还是你写的吗？八本研究者手册](https://deck.researcher.tw/decks/research-handbooks/)（简报，2026）：八个关卡对应八本手册，AI 负责提问检查，判断与写作留给你。
+- [让 AI Agent 当你的研究副驾驶：AI 赋能学术研究与写作](https://deck.researcher.tw/decks/research-copilot/)（简报，2026）：分清 AI 副驾驶与代写的界线，用 Agent 读文献。
+- [Literature review 中文怎么说？文献探讨、文献回顾、文献综述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（简报，2026）：分清文献探讨、回顾、综述等说法，找资料时知道用哪个词搜。
+- [研究所的期末报告怎么写：别只想交差，把它当成论文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（简报，2026）：把期末报告当论文基石：选题、题纲、六周时程一次备齐。
+- [洞察写作抗拒：论文写作拖延症患者的疗愈手册](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（简报，2026）：把不想写论文拆成六种病因，配上两周可执行的疗程表。
+- [论文摘要到底要写什么？给刚开始写论文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（简报，2026）：用七个步骤与检核表，把摘要写成读者愿意读下去的样子。
+- [文献探讨到底在做什么？给刚开始写论文的你](https://deck.researcher.tw/decks/literature-review-guide/)（简报，2026）：从文献矩阵到以概念为中心的论证，七步写好文献探讨。
+- [给第一次投稿的研究生：从研讨会走到期刊的实战攻略](https://deck.researcher.tw/decks/first-submission-playbook/)（简报，2026）：从研讨会到期刊，四道关卡、选期刊与回复审查意见一次讲清楚。
+- [一小时写完论文的指令，错在哪里](https://deck.researcher.tw/decks/ai-academic-pitfalls/)（简报，2026）：拿流传的论文提示词当反例，看清 AI 写论文的结构性风险。
 
 ## 免费工具、手册与课程（6）
 

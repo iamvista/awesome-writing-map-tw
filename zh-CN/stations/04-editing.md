@@ -4,7 +4,7 @@
 
 **这一站回答什么**：初稿写完不知道怎么改，学会删减、精炼与中文用字，让文字干净好读。
 
-共 26 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 28 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -14,7 +14,17 @@
 2. [文笔不好？请试着创造闪闪发光的细节，吸引读者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)：用具体细节取代空泛的形容
 3. [善用标点符号，强化销售宣传](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)：最后检查标点，让句子读起来有节奏
 
-## 文章（18）
+## 15 分钟练习：删掉两成
+
+1. 2 分钟：拿出一篇 500 字左右的旧稿，记下字数。
+2. 8 分钟：删赘字（例如「进行」「一个」「的」）、合并重复的句子、把长句拆短，目标删掉两成。
+3. 5 分钟：出声念一遍，念起来卡住的地方再改。
+
+**完成的样子**：字数少了两成、意思不变的修改稿。
+
+<sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
+
+## 文章（19）
 
 - ⭐ [当读者说你的文章看起来像 AI 写的：给中文写作者的去 AI 味检查表](https://www.vista.tw/blog/de-ai-writing-checklist)（2026）：用检查表把 AI 润饰后冰冷的中文改回你的声音。
 - ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
@@ -26,6 +36,7 @@
 - [当 AI 感文章满天飞：你不是写得不够好，而是太容易被替代](https://www.vista.tw/blog/ai-feeling-content-irreplaceable)（2026）：认出 AI 感文章的成因，用工作流写出辨识度。
 - [当 AI 成为我的编辑：一位创作者如何用 AI 找回被搁置多年的内容计划](https://www.vista.tw/blog/ai-as-my-editor)（2026）：请 AI 担任编辑，整理并复活搁置多年的旧稿。
 - [营造生动的写作场景，从精心铺陈细节开始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：铺陈场景与细节，让文字有画面。
+- [从执着到卓越：写作的创意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative)（2024）：学会冷却初稿、大胆删改，让文字在修改中变精练。
 - [如何写一篇让人有感的读书心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：写读书心得时，与书对话并写出个人观点。
 - [掌握写作的细节，从雕琢颗粒感与层次感开始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用细节的颗粒感与层次感，让文字更立体。
 - [强化标点符号，让您的文章读起来更铿锵有力](https://www.vista.tw/blog/enhance-punctuation-to-make-your-article)（2024）：换用不同标点，让文章读起来更有力。
@@ -39,6 +50,10 @@
 
 - ⭐ [AI 写的文章为什么没有你的味道？品味、判断力与风格档案｜AI 内容产制系统工作坊课堂实录](https://www.youtube.com/watch?v=aFsBYV5ZsUU)（自制节目・Vista Cheng，2026）：AI 文章缺乏个人味道，先建立风格档案再让 AI 先写你再修
 - [《Vista的小声音》 EP.27 如何营造个人的写作风格](https://www.youtube.com/watch?v=ZIDmPaeICYU)（Podcast・Vista Cheng，2022）：把性格、趣味与价值观融入作品，营造个人写作风格
+
+## 简报（1）
+
+- [论文摘要到底要写什么？给刚开始写论文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（简报，2026）：用七个步骤与检核表，把摘要写成读者愿意读下去的样子。
 
 ## 免费工具、手册与课程（6）
 

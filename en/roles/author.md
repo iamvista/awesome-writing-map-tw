@@ -42,11 +42,11 @@ You want to write a book: from the proposal and pitching publishers to building 
 - ⭐ [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book) (2026): Walk through the whole publishing process, from topic and proposal to launch.
 - ⭐ [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to) (2022): Know what editors want, and your proposal to a publisher is more likely to succeed.
 - [Watch my friend Yong Xi use AI to write a book: When the card box grows a third hand](https://www.vista.tw/en/blog/yung-hsi-ai-book-thebrain) (2026): See how a manuscript was organized into a book with a card-box system and AI semantic search.
+- [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/en/blog/publishing-industry-crisis) (2026): 看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) (2025): 從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [Creating Wealth with Words: What’s the Charm of Publishing a Book?](https://www.vista.tw/en/blog/creating-wealth-with-words-whats-the) (2024): Understand what publishing offers an author before deciding to write a book.
 - [High-Efficiency Life Business School New Book Interview, EP.008: "Copywriting Is Your Cash Superpower" (Author: Vista Cheng)](https://www.youtube.com/watch?v=ALQyfJkGi88) (Interview · Vista Cheng, 2022): New-book interview: which writing blocks this copywriting book tackles.
 - [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
-- [Vesta Cocoon Diaries: How to Submit to the Press](https://www.vista.tw/en/blog/vesta-cocoon-diaries-how-to-submit) (2021): Learn how to pitch the media and get published.
-- [Zhou Xiang's New Book Express: Content Marketing That Moves People, with Vista Cheng: Do Words Still Have Power? Does Anyone Still Read Blogs?](https://www.youtube.com/watch?v=GP7ydYUMXyQ) (Interview · 周詳, 2019): In an age of video, does anyone still read blogs? On the power of words.
 
 Everything at this station: [Station 07 · Publishing a Book and Author Career](../stations/07-book.md)
 
@@ -55,8 +55,13 @@ Everything at this station: [Station 07 · Publishing a Book and Author Career](
 Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.
 
 - ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) (2026): A complete approach to newsletters, from picking topics and platforms to earning from them.
+- [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): 專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
+- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan) (2026): 比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): 把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
+- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): 用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
 - [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
 - [How Do You Start a Business from an Interest? The Writing Professional's Slash Career, ft. Writing Coach Vista (Polly's Slash Path #49)](https://www.youtube.com/watch?v=pSY2Sed5S6k) (Interview · 波莉的自主生活, 2021): One writer's experience of turning an interest into a slash career.
+- [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/en/blog/knowledge-paid-content-subscription-summit-you) (2019): 整理知識付費與內容訂閱的實戰觀察，評估自己適不適合做。
 
 Everything at this station: [Station 09 · Writing as a Career](../stations/09-career.md)
 

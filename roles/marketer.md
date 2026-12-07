@@ -32,7 +32,7 @@
 - [如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線](https://www.vista.tw/blog/six-platforms-content-production-line)（2026）：拆解寫作工序，建立一稿改寫成六個平臺的生產線。
 - [寫給創作者的 AEO 入門指南](https://www.vista.tw/blog/aeo-for-content-creators)（2026）：調整文章寫法，讓內容在 AI 搜尋中被引用。
 - [內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力](https://www.vista.tw/blog/content-dividend-three-forces)（2026）：AI 時代寫內容，要靠文案力、內容力與品牌力。
-- [AI 時代真正拉開差距的，從來不是一問一答，而是建立內容產製系統](https://www.vista.tw/blog/ai-content-production-system)（2026）：建立內容產製系統，才拉得開與只會一問一答的差距。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 看這一站的全部資源：[第 05 站｜內容與社群寫作](../stations/05-content.md)
 
@@ -62,7 +62,7 @@
 - ⭐ [別再怪 AI 不夠聰明：用這套結構化指令，穩定產出你真正想要的內容](https://www.youtube.com/watch?v=xeb1tCMoUOc)（自製節目・Vista Cheng，2025）：用結構化指令與 AI 溝通，穩定產出文案、企劃與簡報內容
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system)（2026）：用五層系統支撐多平臺內容產能，而不是只靠一問一答。
 - [如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線](https://www.vista.tw/blog/six-platforms-content-production-line)（2026）：拆解寫作工序，建立一稿改寫成六個平臺的生產線。
-- [AI 時代真正拉開差距的，從來不是一問一答，而是建立內容產製系統](https://www.vista.tw/blog/ai-content-production-system)（2026）：建立內容產製系統，才拉得開與只會一問一答的差距。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 看這一站的全部資源：[第 06 站｜與 AI 一起寫](../stations/06-ai.md)
 

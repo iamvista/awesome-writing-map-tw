@@ -34,7 +34,7 @@ Run a blog, social channels, a newsletter and SEO so your writing gets found, sh
 - [How to balance six platforms? What you need is not writing, but an efficient production line](https://www.vista.tw/en/blog/six-platforms-content-production-line) (2026): Break writing into steps and build a line that turns one draft into six platform versions.
 - [An AEO Getting Started Guide for Creators](https://www.vista.tw/en/blog/aeo-for-content-creators) (2026): Adjust how you write so your content gets cited in AI search.
 - [The content dividend is not over yet, but the admission price has become higher: the copywriting power, content power and brand power of creators in the AI ​​era](https://www.vista.tw/en/blog/content-dividend-three-forces) (2026): Content in the AI era rests on three strengths: copywriting, content and brand.
-- [What really widens the gap in the AI ​​era is never questions and answers, but the establishment of a content production system](https://www.vista.tw/en/blog/ai-content-production-system) (2026): Build a content production system to widen the gap over one-prompt-at-a-time use.
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/en/blog/ai-content-flywheel) (2026): 用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 Everything at this station: [Station 05 · Content and Social Writing](../stations/05-content.md)
 
@@ -64,7 +64,7 @@ Use AI to speed up ideation, organizing and revising while keeping your own voic
 - ⭐ [Stop Blaming AI for Not Being Smart: Use This Structured Prompt to Get the Content You Really Want](https://www.youtube.com/watch?v=xeb1tCMoUOc) (Own channel · Vista Cheng, 2025): Use structured prompts to get steady copy, plans and slide content from AI.
 - [Stop Using AI as a Q&A Machine: How a Five-Layer Content System Keeps a One-Person, Multi-Platform Operation Running](https://www.vista.tw/en/blog/ai-content-five-layer-system) (2026): A five-layer system that sustains multi-platform output, instead of one-question-at-a-time prompting.
 - [How to balance six platforms? What you need is not writing, but an efficient production line](https://www.vista.tw/en/blog/six-platforms-content-production-line) (2026): Break writing into steps and build a line that turns one draft into six platform versions.
-- [What really widens the gap in the AI ​​era is never questions and answers, but the establishment of a content production system](https://www.vista.tw/en/blog/ai-content-production-system) (2026): Build a content production system to widen the gap over one-prompt-at-a-time use.
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/en/blog/ai-content-flywheel) (2026): 用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 
 Everything at this station: [Station 06 · Writing with AI](../stations/06-ai.md)
 

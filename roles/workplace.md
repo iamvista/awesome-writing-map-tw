@@ -62,7 +62,7 @@
 - [AI 都會寫了，為什麼你還要學寫作？《慢讀秒懂數位好文案》第三版重新出發](https://www.vista.tw/blog/writing-still-matters-ai-era)（2026）：AI 能代筆的時代，學寫作仍能練出觀點與判斷力。
 - [靈感只能寫五百字，紀律才能寫十萬字：AI 時代，寫作為什麼更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era)（2026）：靈感撐不起長篇，紀律才能累積十萬字的產出。
 - [歡迎使用「Vista 文案健檢工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release)（2026）：用文案健檢工具找出盲點，校準成能成交的文案。
-- [漢聲廣播電臺《FB 新鮮事》節目專訪：寫作教練 Vista 教你用 ChatGPT 寫出引人入勝的銷售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：跟著寫作教練，用 ChatGPT 寫出引人入勝的銷售文案。
+- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide)（2025）：看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
 
 看這一站的全部資源：[第 06 站｜與 AI 一起寫](../stations/06-ai.md)
 

@@ -14,7 +14,7 @@ Writing lessons scattered across blogs, books, courses and interview videos, arr
 The map starts from the articles, books, courses and interviews that Vista Cheng (鄭緯筌) has produced over thirty years, and other writing teachers and creators are welcome to [join the map](JOIN.md) or [recommend a writing resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 184 articles | 55 videos | 24 free tools and courses | 9 books and paid courses | 1 author
+10 stations | 194 articles | 55 videos | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
 <!-- END:stats -->
 
 ---
@@ -59,16 +59,16 @@ The map starts from the articles, books, courses and interviews that Vista Cheng
 **The ten stations:**
 
 <!-- BEGIN:stations -->
-- **[Station 00 · Start Writing](stations/00-start.md)** (48 items + 1 paid): You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
+- **[Station 00 · Start Writing](stations/00-start.md)** (52 items + 1 paid): You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
 - **[Station 01 · Finding Topics and Viewpoints](stations/01-ideas.md)** (27 items + 2 paid): You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
-- **[Station 02 · Structure and Storytelling](stations/02-structure.md)** (38 items + 3 paid): You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
-- **[Station 03 · Copywriting and Headlines](stations/03-copywriting.md)** (58 items + 4 paid): Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.
-- **[Station 04 · Editing and Word Choice](stations/04-editing.md)** (26 items): You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
-- **[Station 05 · Content and Social Writing](stations/05-content.md)** (79 items + 4 paid): Run a blog, social channels, a newsletter and SEO so your writing gets found, shared and remembered.
-- **[Station 06 · Writing with AI](stations/06-ai.md)** (57 items + 3 paid): Use AI to speed up ideation, organizing and revising while keeping your own voice and judgment.
-- **[Station 07 · Publishing a Book and Author Career](stations/07-book.md)** (11 items): You want to write a book: from the proposal and pitching publishers to building an author career after launch.
-- **[Station 08 · Professional and Academic Writing](stations/08-professional.md)** (38 items + 3 paid): Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
-- **[Station 09 · Writing as a Career](stations/09-career.md)** (16 items): Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.
+- **[Station 02 · Structure and Storytelling](stations/02-structure.md)** (41 items + 3 paid): You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
+- **[Station 03 · Copywriting and Headlines](stations/03-copywriting.md)** (57 items + 4 paid): Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.
+- **[Station 04 · Editing and Word Choice](stations/04-editing.md)** (28 items): You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
+- **[Station 05 · Content and Social Writing](stations/05-content.md)** (81 items + 4 paid): Run a blog, social channels, a newsletter and SEO so your writing gets found, shared and remembered.
+- **[Station 06 · Writing with AI](stations/06-ai.md)** (62 items + 3 paid): Use AI to speed up ideation, organizing and revising while keeping your own voice and judgment.
+- **[Station 07 · Publishing a Book and Author Career](stations/07-book.md)** (12 items): You want to write a book: from the proposal and pitching publishers to building an author career after launch.
+- **[Station 08 · Professional and Academic Writing](stations/08-professional.md)** (48 items + 3 paid): Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
+- **[Station 09 · Writing as a Career](stations/09-career.md)** (21 items): Turn writing into income: from freelancing and monetizing knowledge to running your own writing business.
 <!-- END:stations -->
 
 **Not sure where to begin? Try these first:**

@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：經營部落格、社群、電子報與 SEO，讓文章被找到、被分享、被記住。
 
-共 79 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 81 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -14,17 +14,30 @@
 2. [Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique)：半小時寫完一篇部落格文章的流程
 3. [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)：把文章累積成電子報，經營長期讀者
 
-## 文章（63）
+## 15 分鐘練習：一篇文章拆成三則貼文
+
+1. 3 分鐘：挑一篇已經發表的文章，找出三個可以單獨成立的重點。
+2. 9 分鐘：各寫一則社群貼文：第一行就是鉤子，正文 150 字以內，結尾留一個提問。
+3. 3 分鐘：替每則貼文決定平臺與發布日期，排進下週行事曆。
+
+**完成的樣子**：三則可以直接排程的貼文。
+
+<sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
+
+## 文章（65）
 
 - ⭐ [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：從選題、平臺到變現，一份寫電子報的完整做法。
 - ⭐ [動筆寫作前，請先擬定內容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a)（2025）：動筆前先訂內容策略，說清楚目的與讀者。
 - ⭐ [Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique)（2024）：用固定流程，半小時寫完一篇部落格文章。
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system)（2026）：用五層系統支撐多平臺內容產能，而不是只靠一問一答。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
 - [AI 搜尋改寫內容行銷規則：從吸睛誘餌到被 AI 引用的標準答案](https://www.vista.tw/blog/ai-search-rewrites-content-marketing-rules)（2026）：開頭兩句就給定論，提高文章被 AI 搜尋引用的機會。
 - [如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線](https://www.vista.tw/blog/six-platforms-content-production-line)（2026）：拆解寫作工序，建立一稿改寫成六個平臺的生產線。
 - [寫給創作者的 AEO 入門指南](https://www.vista.tw/blog/aeo-for-content-creators)（2026）：調整文章寫法，讓內容在 AI 搜尋中被引用。
 - [內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力](https://www.vista.tw/blog/content-dividend-three-forces)（2026）：AI 時代寫內容，要靠文案力、內容力與品牌力。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 - [靈感不會等你：用 MCP 串接 Voicenotes 與內容產製 Skills，把語音變成文章的完整方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline)（2026）：用語音筆記串接 AI 技能，把錄音變成文章。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
 - [AI 時代真正拉開差距的，從來不是一問一答，而是建立內容產製系統](https://www.vista.tw/blog/ai-content-production-system)（2026）：建立內容產製系統，才拉得開與只會一問一答的差距。
 - [我如何設計一套 AI 發布流水線：6 個階段，讓寫文章從 4 小時縮短到 40 分鐘](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline)（2026）：把寫文章拆成六階段，讓 AI 分擔大半工序。
 - [當 AI 不只幫你寫，還幫你研究、排版和發布：我用 Claude Code 打造的內容生產線](https://www.vista.tw/blog/claude-code-content-creation-workflow)（2026）：串接研究、寫作到發布，打造 AI 內容生產線。
@@ -32,6 +45,7 @@
 - [AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬運與原創，用深度與真實站穩個人內容。
 - [從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺](https://www.vista.tw/blog/twitter-to-x-long-form-writing)（2026）：回頭經營長文，累積讀者對你的信任。
 - [你想打造個人品牌嗎？可以從經營部落格開始](https://www.vista.tw/blog/do-you-want-to-build-a)（2025）：從經營部落格起步，累積個人品牌與長期影響力。
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [2025 年必學的寫作策略：如何讓你的內容脫穎而出？](https://www.vista.tw/blog/must-learn-writing-strategies-in-2025-how)（2025）：掌握最新寫作策略，讓內容在競爭中脫穎而出。
 - [如何寫好一篇專欄？](https://www.vista.tw/blog/how-to-write-a-good-column)（2025）：掌握專欄的三個基本要素，寫出有觀點的專欄。
 - [認識文案：從形式、屬性與使用時機談起](https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes)（2025）：認識文案的形式、屬性與適合的使用時機。
@@ -50,6 +64,7 @@
 - [活用內容行事曆（附模板），為您的內容策略找到方向](https://www.vista.tw/blog/use-the-content-calendar-with-template)（2023）：用內容行事曆規劃發文節奏，附模板。
 - [掌握五個基本原則，幫你寫出一篇吸睛的新聞稿](https://www.vista.tw/blog/master-five-basic-principles-to-help)（2023）：掌握五個原則，寫出媒體願意採用的新聞稿。
 - [中華自媒體暨部落客協會理事長鍾婷談AI自媒體創作](https://www.vista.tw/blog/zhong-ting-chairman-of-china-self-media)（2023）：了解 AI 如何改變自媒體的創作與經營。
+- [從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營](https://www.vista.tw/blog/the-secret-to-cultivating-followers-from)（2023）：聽資深媒體人分享專欄經營與養粉心法，學會長期經營讀者。
 - [如何建立有效的寫作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的寫作流程，把感受與場景寫給讀者。
 - [打造長青內容，發揮內容行銷影響力](https://www.vista.tw/blog/create-everlasting-content-and-leverage-content)（2022）：打造長青內容，讓文章長期被搜尋找到。
 - [給新手的部落格經營指南](https://www.vista.tw/blog/a-guide-to-running-a-blog)（2022）：新手經營部落格前，先做好市場區隔與定位。
@@ -64,21 +79,18 @@
 - [SEO入門技巧：從優化標題和調整文字排版開始](https://www.vista.tw/blog/seo-tips-start-with-optimizing-titles)（2021）：從優化標題與調整排版開始做 SEO。
 - [「關於我們」該怎麼寫？從好好說個品牌故事開始](https://www.vista.tw/blog/how-to-write-about-us-start)（2020）：用品牌故事寫好關於我們頁面。
 - [三個步驟，輕鬆產製高質感內容：我從《內容感動行銷》學到的寫作技巧](https://www.vista.tw/blog/three-steps-to-easily-produce-high-quality)（2019）：用三個步驟，製作高質感的內容。
-- [撰寫吸睛的LINE@訊息，從淬煉獨特價值主張開始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with)（2019）：撰寫吸睛的 LINE@ 訊息，先淬煉價值主張。
+- [撰寫吸睛的LINE@訊息，從淬煉獨特價值主張開始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with)（2019）：先淬煉獨特價值主張，再寫 LINE 官方帳號訊息。
 - [掌握三個關鍵，讓您的電子報更具吸引力](https://www.vista.tw/blog/master-three-keys-to-make-your)（2019）：掌握三個關鍵，讓電子報更具吸引力。
 - [避踩三大地雷，讓您的美食文章標題更吸睛](https://www.vista.tw/blog/avoid-these-three-landmines-to-make)（2019）：避開三個地雷，讓美食文章標題更吸睛。
 - [如何讓文章更有內涵？以利他為核心，透過書寫傳遞價值](https://www.vista.tw/blog/how-to-make-the-article-more)（2018）：以利他為核心，透過書寫傳遞價值。
 - [公關活動第一課：掌握媒體偏好，寫出更具吸引力的採訪通知](https://www.vista.tw/blog/lesson-1-of-pr-activities-master)（2018）：掌握媒體偏好，寫出更吸引人的採訪通知。
 - [向名廚安東尼．波登學內容行銷，用五個方法說出好故事](https://www.vista.tw/blog/to-celebrity-chef-anthony-borden-learns)（2018）：向名廚波登學五個方法，說出好故事。
-- [如何登上LINE Today的頭條？設計師以親身經歷，教你寫出爆紅文章必須掌握的六大重點](https://www.vista.tw/blog/how-to-make-the-headlines-on)（2018）：用六個重點，寫出能登上 LINE Today 的文章。
+- [如何登上LINE Today的頭條？設計師以親身經歷，教你寫出爆紅文章必須掌握的六大重點](https://www.vista.tw/blog/how-to-make-the-headlines-on)（2018）：發文前先定目標，用大標、副標與金句提升擴散。
 - [提升自然搜尋排名新利器：善用主題群集（Topic Cluster），凝聚你的內容力](https://www.vista.tw/blog/a-new-tool-to-improve-your)（2018）：用主題群集組織內容，提升自然搜尋排名。
-- [提昇Medium平臺的文章點閱率：從標籤管理、關鍵字優化到社群經營](https://www.vista.tw/blog/improving-the-click-through-rate-of-articles)（2018）：管理標籤並優化關鍵字，提高 Medium 文章點閱。
-- [精心打造爆款文章：掌握熱點與焦點，讓自己的作品被看見](https://www.vista.tw/blog/carefully-create-popular-articles-grasp-the)（2018）：掌握熱點與焦點，讓作品被看見。
-- [善用議題包裝和素人推文，你也能寫出讓網友鼎力支持的業配文](https://www.vista.tw/blog/make-good-use-of-issue-packaging)（2018）：用議題包裝與素人推文，寫出網友支持的業配文。
+- [精心打造爆款文章：掌握熱點與焦點，讓自己的作品被看見](https://www.vista.tw/blog/carefully-create-popular-articles-grasp-the)（2018）：追熱點時，從速度、深度、角度找出切入點。
 - [如何寫出既吸睛又有高轉換率的粉絲專頁貼文？](https://www.vista.tw/blog/how-to-write-a-fan-page)（2018）：寫出吸睛又有高轉換率的粉專貼文。
 - [從讀者角度思考──如何撰寫有價值的文章？](https://www.vista.tw/blog/thinking-from-the-readers-perspectivehow-to)（2018）：站在讀者角度，寫出對讀者有價值的文章。
-- [Medium使用者隨意聚：訂閱制是販賣未來的產品，想靠寫作賺錢首重紀律](https://www.vista.tw/blog/medium-users-gather-at-will-subscription)（2017）：了解訂閱制如何讓寫作者靠長期紀律獲利。
-- [內容變現：淺談部落格寫作的商業模式與心態](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)（2017）：了解部落格寫作的商業模式與心態。
+- [內容變現：淺談部落格寫作的商業模式與心態](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)（2017）：靠部落格變現，先寫出自己的特色，別只追流量。
 
 ## 影片、訪談與講座（12）
 

@@ -6,7 +6,7 @@
 
 **このステップで答えること**：ブログ、SNS、ニュースレター、SEO を運営し、記事が見つかり、共有され、記憶に残るようにします。
 
-無料リソース 79 件。ほかに書籍と講座 4 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 81 件。ほかに書籍と講座 4 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -16,17 +16,30 @@
 2. [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique)：三十分でブログ記事を一本書き上げる流れ
 3. [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)：記事をニュースレターに積み上げ、長く読んでくれる読者を育てる
 
-## 記事（63）
+## 15分間の練習：一篇文章拆成三則貼文
+
+1. 3 分鐘：挑一篇已經發表的文章，找出三個可以單獨成立的重點。
+2. 9 分鐘：各寫一則社群貼文：第一行就是鉤子，正文 150 字以內，結尾留一個提問。
+3. 3 分鐘：替每則貼文決定平臺與發布日期，排進下週行事曆。
+
+**できあがりの目安**：三則可以直接排程的貼文。
+
+<sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
+
+## 記事（65）
 
 - ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)（2026）：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
 - ⭐ [執筆を開始する前に、コンテンツ戦略を策定します](https://www.vista.tw/ja/blog/before-you-start-writing-develop-a)（2025）：書き始める前にコンテンツ戦略を立て、目的と読者をはっきりさせる。
 - ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique)（2024）：決まった手順で、三十分でブログ記事を一本書き上げる。
 - [AIを質問応答マシンとして使うのはもうやめよう：一人で複数プラットフォームを運営するための「コンテンツ制作5層システム」](https://www.vista.tw/ja/blog/ai-content-five-layer-system)（2026）：AI を一問一答の道具で終わらせず、五層のシステムで複数プラットフォームの発信を支える。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
 - [AI 検索がコンテンツマーケティングのルールを書き換える：目を引く「釣り餌」から AI に引用される標準解答へ](https://www.vista.tw/ja/blog/ai-search-rewrites-content-marketing-rules)（2026）：冒頭の二文で結論を示し、AI 検索に引用される可能性を高める。
 - [6 つのプラットフォームのバランスをどう取るか?必要なのは文章を書くことではなく、効率的な生産ラインです](https://www.vista.tw/ja/blog/six-platforms-content-production-line)（2026）：執筆工程を分解し、一つの原稿を六媒体に展開する仕組みを作る。
 - [クリエイターのための AEO スタートガイド](https://www.vista.tw/ja/blog/aeo-for-content-creators)（2026）：記事の書き方を整え、AI 検索で引用されやすくする。
 - [コンテンツの配当はまだ終わっていないが、入場料は高くなっている：AI時代のクリエイターのコピーライティング力、コンテンツ力、ブランド力](https://www.vista.tw/ja/blog/content-dividend-three-forces)（2026）：AI 時代のコンテンツは、コピー力・コンテンツ力・ブランド力で決まる。
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/ja/blog/ai-content-flywheel)（2026）：用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 - [インスピレーションはあなたを待っていません: MCP を使用してボイスノートとコンテンツ制作スキルを接続し、音声を記事に変えるための完全な方法](https://www.vista.tw/ja/blog/voicenotes-mcp-content-production-pipeline)（2026）：音声メモと AI のスキルをつなぎ、録音を記事に変える。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
 - [AI時代に本当に差を広げるのは問答ではなく、コンテンツ制作体制の確立である](https://www.vista.tw/ja/blog/ai-content-production-system)（2026）：コンテンツ制作の仕組みを作ることが、一問一答との差を広げる。
 - [AI パブリッシング パイプラインを設計した方法: 記事執筆を 4 時間から 40 分に短縮するための 6 つの段階](https://www.vista.tw/ja/blog/how-i-designed-ai-publish-pipeline)（2026）：記事執筆を六段階に分け、AI に工程の大半を任せる。
 - [AI が執筆を支援するだけでなく、調査、フォーマット、公開も支援するとき: Claude Code で構築したコンテンツ制作ライン](https://www.vista.tw/ja/blog/claude-code-content-creation-workflow)（2026）：調査から執筆、公開までをつなぎ、AI のコンテンツ制作ラインを作る。
@@ -34,6 +47,7 @@
 - [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation)（2026）：転載と独自性を見分け、深さと本物らしさで個人の発信を立てる。
 - [Twitter から X へ: 20 年ぶりに復活、長文が信頼の通帳](https://www.vista.tw/ja/blog/twitter-to-x-long-form-writing)（2026）：長文に立ち返り、読者からの信頼を積み重ねる。
 - [パーソナルブランドを構築してみませんか？ ブログを運営することから始めることができます](https://www.vista.tw/ja/blog/do-you-want-to-build-a)（2025）：ブログ運営から始めて、個人ブランドと長期的な影響力を育てる。
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [2025 年に学ぶべきライティング戦略: コンテンツを目立たせるにはどうすればよいですか?](https://www.vista.tw/ja/blog/must-learn-writing-strategies-in-2025-how)（2025）：最新の執筆戦略を押さえ、競争の中で際立つ内容にする。
 - [良いコラムを書くにはどうすればよいでしょうか？](https://www.vista.tw/ja/blog/how-to-write-a-good-column)（2025）：コラムの三つの基本要素を押さえ、視点のあるコラムを書く。
 - [コピーライティングを理解する: 形式、属性、使用のタイミングから始める](https://www.vista.tw/ja/blog/understanding-copywriting-starting-from-form-attributes)（2025）：コピーの形式・性質・使いどきを知る。
@@ -52,6 +66,7 @@
 - [コンテンツ カレンダー (テンプレート付き) を使用して、コンテンツ戦略の方向性を見つけます](https://www.vista.tw/ja/blog/use-the-content-calendar-with-template)（2023）：コンテンツカレンダーで投稿のリズムを計画する。テンプレート付き。
 - [目を引くプレスリリースを作成するために役立つ 5 つの基本原則をマスターする](https://www.vista.tw/ja/blog/master-five-basic-principles-to-help)（2023）：五つの原則を押さえ、メディアが使いたくなるプレスリリースを書く。
 - [中国セルフメディア・ブロガー協会会長のZhong Ting氏がAIによるセルフメディア作成について語る](https://www.vista.tw/ja/blog/zhong-ting-chairman-of-china-self-media)（2023）：AI が自分メディアの制作と運営をどう変えるかを知る。
+- [從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營](https://www.vista.tw/ja/blog/the-secret-to-cultivating-followers-from)（2023）：聽資深媒體人分享專欄經營與養粉心法，學會長期經營讀者。
 - [効果的な執筆プロセスを作成する方法](https://www.vista.tw/ja/blog/how-to-create-an-effective-writing)（2023）：効果的な執筆の流れを作り、感じたことや情景を読者に伝える。
 - [永続的なコンテンツを作成し、コンテンツ マーケティングの影響力を活用する](https://www.vista.tw/ja/blog/create-everlasting-content-and-leverage-content)（2022）：息の長いコンテンツを作り、記事が長く検索に見つかるようにする。
 - [初心者のためのブログ運営ガイド](https://www.vista.tw/ja/blog/a-guide-to-running-a-blog)（2022）：初心者がブログを始める前に、市場の切り分けと位置づけを整える。
@@ -74,12 +89,9 @@
 - [有名シェフのアンソニーへ。 ボーデンはコンテンツ マーケティングを学び、5 つの方法を使って良いストーリーを伝えます](https://www.vista.tw/ja/blog/to-celebrity-chef-anthony-borden-learns)（2018）：有名シェフに学ぶ、よい物語を語るための五つの方法。
 - [今日のLINEで見出しを作るにはどうすればよいですか？ デザイナーが自身の経験をもとに、人気記事を書くためにマスターすべき6つのポイントを教えます。](https://www.vista.tw/ja/blog/how-to-make-the-headlines-on)（2018）：六つのポイントで、LINE Today に載る記事を書く。
 - [自然検索ランキングを向上させる新しいツール: トピック クラスターを上手に活用してコンテンツの力を統合します](https://www.vista.tw/ja/blog/a-new-tool-to-improve-your)（2018）：トピッククラスターでコンテンツを整理し、自然検索の順位を高める。
-- [Medium プラットフォーム上の記事のクリック率の向上: タグ管理、キーワードの最適化からコミュニティ管理まで](https://www.vista.tw/ja/blog/improving-the-click-through-rate-of-articles)（2018）：タグを管理しキーワードを最適化して、Medium 記事の閲覧数を上げる。
 - [人気記事を丁寧に作る：話題のスポットを把握して集中して作品を見てもらいましょう](https://www.vista.tw/ja/blog/carefully-create-popular-articles-grasp-the)（2018）：話題と焦点を押さえ、作品を見つけてもらう。
-- [問題のパッケージ化とアマチュアのツイートをうまく活用し、ネット民が強く支持する業界支援記事を書くこともできます。](https://www.vista.tw/ja/blog/make-good-use-of-issue-packaging)（2018）：議題の見せ方と一般人の投稿を活かし、ネットで支持されるタイアップ記事を書く。
 - [目を引き、高いコンバージョン率を実現するファンページの投稿を書くにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-write-a-fan-page)（2018）：目を引き、コンバージョン率も高いファンページ投稿を書く。
 - [読者の視点で考える─価値ある記事を書くには ？](https://www.vista.tw/ja/blog/thinking-from-the-readers-perspectivehow-to)（2018）：読み手の立場に立ち、読者にとって価値のある記事を書く。
-- [ミディアム ユーザーが意のままに集まる: サブスクリプションは未来の製品です。書くことでお金を稼ぎたいなら、規律を持たなければなりません。](https://www.vista.tw/ja/blog/medium-users-gather-at-will-subscription)（2017）：購読モデルが、書き手の長期的な収益をどう支えるかを知る。
 - [コンテンツの収益化: ビジネス モデルとブログ執筆の考え方についての簡単な説明](https://www.vista.tw/ja/blog/content-monetization-a-brief-discussion-on)（2017）：ブログ執筆のビジネスモデルと心構えを知る。
 
 ## 動画・インタビュー・講演（12）

@@ -46,10 +46,10 @@
 - ⭐ [執筆を開始する前に、コンテンツ戦略を策定します](https://www.vista.tw/ja/blog/before-you-start-writing-develop-a)（2025）：書き始める前にコンテンツ戦略を立て、目的と読者をはっきりさせる。
 - ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique)（2024）：決まった手順で、三十分でブログ記事を一本書き上げる。
 - [AIを質問応答マシンとして使うのはもうやめよう：一人で複数プラットフォームを運営するための「コンテンツ制作5層システム」](https://www.vista.tw/ja/blog/ai-content-five-layer-system)（2026）：AI を一問一答の道具で終わらせず、五層のシステムで複数プラットフォームの発信を支える。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
 - [AI 検索がコンテンツマーケティングのルールを書き換える：目を引く「釣り餌」から AI に引用される標準解答へ](https://www.vista.tw/ja/blog/ai-search-rewrites-content-marketing-rules)（2026）：冒頭の二文で結論を示し、AI 検索に引用される可能性を高める。
 - [6 つのプラットフォームのバランスをどう取るか?必要なのは文章を書くことではなく、効率的な生産ラインです](https://www.vista.tw/ja/blog/six-platforms-content-production-line)（2026）：執筆工程を分解し、一つの原稿を六媒体に展開する仕組みを作る。
 - [クリエイターのための AEO スタートガイド](https://www.vista.tw/ja/blog/aeo-for-content-creators)（2026）：記事の書き方を整え、AI 検索で引用されやすくする。
-- [コンテンツの配当はまだ終わっていないが、入場料は高くなっている：AI時代のクリエイターのコピーライティング力、コンテンツ力、ブランド力](https://www.vista.tw/ja/blog/content-dividend-three-forces)（2026）：AI 時代のコンテンツは、コピー力・コンテンツ力・ブランド力で決まる。
 
 このステップのすべてのリソース：[ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md)
 
@@ -58,13 +58,13 @@
 書くことを収入に変えます。案件の受注、知識の収益化から、自分の執筆事業の運営まで。
 
 - ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)（2026）：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
+- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan)（2026）：比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
 - [コンテンツの配当はまだ終わっていないが、入場料は高くなっている：AI時代のクリエイターのコピーライティング力、コンテンツ力、ブランド力](https://www.vista.tw/ja/blog/content-dividend-three-forces)（2026）：AI 時代のコンテンツは、コピー力・コンテンツ力・ブランド力で決まる。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
 - [Twitter から X へ: 20 年ぶりに復活、長文が信頼の通帳](https://www.vista.tw/ja/blog/twitter-to-x-long-form-writing)（2026）：長文に立ち返り、読者からの信頼を積み重ねる。
+- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/ja/blog/ai-freelance-survival-guide)（2025）：看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
 - [パーソナルブランドを構築してみませんか？ ブログを運営することから始めることができます](https://www.vista.tw/ja/blog/do-you-want-to-build-a)（2025）：ブログ運営から始めて、個人ブランドと長期的な影響力を育てる。
-- [年収 300 万ドルを稼ぐベン・トンプソンがどのようにして執筆帝国を築くのか見てみましょう](https://www.vista.tw/ja/blog/earning-3-million-a-year-lets)（2024）：Ben Thompson が執筆と購読モデルで事業を築く方法を解き明かす。
-- [書くことで幸運の領域を拡大する](https://www.vista.tw/ja/blog/increase-your-luck-area-through-writing)（2024）：Naval の考え方から、書くことが機会に見つけてもらう確率を上げる理由を知る。
-- [個人ブランドの作り方｜オンラインキャリア講座【完全版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講演・1111人力銀行、2023）：マーケターでなくても、書くことと自分メディアで個人ブランドを育てられる。
-- [惹きつける自己紹介の書き方](https://www.youtube.com/watch?v=HzWH9EOc49w)（自主制作・Vista Cheng、2022）：個人紹介は経歴の羅列を避け、まず自分が何者で何をするかを書く。
 
 このステップのすべてのリソース：[ステップ 09｜書くことを仕事にする](../stations/09-career.md)
 

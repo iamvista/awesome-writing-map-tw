@@ -27,6 +27,8 @@
 
 ## 怎麼報名
 
+不熟 GitHub 也沒關係，[給老師的說明](FOR-TEACHERS.md)有一份可以直接複製填寫的範本。
+
 擇一即可：
 
 1. **用 GitHub 表單**：到[申請成為收錄作者](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=join-as-author.yml)填表送出。需要一個免費的 GitHub 帳號，不需要會寫程式。

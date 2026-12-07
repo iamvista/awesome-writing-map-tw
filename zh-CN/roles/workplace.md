@@ -62,7 +62,7 @@
 - [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
 - [灵感只能写五百字，纪律才能写十万字：AI 时代，写作为什么更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era)（2026）：灵感撑不起长篇，纪律才能累积十万字的产出。
 - [欢迎使用「Vista 文案健检工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release)（2026）：用文案健检工具找出盲点，校准成能成交的文案。
-- [汉声广播电台《FB 新鲜事》节目专访：写作教练 Vista 教你用 ChatGPT 写出引人入胜的销售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：跟着写作教练，用 ChatGPT 写出引人入胜的销售文案。
+- [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide)（2025）：看懂 AI 如何压低文案接案行情，与活得更好的人做对了什么。
 
 看这一站的全部资源：[第 06 站｜与 AI 一起写](../stations/06-ai.md)
 

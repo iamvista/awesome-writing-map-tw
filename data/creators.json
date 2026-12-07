@@ -8,7 +8,7 @@
       { "name": "vista.tw", "url": "https://www.vista.tw/", "desc": "個人網站，寫作、文案與 AI 實戰文章" },
       { "name": "writers.tw", "url": "https://writers.tw/", "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣" },
       { "name": "著作書目", "url": "https://www.vista.tw/books", "desc": "歷年出版著作" },
-      { "name": "電子報", "url": "https://www.vista.tw/newsletter", "desc": "每週寫作與 AI 實戰分享" }
+      { "name": "電子報", "url": "https://iamvista.substack.com/", "desc": "每週寫作與 AI 實戰分享" }
     ]
   }
 ]

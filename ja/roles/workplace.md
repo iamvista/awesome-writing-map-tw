@@ -64,7 +64,7 @@ AI で発想、整理、推敲を速めながら、自分の語り口と判断�
 - [AI は文章を書くことができるのに、なぜ文章を学ぶ必要があるのでしょうか? 「ゆっくり読んで秒で理解するデジタルコピーライティング」第3版が再び始まります](https://www.vista.tw/ja/blog/writing-still-matters-ai-era)（2026）：AI が代筆できる時代でも、書くことを学べば視点と判断力が鍛えられる。
 - [インスピレーションは500ワードしか書けないが、規律は10万ワードも書ける：AI時代、なぜ書くことがより重要なのか](https://www.vista.tw/ja/blog/discipline-beats-inspiration-ai-era)（2026）：ひらめきは長文を支えられない。規律こそが十万字を積み上げる。
 - [「Vista コピーライティング ヘルス チェック ツール」へようこそ](https://www.vista.tw/ja/blog/vista-copywriting-check-tool-release)（2026）：コピーのチェックツールで盲点を見つけ、成約につながる文章に整える。
-- [Hansheng Radio の「FB News」プログラムとの独占インタビュー: ライティングコーチの Vista が ChatGPT を使って魅力的なセールスコピーを書く方法を教えます](https://www.vista.tw/ja/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：執筆コーチと一緒に、ChatGPT で引き込まれるセールスコピーを書く。
+- [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/ja/blog/ai-freelance-survival-guide)（2025）：看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。
 
 このステップのすべてのリソース：[ステップ 06｜AI と一緒に書く](../stations/06-ai.md)
 

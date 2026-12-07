@@ -16,8 +16,8 @@
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
 - ⭐ [筆尖下的舞蹈：養成寫作習慣的實用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)（2024）：用具體做法養成每天寫作的習慣。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
+- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（簡報，2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
 - [AI 都會寫了，為什麼你還要學寫作？《慢讀秒懂數位好文案》第三版重新出發](https://www.vista.tw/blog/writing-still-matters-ai-era)（2026）：AI 能代筆的時代，學寫作仍能練出觀點與判斷力。
-- [讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記](https://www.vista.tw/blog/output-note)（2026）：把讀過的書寫成可行動的輸出筆記。
 
 看這一站的全部資源：[第 00 站｜開始寫](../stations/00-start.md)
 
@@ -27,6 +27,9 @@
 
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
+- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
+- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/)（簡報，2026）：從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
+- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown)（2024）：從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
 - [寫作前是否要先擬定大綱？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大綱是為了確立方向，不必拘泥格式。
 - [真理大學台文系「報導文學」授課：如何練就採訪報導好本領？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department)（2021）：學習人物報導的規劃、採訪與寫作要領。
 - [《維斯塔繭居日記》：善用心智圖規劃寫作架構](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use)（2021）：用心智圖規劃文章架構。
@@ -39,6 +42,8 @@
 
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
+- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（簡報，2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
+- [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative)（2024）：學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
 - [如何寫一篇讓人有感的讀書心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：寫讀書心得時，與書對話並寫出個人觀點。
 - [活用「回音法」，幫助您寫出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿寫學習對象，練出自己的文章。
 
@@ -49,13 +54,13 @@
 報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。
 
 - ⭐ [寫信給指導教授，老師只回「再說說看」？研究生寫信的三個原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自製節目・Vista Cheng，2026）：寫信給指導教授的三個原則：一信一問、說明行動、主旨寫日期
+- [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/)（簡報，2026）：八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
+- [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/)（簡報，2026）：分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
+- [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（簡報，2026）：分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
+- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
 - [AI 能幫你寫論文嗎？60 秒看懂研究生怎麼讓 AI 當副駕駛](https://www.youtube.com/watch?v=3sqr97mc9Dg)（自製節目・Vista Cheng，2026）：讓 AI 當研究副駕駛而非代筆，提問與判斷仍歸自己
-- [用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢](https://www.vista.tw/blog/ai-disclosure-ethics)（2026）：投稿論文時，照步驟寫出 AI 使用揭露聲明。
-- [別再叫 AI 幫你整理論文主題：用研究提問鷹架，把模糊念頭問成能寫的研究問題](https://www.vista.tw/blog/research-prompt-scaffold)（2026）：用提問鷹架，把模糊念頭問成可以動筆的研究問題。
-- [週末完成論文初稿的秘密：從 Prof. David Stuckler 學到的「逆寫備料」五步流程](https://www.vista.tw/blog/weekend-paper-writing-five-step-method)（2026）：用逆寫備料五步流程，週末就完成論文初稿。
-- [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。
 
 看這一站的全部資源：[第 08 站｜專業與學術寫作](../stations/08-professional.md)
 

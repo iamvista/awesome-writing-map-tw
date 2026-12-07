@@ -4,7 +4,7 @@
 
 **这一站回答什么**：想写却写不出来，或写了几篇就停，先把写作变成每天做得到的小事。
 
-共 48 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 52 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -14,7 +14,17 @@
 2. [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)：不等灵感上门，把写作当成每天的工作
 3. [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)：把一次次的练习，变成持续下去的习惯
 
-## 文章（36）
+## 15 分钟练习：十分钟不停笔
+
+1. 2 分钟：写下今天印象最深的一件事当题目，计时器设 10 分钟。
+2. 10 分钟：一直写，不删、不查资料、不回头改；卡住就写「我想说的是」再接下去。
+3. 3 分钟：圈出最喜欢的一句，当成下一篇的开头。
+
+**完成的样子**：一段 300 字以上的草稿，加上一句可以延伸成下一篇的句子。
+
+<sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
+
+## 文章（39）
 
 - ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
 - ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
@@ -34,10 +44,13 @@
 - [巧妙运用「杠杆」来写作](https://www.vista.tw/blog/use-leverage-skillfully-to-write)（2025）：借用杠杆概念，放大长年写作累积的成果。
 - [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇于表达观点，文章才有分量。
 - [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and)（2024）：从日常生活取材，把想法与情感转成文字。
+- [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown)（2024）：从自由书写、认识读者到结构与观点，掌握下笔的四个起点。
 - [透过写作，增加你的运气面积](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的观点，看写作如何增加被机会找到的机率。
 - [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building)（2024）：建立输入与输出系统，稳定提升写作能力。
 - [掌握四个方法，帮助你有效率地写作](https://www.vista.tw/blog/master-four-methods-to-help-you)（2024）：用四个方法搭配 AI，提升写作效率。
+- [如何把握零碎时间从事写作](https://www.vista.tw/blog/how-to-seize-fragmented-time-for)（2024）：用五个方法把十分钟零碎时间变成稳定的写作时段。
 - [写在「七天闪电写作营」开营之前：让我们从建立正确的写作心态开始](https://www.vista.tw/blog/written-before-the-start-of-the)（2024）：写作前先建立正确心态，比技巧更重要。
+- [运用ABZ计划来精进写作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套计划，替写作这条路留好进攻与后备方案。
 - [笔尖上的勇气：破解写作恐惧，找回创作初心](https://www.vista.tw/blog/courage-on-the-tip-of-the)（2024）：面对空白页的恐惧，用小步骤找回创作初心。
 - [奠定写作进步的基石，从自律与刻意练习开始](https://www.vista.tw/blog/lay-the-foundation-for-writing-progress)（2024）：以自律与刻意练习，奠定写作进步的基础。
 - [寻找生活重心，拥抱写作从建立仪式感开始](https://www.vista.tw/blog/finding-the-focus-of-life-and)（2023）：用写作仪式感建立生活重心，让动笔变稳定。
@@ -65,6 +78,10 @@
 - [跟Vista学写作：四个简单心法与你分享](https://www.youtube.com/watch?v=9BUvqt5WHTY)（自制节目・Vista Cheng，2022）：避开写作三个盲点，用四个简单心法开始动笔
 - [《Vista的小声音》 EP.16 如何建立有效的写作流程](https://www.youtube.com/watch?v=ynm0IHhw37I)（Podcast・Vista Cheng，2022）：写文案、简报或企划前，先想清楚目的与目标受众
 - [《Vista的小声音》 EP.13 如何快速写好文章](https://www.youtube.com/watch?v=H619uR5qASc)（Podcast・Vista Cheng，2022）：针对写一篇文章动辄花数小时的困扰，学习快速写好文章
+
+## 简报（1）
+
+- [洞察写作抗拒：论文写作拖延症患者的疗愈手册](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（简报，2026）：把不想写论文拆成六种病因，配上两周可执行的疗程表。
 
 ## 免费工具、手册与课程（2）
 

@@ -6,7 +6,7 @@
 
 **What this station answers**: You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
 
-26 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+28 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -16,7 +16,17 @@ The maintainer's suggested order. Skip around as you need.
 2. [Poor writing? Try to create sparkling details that will catch your readers’ eyes](https://www.vista.tw/en/blog/poor-writing-try-to-create-sparkling): Replace vague description with concrete detail
 3. [Make good use of punctuation marks to strengthen sales promotion](https://www.vista.tw/en/blog/make-good-use-of-punctuation-marks-1): Finally check punctuation so sentences have rhythm
 
-## Articles (18)
+## 15-minute exercise: 刪掉兩成
+
+1. 2 分鐘：拿出一篇 500 字左右的舊稿，記下字數。
+2. 8 分鐘：刪贅字（例如「進行」「一個」「的」）、合併重複的句子、把長句拆短，目標刪掉兩成。
+3. 5 分鐘：出聲念一遍，念起來卡住的地方再改。
+
+**What done looks like**: 字數少了兩成、意思不變的修改稿。
+
+<sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
+
+## Articles (19)
 
 - ⭐ [When readers say your article looks like it was written by AI: A checklist for Chinese writers to de-AI](https://www.vista.tw/en/blog/de-ai-writing-checklist) (2026): Use a checklist to turn cold, AI-polished Chinese back into your own voice.
 - ⭐ [The three most common bottlenecks in writing: mediocrity, blandness, and flatness, and the way I’ve overcome them over the years](https://www.vista.tw/en/blog/writing-three-flats-bottleneck) (2026): Breaks down three bottlenecks (mediocre, bland, flat) and offers a five-step fix.
@@ -28,6 +38,7 @@ The maintainer's suggested order. Skip around as you need.
 - [When articles about AI are flying everywhere: It’s not that you don’t write well enough, but that you are too easily replaced.](https://www.vista.tw/en/blog/ai-feeling-content-irreplaceable) (2026): Spot why articles feel AI-made, and build a workflow that gives your writing a recognizable voice.
 - [When AI Became My Editor: How a Creator Used AI to Revive Content Plans That had Been Shelved for Years](https://www.vista.tw/en/blog/ai-as-my-editor) (2026): Have AI act as editor to organize and revive drafts shelved for years.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting) (2024): Lay out scenes and details so your writing has pictures.
+- [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative) (2024): 學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
 - [How to write a touching reading experience](https://www.vista.tw/en/blog/how-to-write-a-touching-reading) (2024): In a reading response, talk with the book and state your own view.
 - [Master the details of writing, starting from carving out a sense of grain and layering](https://www.vista.tw/en/blog/master-the-details-of-writing-starting) (2024): Give your writing texture and layers through grainy, specific detail.
 - [Enhance punctuation to make your article read more sonorously and powerfully](https://www.vista.tw/en/blog/enhance-punctuation-to-make-your-article) (2024): Swap in different punctuation to make an article read with more force.
@@ -41,6 +52,10 @@ The maintainer's suggested order. Skip around as you need.
 
 - ⭐ [Why Doesn't AI-Written Text Sound Like You? Taste, Judgment and a Style File (AI Content Production System Workshop Class Recording)](https://www.youtube.com/watch?v=aFsBYV5ZsUU) (Own channel · Vista Cheng, 2026): AI text lacks your voice: build a style file first, let AI draft, then you revise.
 - [Vista's Little Voice EP.27: How to Build a Personal Writing Style](https://www.youtube.com/watch?v=ZIDmPaeICYU) (Podcast · Vista Cheng, 2022): Fold temperament, interests and values into your work to build a personal style.
+
+## Slides (1)
+
+- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): 用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
 
 ## Free tools, guides and courses (6)
 

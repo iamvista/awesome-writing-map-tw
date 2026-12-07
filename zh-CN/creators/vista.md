@@ -9,22 +9,22 @@
 - [vista.tw](https://www.vista.tw/)：个人网站，写作、文案与 AI 实战文章
 - [writers.tw](https://writers.tw/)：AI 时代的中文写作，用 AI 提速但保留自己的语气
 - [著作书目](https://www.vista.tw/books)：历年出版著作
-- [电子报](https://www.vista.tw/newsletter)：每周写作与 AI 实战分享
+- [电子报](https://iamvista.substack.com/)：每周写作与 AI 实战分享
 
 ## 各站收录
 
 | 站别 | 免费 | 付费 |
 |---|---|---|
-| [第 00 站｜开始写](../stations/00-start.md) | 48 | 1 |
+| [第 00 站｜开始写](../stations/00-start.md) | 52 | 1 |
 | [第 01 站｜找题材与观点](../stations/01-ideas.md) | 27 | 2 |
-| [第 02 站｜结构与说故事](../stations/02-structure.md) | 38 | 3 |
-| [第 03 站｜文案与标题](../stations/03-copywriting.md) | 58 | 4 |
-| [第 04 站｜修改与用字](../stations/04-editing.md) | 26 | 0 |
-| [第 05 站｜内容与社群写作](../stations/05-content.md) | 79 | 4 |
-| [第 06 站｜与 AI 一起写](../stations/06-ai.md) | 57 | 3 |
-| [第 07 站｜出书与作者经营](../stations/07-book.md) | 11 | 0 |
-| [第 08 站｜专业与学术写作](../stations/08-professional.md) | 38 | 3 |
-| [第 09 站｜以写作为业](../stations/09-career.md) | 16 | 0 |
+| [第 02 站｜结构与说故事](../stations/02-structure.md) | 41 | 3 |
+| [第 03 站｜文案与标题](../stations/03-copywriting.md) | 57 | 4 |
+| [第 04 站｜修改与用字](../stations/04-editing.md) | 28 | 0 |
+| [第 05 站｜内容与社群写作](../stations/05-content.md) | 81 | 4 |
+| [第 06 站｜与 AI 一起写](../stations/06-ai.md) | 62 | 3 |
+| [第 07 站｜出书与作者经营](../stations/07-book.md) | 12 | 0 |
+| [第 08 站｜专业与学术写作](../stations/08-professional.md) | 48 | 3 |
+| [第 09 站｜以写作为业](../stations/09-career.md) | 21 | 0 |
 
 ---
 

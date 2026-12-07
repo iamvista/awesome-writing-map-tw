@@ -6,7 +6,7 @@
 
 **What this station answers**: Run a blog, social channels, a newsletter and SEO so your writing gets found, shared and remembered.
 
-79 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+81 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -16,17 +16,30 @@ The maintainer's suggested order. Skip around as you need.
 2. [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique): A routine for writing a blog post in half an hour
 3. [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide): Build articles into a newsletter and nurture long-term readers
 
-## Articles (63)
+## 15-minute exercise: 一篇文章拆成三則貼文
+
+1. 3 分鐘：挑一篇已經發表的文章，找出三個可以單獨成立的重點。
+2. 9 分鐘：各寫一則社群貼文：第一行就是鉤子，正文 150 字以內，結尾留一個提問。
+3. 3 分鐘：替每則貼文決定平臺與發布日期，排進下週行事曆。
+
+**What done looks like**: 三則可以直接排程的貼文。
+
+<sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
+
+## Articles (65)
 
 - ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide) (2026): A complete approach to newsletters, from picking topics and platforms to earning from them.
 - ⭐ [Before you start writing, develop a content strategy](https://www.vista.tw/en/blog/before-you-start-writing-develop-a) (2025): Set a content strategy before you write: purpose and reader.
 - ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique) (2024): A fixed routine for finishing a blog post in half an hour.
 - [Stop Using AI as a Q&A Machine: How a Five-Layer Content System Keeps a One-Person, Multi-Platform Operation Running](https://www.vista.tw/en/blog/ai-content-five-layer-system) (2026): A five-layer system that sustains multi-platform output, instead of one-question-at-a-time prompting.
+- [你的作品放在誰的地盤上？](https://www.vista.tw/en/blog/owned-channels-where-your-work-lives) (2026): 專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
 - [AI search rewrites the rules of content marketing: from eye-catching bait to standard answers cited by AI](https://www.vista.tw/en/blog/ai-search-rewrites-content-marketing-rules) (2026): Put your conclusion in the first two sentences to improve your odds of being cited by AI search.
 - [How to balance six platforms? What you need is not writing, but an efficient production line](https://www.vista.tw/en/blog/six-platforms-content-production-line) (2026): Break writing into steps and build a line that turns one draft into six platform versions.
 - [An AEO Getting Started Guide for Creators](https://www.vista.tw/en/blog/aeo-for-content-creators) (2026): Adjust how you write so your content gets cited in AI search.
 - [The content dividend is not over yet, but the admission price has become higher: the copywriting power, content power and brand power of creators in the AI ​​era](https://www.vista.tw/en/blog/content-dividend-three-forces) (2026): Content in the AI era rests on three strengths: copywriting, content and brand.
+- [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/en/blog/ai-content-flywheel) (2026): 用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。
 - [Inspiration will not wait for you: Use MCP to connect Voicenotes and content production Skills, a complete method to turn voices into articles](https://www.vista.tw/en/blog/voicenotes-mcp-content-production-pipeline) (2026): Chain voice notes and AI skills to turn recordings into articles.
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/en/blog/creator-awakening-monetization-levels) (2026): 把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
 - [What really widens the gap in the AI ​​era is never questions and answers, but the establishment of a content production system](https://www.vista.tw/en/blog/ai-content-production-system) (2026): Build a content production system to widen the gap over one-prompt-at-a-time use.
 - [How I designed an AI publishing pipeline: 6 stages to shorten article writing from 4 hours to 40 minutes](https://www.vista.tw/en/blog/how-i-designed-ai-publish-pipeline) (2026): Split article writing into six stages so AI shares most of the work.
 - [When AI not only helps you write, but also helps you research, format and publish: the content production line I built with Claude Code](https://www.vista.tw/en/blog/claude-code-content-creation-workflow) (2026): Connect research, writing and publishing into an AI content production line.
@@ -34,6 +47,7 @@ The maintainer's suggested order. Skip around as you need.
 - [In the age of AI, should you follow the trend and transfer knowledge, or delve deeper into originality? A survival guide for content creators](https://www.vista.tw/en/blog/ai-original-vs-curation) (2026): Tell reposting from original work, and stand out with depth and authenticity.
 - [From Twitter to X: Returning after twenty years, long-form writing is the bankbook of trust](https://www.vista.tw/en/blog/twitter-to-x-long-form-writing) (2026): Return to long-form writing to build readers' trust over time.
 - [Do you want to build a personal brand? You can start by running a blog](https://www.vista.tw/en/blog/do-you-want-to-build-a) (2025): Start by blogging to build a personal brand and lasting influence.
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) (2025): 從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [Must-learn writing strategies in 2025: How to make your content stand out?](https://www.vista.tw/en/blog/must-learn-writing-strategies-in-2025-how) (2025): Learn current writing strategies so your content stands out in a crowded field.
 - [How to write a good column?](https://www.vista.tw/en/blog/how-to-write-a-good-column) (2025): Master a column's three basic elements to write one with a point of view.
 - [Understanding copywriting: starting from form, attributes and timing of use](https://www.vista.tw/en/blog/understanding-copywriting-starting-from-form-attributes) (2025): Understand copy's forms, attributes and when to use each.
@@ -52,6 +66,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Use the content calendar (with template) to find direction for your content strategy](https://www.vista.tw/en/blog/use-the-content-calendar-with-template) (2023): Plan your posting rhythm with a content calendar, template included.
 - [Master five basic principles to help you write an eye-catching press release](https://www.vista.tw/en/blog/master-five-basic-principles-to-help) (2023): Five principles for writing press releases that media will actually run.
 - [Zhong Ting, Chairman of China Self-Media and Blogger Association, talks about AI self-media creation](https://www.vista.tw/en/blog/zhong-ting-chairman-of-china-self-media) (2023): Learn how AI is changing the creation and running of self-media.
+- [從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營](https://www.vista.tw/en/blog/the-secret-to-cultivating-followers-from) (2023): 聽資深媒體人分享專欄經營與養粉心法，學會長期經營讀者。
 - [How to create an effective writing process](https://www.vista.tw/en/blog/how-to-create-an-effective-writing) (2023): Build an effective writing process that conveys feelings and scenes to readers.
 - [Create everlasting content and leverage content marketing influence](https://www.vista.tw/en/blog/create-everlasting-content-and-leverage-content) (2022): Make evergreen content so articles keep getting found in search.
 - [A guide to running a blog for newbies](https://www.vista.tw/en/blog/a-guide-to-running-a-blog) (2022): Before starting a blog, newcomers should settle their niche and positioning.
@@ -74,12 +89,9 @@ The maintainer's suggested order. Skip around as you need.
 - [To celebrity chef Anthony. Borden learns content marketing and uses five methods to tell good stories](https://www.vista.tw/en/blog/to-celebrity-chef-anthony-borden-learns) (2018): Five methods from a celebrity chef for telling a good story.
 - [How to make the headlines on LINE Today? Using personal experience, the designer teaches you the six key points you must master to write popular articles.](https://www.vista.tw/en/blog/how-to-make-the-headlines-on) (2018): Six points for writing articles that can reach LINE Today's headlines.
 - [A new tool to improve natural search rankings: Make good use of topic clusters to consolidate your content power](https://www.vista.tw/en/blog/a-new-tool-to-improve-your) (2018): Organize content in topic clusters to improve organic search rankings.
-- [Improving the click-through rate of articles on the Medium platform: from tag management, keyword optimization to community management](https://www.vista.tw/en/blog/improving-the-click-through-rate-of-articles) (2018): Manage tags and optimize keywords to get more clicks on Medium articles.
 - [Carefully create popular articles: grasp the hot spots and focus, and let your works be seen](https://www.vista.tw/en/blog/carefully-create-popular-articles-grasp-the) (2018): Catch the hot topics and the focus so your work gets seen.
-- [Make good use of issue packaging and amateur tweets, and you can also write industry supporting articles that netizens will strongly support.](https://www.vista.tw/en/blog/make-good-use-of-issue-packaging) (2018): Package an issue and use ordinary users' posts to write sponsored posts readers support.
 - [How to write a fan page post that is both eye-catching and has a high conversion rate?](https://www.vista.tw/en/blog/how-to-write-a-fan-page) (2018): Write fan-page posts that catch the eye and convert well.
 - [Thinking from the reader’s perspective─How to write valuable articles?](https://www.vista.tw/en/blog/thinking-from-the-readers-perspectivehow-to) (2018): Write from the reader's side to produce articles valuable to them.
-- [Medium users gather at will: Subscription is a product for the future. If you want to make money by writing, you must have discipline.](https://www.vista.tw/en/blog/medium-users-gather-at-will-subscription) (2017): Understand how subscriptions let writers earn through long-term discipline.
 - [Content monetization: A brief discussion on the business model and mentality of blog writing](https://www.vista.tw/en/blog/content-monetization-a-brief-discussion-on) (2017): Understand the business models and mindset behind blog writing.
 
 ## Videos, interviews and talks (12)

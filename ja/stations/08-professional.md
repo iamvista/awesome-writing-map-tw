@@ -6,7 +6,7 @@
 
 **このステップで答えること**：報告書、プレスリリース、論文、ビジネス文書を、明確に、根拠をもって、説得力のある形で書きます。
 
-無料リソース 38 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 48 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -16,7 +16,17 @@
 2. [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write)：年末の業績自己評価を、上司に伝わる成果として書く
 3. [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)：取材メモと報道文の基本を押さえる
 
-## 記事（25）
+## 15分間の練習：把結論搬到第一段
+
+1. 3 分鐘：挑一份最近寫的報告、公告、新聞稿或論文摘要。
+2. 8 分鐘：把最重要的結論移到第一段，第一句就回答誰、做了什麼、結果如何，背景與細節往後放。
+3. 4 分鐘：刪掉讀者不知道也不影響行動的資訊，並確認每個數字都有出處。
+
+**できあがりの目安**：讀者只看第一段也能掌握重點的版本。
+
+<sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
+
+## 記事（26）
 
 - ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
 - ⭐ [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：ゴールデントライアングルで、ビジネスメールと企画書を書く。
@@ -25,6 +35,7 @@
 - [AI利用は恥ずかしいことではない、隠すだけがリスク：3分でわかるAI利用の公開と論文投稿の倫理的自己点検](https://www.vista.tw/ja/blog/ai-disclosure-ethics)（2026）：論文投稿時に、手順に沿って AI 利用の開示文を書く。
 - [AI に論文テーマの整理を手伝ってもらうのはやめましょう。調査質問足場を使用して、漠然としたアイデアを書き込み可能な調査質問に変えます。](https://www.vista.tw/ja/blog/research-prompt-scaffold)（2026）：問いの足場かけで、曖昧な思いつきを書き出せる研究課題に育てる。
 - [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
+- [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/ja/blog/social-science-research-writing-tsai)（2026）：跟著八個重點，把論文從選題、寫作走到投稿與回覆。
 - [週末に論文の初稿を完成させる秘訣：デービッド・スタックラー教授から学ぶ「逆に書いて資料を準備する」という5つのステップのプロセス](https://www.vista.tw/ja/blog/weekend-paper-writing-five-step-method)（2026）：逆算の準備五段階で、週末に論文の初稿を書き上げる。
 - [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy)（2026）：目標と適合度で学術誌を選び、再現できる投稿戦略を作る。
 - [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
@@ -53,6 +64,18 @@
 - [【大物ライブ！ビジネスパーソンのための ChatGPT ライティング講座】鄭緯筌](https://www.youtube.com/watch?v=vaN4whcHs_Q)（講演・ChatGPT應用社群、2023）：企業の担当者が ChatGPT で文章の質と効率を上げる方法。
 - [AI コピーライティング力で自分を売り込む！Vista のオンライン履歴書診断](https://www.youtube.com/watch?v=pRKRoiabBpA)（講演・AI好好用、2023）：コピーの発想で履歴書と自己紹介を書き、実例を見ながら要点を直す。
 - [AI コピーライティング力で自分を売り込む！オンライン履歴書診断｜オンライン講座【前編】](https://www.youtube.com/watch?v=KM1Sgbv_CHI)（講演・1111人力銀行、2023）：履歴書と自己紹介のよくある問題と直し方を、実例で一つずつ示す。
+
+## スライド（9）
+
+- [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/)（スライド、2026）：八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
+- [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/)（スライド、2026）：分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
+- [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（スライド、2026）：分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
+- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（スライド、2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
+- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
+- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
+- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/)（スライド、2026）：從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
+- [給第一次投稿的研究生：從研討會走到期刊的實戰攻略](https://deck.researcher.tw/decks/first-submission-playbook/)（スライド、2026）：從研討會到期刊，四道關卡、選期刊與回覆審查意見一次講清楚。
+- [一小時寫完論文的指令，錯在哪裡](https://deck.researcher.tw/decks/ai-academic-pitfalls/)（スライド、2026）：拿流傳的論文提示詞當反例，看清 AI 寫論文的結構性風險。
 
 ## 無料ツール・ガイド・講座（6）
 

@@ -2834,24 +2834,7 @@
     "roles": [
       "marketer"
     ],
-    "takeaway": "撰寫吸睛的 LINE@ 訊息，先淬煉價值主張。",
-    "featured": false,
-    "paid": false
-  },
-  {
-    "id": "want-to-write-a-book-this",
-    "kind": "article",
-    "title": "想出書嗎？這個出版界的Kickstarter平臺可以幫你搞定！",
-    "url": "https://www.vista.tw/blog/want-to-write-a-book-this",
-    "date": "2019-04-06",
-    "creator": "vista",
-    "stations": [
-      "book"
-    ],
-    "roles": [
-      "author"
-    ],
-    "takeaway": "認識出版界的集資平臺，協助實現出書計畫。",
+    "takeaway": "先淬煉獨特價值主張，再寫 LINE 官方帳號訊息。",
     "featured": false,
     "paid": false
   },
@@ -3119,7 +3102,7 @@
     "roles": [
       "creator"
     ],
-    "takeaway": "用六個重點，寫出能登上 LINE Today 的文章。",
+    "takeaway": "發文前先定目標，用大標、副標與金句提升擴散。",
     "featured": false,
     "paid": false
   },
@@ -3142,23 +3125,6 @@
     "paid": false
   },
   {
-    "id": "improving-the-click-through-rate-of-articles",
-    "kind": "article",
-    "title": "提昇Medium平臺的文章點閱率：從標籤管理、關鍵字優化到社群經營",
-    "url": "https://www.vista.tw/blog/improving-the-click-through-rate-of-articles",
-    "date": "2018-04-17",
-    "creator": "vista",
-    "stations": [
-      "content"
-    ],
-    "roles": [
-      "creator"
-    ],
-    "takeaway": "管理標籤並優化關鍵字，提高 Medium 文章點閱。",
-    "featured": false,
-    "paid": false
-  },
-  {
     "id": "carefully-create-popular-articles-grasp-the",
     "kind": "article",
     "title": "精心打造爆款文章：掌握熱點與焦點，讓自己的作品被看見",
@@ -3172,26 +3138,7 @@
       "creator",
       "marketer"
     ],
-    "takeaway": "掌握熱點與焦點，讓作品被看見。",
-    "featured": false,
-    "paid": false
-  },
-  {
-    "id": "make-good-use-of-issue-packaging",
-    "kind": "article",
-    "title": "善用議題包裝和素人推文，你也能寫出讓網友鼎力支持的業配文",
-    "url": "https://www.vista.tw/blog/make-good-use-of-issue-packaging",
-    "date": "2018-03-22",
-    "creator": "vista",
-    "stations": [
-      "copywriting",
-      "content"
-    ],
-    "roles": [
-      "creator",
-      "marketer"
-    ],
-    "takeaway": "用議題包裝與素人推文，寫出網友支持的業配文。",
+    "takeaway": "追熱點時，從速度、深度、角度找出切入點。",
     "featured": false,
     "paid": false
   },
@@ -3321,24 +3268,6 @@
     "paid": false
   },
   {
-    "id": "medium-users-gather-at-will-subscription",
-    "kind": "article",
-    "title": "Medium使用者隨意聚：訂閱制是販賣未來的產品，想靠寫作賺錢首重紀律",
-    "url": "https://www.vista.tw/blog/medium-users-gather-at-will-subscription",
-    "date": "2017-12-19",
-    "creator": "vista",
-    "stations": [
-      "career",
-      "content"
-    ],
-    "roles": [
-      "creator"
-    ],
-    "takeaway": "了解訂閱制如何讓寫作者靠長期紀律獲利。",
-    "featured": false,
-    "paid": false
-  },
-  {
     "id": "content-monetization-a-brief-discussion-on",
     "kind": "article",
     "title": "內容變現：淺談部落格寫作的商業模式與心態",
@@ -3352,7 +3281,7 @@
     "roles": [
       "creator"
     ],
-    "takeaway": "了解部落格寫作的商業模式與心態。",
+    "takeaway": "靠部落格變現，先寫出自己的特色，別只追流量。",
     "featured": false,
     "paid": false
   },
@@ -3372,6 +3301,268 @@
       "creator"
     ],
     "takeaway": "下標前先想三秒鐘，避免新聞標題讓人看不懂。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "publishing-industry-crisis",
+    "kind": "article",
+    "title": "出版業真正缺的不是曝光，而是關係",
+    "url": "https://www.vista.tw/blog/publishing-industry-crisis",
+    "date": "2026-01-29",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author",
+      "creator"
+    ],
+    "takeaway": "看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-book-promotion-to-building-an",
+    "kind": "article",
+    "title": "從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷",
+    "url": "https://www.vista.tw/blog/from-book-promotion-to-building-an",
+    "date": "2025-07-29",
+    "creator": "vista",
+    "stations": [
+      "book",
+      "content"
+    ],
+    "roles": [
+      "author",
+      "creator"
+    ],
+    "takeaway": "從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-persistence-to-excellence-the-creative",
+    "kind": "article",
+    "title": "從執著到卓越：寫作的創意重塑之道",
+    "url": "https://www.vista.tw/blog/from-persistence-to-excellence-the-creative",
+    "date": "2024-03-26",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "author"
+    ],
+    "takeaway": "學會冷卻初稿、大膽刪改，讓文字在修改中變精練。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "creator-awakening-monetization-levels",
+    "kind": "article",
+    "title": "創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯",
+    "url": "https://www.vista.tw/blog/creator-awakening-monetization-levels",
+    "date": "2026-05-21",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "把靠文字賺錢拆成三層，看清商業模式才是真槓桿。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "owned-channels-where-your-work-lives",
+    "kind": "article",
+    "title": "你的作品放在誰的地盤上？",
+    "url": "https://www.vista.tw/blog/owned-channels-where-your-work-lives",
+    "date": "2026-10-10",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-freelance-survival-guide",
+    "kind": "article",
+    "title": "AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？",
+    "url": "https://www.vista.tw/blog/ai-freelance-survival-guide",
+    "date": "2025-11-03",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "看懂 AI 如何壓低文案接案行情，與活得更好的人做對了什麼。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-monetization-8-paths-taiwan",
+    "kind": "article",
+    "title": "知識變現的 8 條路，搬到臺灣要重新估算一次",
+    "url": "https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "比較八種知識變現模式，估算搬到臺灣市場要調整的地方。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-paid-content-subscription-summit-you",
+    "kind": "article",
+    "title": "知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟",
+    "url": "https://www.vista.tw/blog/knowledge-paid-content-subscription-summit-you",
+    "date": "2019-12-20",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "整理知識付費與內容訂閱的實戰觀察，評估自己適不適合做。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-seize-fragmented-time-for",
+    "kind": "article",
+    "title": "如何把握零碎時間從事寫作",
+    "url": "https://www.vista.tw/blog/how-to-seize-fragmented-time-for",
+    "date": "2024-03-12",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "用五個方法把十分鐘零碎時間變成穩定的寫作時段。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "abz-plan-improve-writing-skills",
+    "kind": "article",
+    "title": "運用ABZ計畫來精進寫作技巧",
+    "url": "https://www.vista.tw/blog/abz-plan-improve-writing-skills",
+    "date": "2024-02-27",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lead-readers-to-explore-the-unknown",
+    "kind": "article",
+    "title": "用寫作帶領讀者探索未知的世界",
+    "url": "https://www.vista.tw/blog/lead-readers-to-explore-the-unknown",
+    "date": "2024-04-22",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "structure"
+    ],
+    "roles": [
+      "student",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-secret-to-cultivating-followers-from",
+    "kind": "article",
+    "title": "從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營",
+    "url": "https://www.vista.tw/blog/the-secret-to-cultivating-followers-from",
+    "date": "2023-07-03",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "聽資深媒體人分享專欄經營與養粉心法，學會長期經營讀者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-content-flywheel",
+    "kind": "article",
+    "title": "靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪",
+    "url": "https://www.vista.tw/blog/ai-content-flywheel",
+    "date": "2026-06-18",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用免費 AI 工具串起九個環節，打造可持續產出的內容生產線。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "social-science-research-writing-tsai",
+    "kind": "article",
+    "title": "我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化",
+    "url": "https://www.vista.tw/blog/social-science-research-writing-tsai",
+    "date": "2026-02-20",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "跟著八個重點，把論文從選題、寫作走到投稿與回覆。",
     "featured": false,
     "paid": false
   },
@@ -5099,6 +5290,166 @@
       "creator"
     ],
     "takeaway": "聊為何要經營自媒體，以及如何分享興趣與專業",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-abstract-writing-guide",
+    "kind": "slides",
+    "title": "論文摘要到底要寫什麼？給剛開始寫論文的你",
+    "url": "https://deck.researcher.tw/decks/abstract-writing-guide/",
+    "date": "2026-09-19",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-literature-review-guide",
+    "kind": "slides",
+    "title": "文獻探討到底在做什麼？給剛開始寫論文的你",
+    "url": "https://deck.researcher.tw/decks/literature-review-guide/",
+    "date": "2026-09-13",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-literature-review-chinese-terms",
+    "kind": "slides",
+    "title": "Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚",
+    "url": "https://deck.researcher.tw/decks/literature-review-chinese-terms/",
+    "date": "2026-10-05",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-grad-school-term-paper-guide",
+    "kind": "slides",
+    "title": "研究所的期末報告怎麼寫：別只想交差，把它當成論文基石",
+    "url": "https://deck.researcher.tw/decks/grad-school-term-paper-guide/",
+    "date": "2026-10-03",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "把期末報告當論文基石：選題、題綱、六週時程一次備齊。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-first-submission-playbook",
+    "kind": "slides",
+    "title": "給第一次投稿的研究生：從研討會走到期刊的實戰攻略",
+    "url": "https://deck.researcher.tw/decks/first-submission-playbook/",
+    "date": "2026-09-12",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "從研討會到期刊，四道關卡、選期刊與回覆審查意見一次講清楚。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-thesis-procrastination-treatment",
+    "kind": "slides",
+    "title": "洞察寫作抗拒：論文寫作拖延症患者的療癒手冊",
+    "url": "https://deck.researcher.tw/decks/thesis-procrastination-treatment/",
+    "date": "2026-09-20",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "把不想寫論文拆成六種病因，配上兩週可執行的療程表。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-research-handbooks",
+    "kind": "slides",
+    "title": "2029 年，論文還是你寫的嗎？八本研究者手冊",
+    "url": "https://deck.researcher.tw/decks/research-handbooks/",
+    "date": "2026-11-26",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-research-copilot",
+    "kind": "slides",
+    "title": "讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作",
+    "url": "https://deck.researcher.tw/decks/research-copilot/",
+    "date": "2026-10-07",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deck-ai-academic-pitfalls",
+    "kind": "slides",
+    "title": "一小時寫完論文的指令，錯在哪裡",
+    "url": "https://deck.researcher.tw/decks/ai-academic-pitfalls/",
+    "date": "2026-09-11",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "拿流傳的論文提示詞當反例，看清 AI 寫論文的結構性風險。",
     "featured": false,
     "paid": false
   }

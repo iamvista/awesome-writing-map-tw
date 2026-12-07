@@ -40,11 +40,11 @@
 - ⭐ [写给想出书的朋友：从选题到上市，我在《零基础学 Vibe Coding》走过的完整出书流程](https://www.vista.tw/blog/how-to-publish-your-first-book)（2026）：从选题、提案到上市，一步步走完出书流程。
 - ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)（2022）：了解编辑想看什么，向出版社提案才容易成功。
 - [看好友永锡用 AI 写一本书：当卡片盒长出了第三只手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain)（2026）：看书稿如何用卡片盒加 AI 语意搜寻整理成书。
+- [出版业真正缺的不是曝光，而是关系](https://www.vista.tw/blog/publishing-industry-crisis)（2026）：看懂出版行销为何短命，改从经营读者关系延长新书寿命。
+- [从新书宣传到打造铁粉生态圈：Pat Flynn 的全方位漏斗行销](https://www.vista.tw/blog/from-book-promotion-to-building-an)（2025）：从出书前布局到上市后持续行销，学作者如何建立铁粉生态圈。
 - [文字创富：出书有什么魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the)（2024）：认识出版对作者的价值，再决定要不要出书。
 - [《高效人生商学院》新书访谈｜EP.008《文案力就是你的钞能力》（作者：郑纬筌Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（访谈・Vista Cheng，2022）：新书访谈：这本文案书想解决哪些写作卡关
 - [出版自己的书，当名片对外自我介绍](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的书当名片，建立对外的专业身分。
-- [《维斯塔茧居日记》：如何投稿给媒体](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒体投稿并被采用。
-- [周详 新书快报 内容感动行销 方言文化 郑纬筌 文字还有力量吗？写部落格还有人看吗？](https://www.youtube.com/watch?v=GP7ydYUMXyQ)（访谈・周详，2019）：影像时代写部落格还有人看吗，谈文字的力量
 
 看这一站的全部资源：[第 07 站｜出书与作者经营](../stations/07-book.md)
 
@@ -53,8 +53,13 @@
 把写作变成收入，从接案、知识变现到经营自己的写作事业。
 
 - ⭐ [电子报经营完全指南：从选题、平台、成长到变现，写了 149 期之后的实战笔记](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：从选题、平台到变现，一份写电子报的完整做法。
+- [你的作品放在谁的地盘上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：专栏停刊的教训：把作品搬回自有通路，不押注别人的版面。
+- [知识变现的 8 条路，搬到台湾要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan)（2026）：比较八种知识变现模式，估算搬到台湾市场要调整的地方。
+- [创作者真正在卖的不是文字：听林郁棠《创作者觉醒日．变现班》，重新校准你的三层变现逻辑](https://www.vista.tw/blog/creator-awakening-monetization-levels)（2026）：把靠文字赚钱拆成三层，看清商业模式才是真杠杆。
+- [运用ABZ计划来精进写作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套计划，替写作这条路留好进攻与后备方案。
 - [出版自己的书，当名片对外自我介绍](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的书当名片，建立对外的专业身分。
 - [要怎么用兴趣来创业？斜杠超展开的写作职人路 ft 写作教练Vista｜波莉的斜杠路#49](https://www.youtube.com/watch?v=pSY2Sed5S6k)（访谈・波莉的自主生活，2021）：从兴趣出发，把写作走成斜杠职涯的经验谈
+- [知识付费内容订阅小峰会：游舒帆谈从事知识付费服务的五个感悟](https://www.vista.tw/blog/knowledge-paid-content-subscription-summit-you)（2019）：整理知识付费与内容订阅的实战观察，评估自己适不适合做。
 
 看这一站的全部资源：[第 09 站｜以写作为业](../stations/09-career.md)
 

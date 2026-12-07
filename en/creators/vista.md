@@ -11,22 +11,22 @@ Writer and instructor, and maintainer of this map. Published his first book in 1
 - [vista.tw](https://www.vista.tw/): Personal site: articles on writing, copywriting and practical AI
 - [writers.tw](https://writers.tw/): Chinese writing in the AI era: speed up with AI while keeping your own voice
 - [著作書目](https://www.vista.tw/books): Books published over the years
-- [電子報](https://www.vista.tw/newsletter): Weekly newsletter on writing and practical AI
+- [電子報](https://iamvista.substack.com/): Weekly newsletter on writing and practical AI
 
 ## Resources by station
 
 | Station | Free | Paid |
 |---|---|---|
-| [Station 00 · Start Writing](../stations/00-start.md) | 48 | 1 |
+| [Station 00 · Start Writing](../stations/00-start.md) | 52 | 1 |
 | [Station 01 · Finding Topics and Viewpoints](../stations/01-ideas.md) | 27 | 2 |
-| [Station 02 · Structure and Storytelling](../stations/02-structure.md) | 38 | 3 |
-| [Station 03 · Copywriting and Headlines](../stations/03-copywriting.md) | 58 | 4 |
-| [Station 04 · Editing and Word Choice](../stations/04-editing.md) | 26 | 0 |
-| [Station 05 · Content and Social Writing](../stations/05-content.md) | 79 | 4 |
-| [Station 06 · Writing with AI](../stations/06-ai.md) | 57 | 3 |
-| [Station 07 · Publishing a Book and Author Career](../stations/07-book.md) | 11 | 0 |
-| [Station 08 · Professional and Academic Writing](../stations/08-professional.md) | 38 | 3 |
-| [Station 09 · Writing as a Career](../stations/09-career.md) | 16 | 0 |
+| [Station 02 · Structure and Storytelling](../stations/02-structure.md) | 41 | 3 |
+| [Station 03 · Copywriting and Headlines](../stations/03-copywriting.md) | 57 | 4 |
+| [Station 04 · Editing and Word Choice](../stations/04-editing.md) | 28 | 0 |
+| [Station 05 · Content and Social Writing](../stations/05-content.md) | 81 | 4 |
+| [Station 06 · Writing with AI](../stations/06-ai.md) | 62 | 3 |
+| [Station 07 · Publishing a Book and Author Career](../stations/07-book.md) | 12 | 0 |
+| [Station 08 · Professional and Academic Writing](../stations/08-professional.md) | 48 | 3 |
+| [Station 09 · Writing as a Career](../stations/09-career.md) | 21 | 0 |
 
 ---
 

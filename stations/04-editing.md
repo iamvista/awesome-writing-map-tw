@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：初稿寫完不知道怎麼改，學會刪減、精煉與中文用字，讓文字乾淨好讀。
 
-共 26 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 28 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -14,7 +14,17 @@
 2. [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling)：用具體細節取代空泛的形容
 3. [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)：最後檢查標點，讓句子讀起來有節奏
 
-## 文章（18）
+## 15 分鐘練習：刪掉兩成
+
+1. 2 分鐘：拿出一篇 500 字左右的舊稿，記下字數。
+2. 8 分鐘：刪贅字（例如「進行」「一個」「的」）、合併重複的句子、把長句拆短，目標刪掉兩成。
+3. 5 分鐘：出聲念一遍，念起來卡住的地方再改。
+
+**完成的樣子**：字數少了兩成、意思不變的修改稿。
+
+<sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
+
+## 文章（19）
 
 - ⭐ [當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表](https://www.vista.tw/blog/de-ai-writing-checklist)（2026）：用檢查表把 AI 潤飾後冰冷的中文改回你的聲音。
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
@@ -26,6 +36,7 @@
 - [當 AI 感文章滿天飛：你不是寫得不夠好，而是太容易被替代](https://www.vista.tw/blog/ai-feeling-content-irreplaceable)（2026）：認出 AI 感文章的成因，用工作流寫出辨識度。
 - [當 AI 成為我的編輯：一位創作者如何用 AI 找回被擱置多年的內容計畫](https://www.vista.tw/blog/ai-as-my-editor)（2026）：請 AI 擔任編輯，整理並復活擱置多年的舊稿。
 - [營造生動的寫作場景，從精心鋪陳細節開始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：鋪陳場景與細節，讓文字有畫面。
+- [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative)（2024）：學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
 - [如何寫一篇讓人有感的讀書心得](https://www.vista.tw/blog/how-to-write-a-touching-reading)（2024）：寫讀書心得時，與書對話並寫出個人觀點。
 - [掌握寫作的細節，從雕琢顆粒感與層次感開始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用細節的顆粒感與層次感，讓文字更立體。
 - [強化標點符號，讓您的文章讀起來更鏗鏘有力](https://www.vista.tw/blog/enhance-punctuation-to-make-your-article)（2024）：換用不同標點，讓文章讀起來更有力。
@@ -39,6 +50,10 @@
 
 - ⭐ [AI 寫的文章為什麼沒有你的味道？品味、判斷力與風格檔案｜AI 內容產製系統工作坊課堂實錄](https://www.youtube.com/watch?v=aFsBYV5ZsUU)（自製節目・Vista Cheng，2026）：AI 文章缺乏個人味道，先建立風格檔案再讓 AI 先寫你再修
 - [《Vista的小聲音》 EP.27 如何營造個人的寫作風格](https://www.youtube.com/watch?v=ZIDmPaeICYU)（Podcast・Vista Cheng，2022）：把性格、趣味與價值觀融入作品，營造個人寫作風格
+
+## 簡報（1）
+
+- [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（簡報，2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
 
 ## 免費工具、手冊與課程（6）
 

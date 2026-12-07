@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：寫了沒人點、點了不行動，用標題與文案說服對的人。
 
-共 58 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 57 項免費資源，另有 4 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -14,7 +14,17 @@
 2. [寫出好文案，從理解目標受眾開始](https://www.vista.tw/blog/writing-good-copy-starts-with-understanding)：下筆前先想清楚寫給誰
 3. [文案力就是你的「鈔能力」：在把 ChatGPT 變神隊友之前，你得先讓自己變強](https://www.vista.tw/blog/copywriting-is-your-cashability)：把文案力放回 AI 時代，先讓自己變強
 
-## 文章（40）
+## 15 分鐘練習：用 FABE 改寫一段產品介紹
+
+1. 3 分鐘：挑一段你寫過的產品或服務介紹。
+2. 8 分鐘：照 FABE 拆成四句：特色（Feature）、優點（Advantage）、對讀者的好處（Benefit）、證據（Evidence）。
+3. 4 分鐘：寫五個標題，數字、提問、點名對象各至少用一次，再挑出你自己最想點的那個。
+
+**完成的樣子**：一段改寫後的介紹，加上一個選定的標題。
+
+<sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
+
+## 文章（39）
 
 - ⭐ [AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣](https://www.vista.tw/blog/ai-copywriting-four-elements)（2026）：補上角色、任務、脈絡與格式，讓 AI 文案不再平庸。
 - ⭐ [AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼](https://www.vista.tw/blog/ai-copywriting-method)（2026）：用四步驟拆開文案結構，讓 AI 稿更有溫度。
@@ -43,14 +53,13 @@
 - [《維斯塔繭居日記》：寫好文案的五個訣竅](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for)（2021）：用五個訣竅，讓文案更吸睛。
 - [「關於我們」該怎麼寫？從好好說個品牌故事開始](https://www.vista.tw/blog/how-to-write-about-us-start)（2020）：用品牌故事寫好關於我們頁面。
 - [行銷靠故事，賣什麼都狂銷](https://www.vista.tw/blog/marketing-with-stories-sells-anything)（2019）：用故事行銷，讓消費者因共鳴而購買。
-- [撰寫吸睛的LINE@訊息，從淬煉獨特價值主張開始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with)（2019）：撰寫吸睛的 LINE@ 訊息，先淬煉價值主張。
+- [撰寫吸睛的LINE@訊息，從淬煉獨特價值主張開始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with)（2019）：先淬煉獨特價值主張，再寫 LINE 官方帳號訊息。
 - [從文案中抓住讀者的目光，創造文字的價值](https://www.vista.tw/blog/capture-readers-attention-from-copywriting-and)（2019）：從抓住讀者目光開始，創造文字價值。
 - [線上課程的宣傳文案，該怎麼寫才吸睛？](https://www.vista.tw/blog/how-to-write-promotional-copy-for)（2019）：用具體利益與痛點，寫出線上課程宣傳文案。
 - [吸睛文案下標術：從設定議題主軸，營造畫面感開始](https://www.vista.tw/blog/the-art-of-subscripting-eye-catching-copywriting)（2019）：設定議題主軸並營造畫面感，寫出吸睛標題。
 - [寫作必須注意的重點，從展現具體利益、勾引讀者產生興趣開始](https://www.vista.tw/blog/the-key-points-that-must-be)（2019）：展現具體利益並勾起興趣，讓讀者想繼續讀。
 - [避踩三大地雷，讓您的美食文章標題更吸睛](https://www.vista.tw/blog/avoid-these-three-landmines-to-make)（2019）：避開三個地雷，讓美食文章標題更吸睛。
 - [盤點發展沿革、理念願景與價值主張，輕鬆寫出吸睛的公司簡介](https://www.vista.tw/blog/take-stock-of-development-history-concepts)（2018）：盤點沿革、願景與價值主張，寫出吸睛的公司簡介。
-- [善用議題包裝和素人推文，你也能寫出讓網友鼎力支持的業配文](https://www.vista.tw/blog/make-good-use-of-issue-packaging)（2018）：用議題包裝與素人推文，寫出網友支持的業配文。
 - [如何寫出既吸睛又有高轉換率的粉絲專頁貼文？](https://www.vista.tw/blog/how-to-write-a-fan-page)（2018）：寫出吸睛又有高轉換率的粉專貼文。
 - [告示該怎麼寫？從一張便利商店的告示談起](https://www.vista.tw/blog/how-to-write-a-notice-lets)（2018）：從一張告示談起，學習用簡短文字清楚傳達。
 - [吸睛標題的五種寫法，迅速增加閱讀量](https://www.vista.tw/blog/five-ways-to-write-eye-catching-titles)（2018）：用五種吸睛標題寫法，快速增加閱讀量。

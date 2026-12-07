@@ -40,11 +40,11 @@
 - ⭐ [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book)（2026）：從選題、提案到上市，一步步走完出書流程。
 - ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)（2022）：了解編輯想看什麼，向出版社提案才容易成功。
 - [看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain)（2026）：看書稿如何用卡片盒加 AI 語意搜尋整理成書。
+- [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/blog/publishing-industry-crisis)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [文字創富：出書有什麼魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the)（2024）：認識出版對作者的價值，再決定要不要出書。
 - [《高效人生商學院》新書訪談｜EP.008《文案力就是你的鈔能力》（作者：鄭緯筌Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（訪談・Vista Cheng，2022）：新書訪談：這本文案書想解決哪些寫作卡關
 - [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的書當名片，建立對外的專業身分。
-- [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒體投稿並被採用。
-- [周詳 新書快報 內容感動行銷 方言文化 鄭緯筌 文字還有力量嗎？寫部落格還有人看嗎？](https://www.youtube.com/watch?v=GP7ydYUMXyQ)（訪談・周詳，2019）：影像時代寫部落格還有人看嗎，談文字的力量
 
 看這一站的全部資源：[第 07 站｜出書與作者經營](../stations/07-book.md)
 
@@ -53,8 +53,13 @@
 把寫作變成收入，從接案、知識變現到經營自己的寫作事業。
 
 - ⭐ [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：從選題、平臺到變現，一份寫電子報的完整做法。
+- [你的作品放在誰的地盤上？](https://www.vista.tw/blog/owned-channels-where-your-work-lives)（2026）：專欄停刊的教訓：把作品搬回自有通路，不押注別人的版面。
+- [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan)（2026）：比較八種知識變現模式，估算搬到臺灣市場要調整的地方。
+- [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/blog/creator-awakening-monetization-levels)（2026）：把靠文字賺錢拆成三層，看清商業模式才是真槓桿。
+- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
 - [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的書當名片，建立對外的專業身分。
 - [要怎麼用興趣來創業？斜槓超展開的寫作職人路 ft 寫作教練Vista｜波莉的斜槓路#49](https://www.youtube.com/watch?v=pSY2Sed5S6k)（訪談・波莉的自主生活，2021）：從興趣出發，把寫作走成斜槓職涯的經驗談
+- [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/blog/knowledge-paid-content-subscription-summit-you)（2019）：整理知識付費與內容訂閱的實戰觀察，評估自己適不適合做。
 
 看這一站的全部資源：[第 09 站｜以寫作為業](../stations/09-career.md)
 

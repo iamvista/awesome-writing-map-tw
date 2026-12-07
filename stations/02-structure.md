@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：想到哪寫到哪、讀者看不下去，學會安排架構，把故事說得動人。
 
-共 38 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 41 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -14,7 +14,17 @@
 2. [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator)：用故事結構安排起承轉合
 3. [品牌故事怎麼寫？4 大原則、5 個步驟與感人範例](https://www.vista.tw/blog/how-to-write-a-brand-story)：把說故事用在品牌，練習完整的一篇
 
-## 文章（31）
+## 15 分鐘練習：一句主旨加三段骨架
+
+1. 3 分鐘：用「我認為……，因為……」寫出全文主旨，40 字以內。
+2. 8 分鐘：列三個支持主旨的理由，每個理由配一個例子或數字。
+3. 4 分鐘：寫開頭第一句（提問、場景或數字擇一），再寫結尾希望讀者做的一件事。
+
+**完成的樣子**：一頁大綱，別人只看大綱就知道你要說什麼。
+
+<sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
+
+## 文章（32）
 
 - ⭐ [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator)（2026）：故事有結構，學會它就能把經驗說得動人。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
@@ -28,6 +38,7 @@
 - [踏出舒適圈，挑戰更多元的寫作型態與風格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用說故事強化認知，嘗試更多元的寫作型態。
 - [食記該怎麼寫才能引人入勝](https://www.vista.tw/blog/how-to-write-food-notes-to)（2024）：寫食記先想受眾，再用細節讓人想按圖索驥。
 - [探索文字的力量：讓你的故事感動全世界](https://www.vista.tw/blog/discover-the-power-of-words-let)（2024）：示範社群故事文案的寫作要點。
+- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown)（2024）：從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
 - [筆尖下的奇幻旅程：如何寫出生動的旅遊心得](https://www.vista.tw/blog/a-fantastic-journey-at-the-tip)（2024）：用生動細節寫出讓人想出發的旅遊心得。
 - [營造生動的寫作場景，從精心鋪陳細節開始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting)（2024）：鋪陳場景與細節，讓文字有畫面。
 - [掌握寫作的細節，從雕琢顆粒感與層次感開始](https://www.vista.tw/blog/master-the-details-of-writing-starting)（2024）：用細節的顆粒感與層次感，讓文字更立體。
@@ -55,6 +66,11 @@
 - [《Vista的小聲音》 EP.51 如何寫一個感動人心的品牌故事](https://www.youtube.com/watch?v=50zfFEkej48)（Podcast・Vista Cheng，2022）：認識品牌故事，學習如何寫出感動人心的品牌故事
 - [《Vista的小聲音》 EP.17 如何為寫作增添風味](https://www.youtube.com/watch?v=AaqnDeyt8VM)（Podcast・Vista Cheng，2022）：文章別只講道理，加入情感為寫作增添風味
 - [【EMS創業創新線上演講】鄭緯筌校友分享「內容感動行銷：幫你的商品、服務說個好故事」](https://www.youtube.com/watch?v=JCDC_B2uewo)（講座・臺大EMS臺大跨領域整合與創新高階主管碩士在職專班，2020）：用內容感動行銷，幫商品與服務說個好故事
+
+## 簡報（2）
+
+- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
+- [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/)（簡報，2026）：從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
 
 ## 免費工具、手冊與課程（2）
 

@@ -6,7 +6,7 @@
 
 **What this station answers**: Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.
 
-58 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+57 free resources, plus 4 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -16,7 +16,17 @@ The maintainer's suggested order. Skip around as you need.
 2. [Writing good copy starts with understanding the target audience](https://www.vista.tw/en/blog/writing-good-copy-starts-with-understanding): Before you write, get clear on who you are writing for
 3. [Copywriting power is your “money making ability”: before turning ChatGPT into a godly teammate, you must first make yourself stronger](https://www.vista.tw/en/blog/copywriting-is-your-cashability): Put copywriting back in the AI era: make yourself stronger first
 
-## Articles (40)
+## 15-minute exercise: 用 FABE 改寫一段產品介紹
+
+1. 3 分鐘：挑一段你寫過的產品或服務介紹。
+2. 8 分鐘：照 FABE 拆成四句：特色（Feature）、優點（Advantage）、對讀者的好處（Benefit）、證據（Evidence）。
+3. 4 分鐘：寫五個標題，數字、提問、點名對象各至少用一次，再挑出你自己最想點的那個。
+
+**What done looks like**: 一段改寫後的介紹，加上一個選定的標題。
+
+<sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
+
+## Articles (39)
 
 - ⭐ [Why do copywriting written by AI always look like the editor's? It will be different if you add the four elements of role, mission, context and format.](https://www.vista.tw/en/blog/ai-copywriting-four-elements) (2026): Add role, task, context and format so AI copy stops sounding generic.
 - ⭐ [Four-step methodology for AI copywriting: from “correct but cold” to “making people want to click”](https://www.vista.tw/en/blog/ai-copywriting-method) (2026): Four steps that take apart copy structure and give AI drafts more warmth.
@@ -52,7 +62,6 @@ The maintainer's suggested order. Skip around as you need.
 - [The key points that must be paid attention to when writing are to show specific interests and attract readers’ interest.](https://www.vista.tw/en/blog/the-key-points-that-must-be) (2019): Show concrete benefits and spark interest so readers keep reading.
 - [Avoid these three landmines to make your food article titles more eye-catching](https://www.vista.tw/en/blog/avoid-these-three-landmines-to-make) (2019): Avoid three pitfalls to make food-article titles more eye-catching.
 - [Take stock of development history, concepts, vision and value proposition, and easily write an eye-catching company profile](https://www.vista.tw/en/blog/take-stock-of-development-history-concepts) (2018): Take stock of history, vision and value proposition to write a compelling company profile.
-- [Make good use of issue packaging and amateur tweets, and you can also write industry supporting articles that netizens will strongly support.](https://www.vista.tw/en/blog/make-good-use-of-issue-packaging) (2018): Package an issue and use ordinary users' posts to write sponsored posts readers support.
 - [How to write a fan page post that is both eye-catching and has a high conversion rate?](https://www.vista.tw/en/blog/how-to-write-a-fan-page) (2018): Write fan-page posts that catch the eye and convert well.
 - [How to write a notice? Let’s start with a convenience store notice](https://www.vista.tw/en/blog/how-to-write-a-notice-lets) (2018): Start from a single notice to learn to communicate clearly in few words.
 - [Five ways to write eye-catching titles to quickly increase readings](https://www.vista.tw/en/blog/five-ways-to-write-eye-catching-titles) (2018): Five eye-catching headline techniques for quickly raising readership.

@@ -6,7 +6,7 @@
 
 **What this station answers**: You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
 
-48 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+52 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -16,7 +16,17 @@ The maintainer's suggested order. Skip around as you need.
 2. [What to do if you have no inspiration? Professional writers never wait for inspiration to come to them](https://www.vista.tw/en/blog/writing-without-inspiration): Don't wait for inspiration; treat writing as daily work
 3. [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical): Turn repeated practice into a habit that lasts
 
-## Articles (36)
+## 15-minute exercise: 十分鐘不停筆
+
+1. 2 分鐘：寫下今天印象最深的一件事當題目，計時器設 10 分鐘。
+2. 10 分鐘：一直寫，不刪、不查資料、不回頭改；卡住就寫「我想說的是」再接下去。
+3. 3 分鐘：圈出最喜歡的一句，當成下一篇的開頭。
+
+**What done looks like**: 一段 300 字以上的草稿，加上一句可以延伸成下一篇的句子。
+
+<sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
+
+## Articles (39)
 
 - ⭐ [What to do if you have no inspiration? Professional writers never wait for inspiration to come to them](https://www.vista.tw/en/blog/writing-without-inspiration) (2026): Professional writers don't wait for inspiration; they start from process and habit.
 - ⭐ [Free writing: the lowest threshold for improving your writing skills, you can practice it in 5 minutes after a meal](https://www.vista.tw/en/blog/freewriting-five-minute-start) (2026): Five minutes of freewriting after a meal is the lowest-barrier way to start.
@@ -36,10 +46,13 @@ The maintainer's suggested order. Skip around as you need.
 - [Use “leverage” skillfully to write](https://www.vista.tw/en/blog/use-leverage-skillfully-to-write) (2025): Borrow the idea of leverage to amplify years of accumulated writing.
 - [Have the courage to express your opinions and make your articles loud and clear](https://www.vista.tw/en/blog/have-the-courage-to-express-your) (2025): Dare to state your view; that gives an article weight.
 - [Draw materials from daily life and enjoy the fun of writing](https://www.vista.tw/en/blog/draw-materials-from-daily-life-and) (2024): Draw on daily life to turn ideas and feelings into words.
+- [用寫作帶領讀者探索未知的世界](https://www.vista.tw/en/blog/lead-readers-to-explore-the-unknown) (2024): 從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
 - [Increase your luck area through writing](https://www.vista.tw/en/blog/increase-your-luck-area-through-writing) (2024): Through Naval's ideas, see how writing raises the odds that opportunities find you.
 - [Improving writing skills starts with building an input and output system](https://www.vista.tw/en/blog/improving-writing-skills-starts-with-building) (2024): Build an input and output system to improve your writing steadily.
 - [Master four methods to help you write efficiently](https://www.vista.tw/en/blog/master-four-methods-to-help-you) (2024): Four methods for using AI to write more efficiently.
+- [如何把握零碎時間從事寫作](https://www.vista.tw/en/blog/how-to-seize-fragmented-time-for) (2024): 用五個方法把十分鐘零碎時間變成穩定的寫作時段。
 - [Written before the start of the "Seven-Day Lightning Writing Camp": Let's start by establishing a correct writing mentality](https://www.vista.tw/en/blog/written-before-the-start-of-the) (2024): Set the right mindset before writing; it matters more than technique.
+- [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/en/blog/abz-plan-improve-writing-skills) (2024): 用 A、B、Z 三套計畫，替寫作這條路留好進攻與後備方案。
 - [Courage on the tip of the pen: Break through the fear of writing and find your original intention of creation](https://www.vista.tw/en/blog/courage-on-the-tip-of-the) (2024): Face the blank page by taking small steps back to why you started.
 - [Lay the foundation for writing progress, starting with self-discipline and deliberate practice](https://www.vista.tw/en/blog/lay-the-foundation-for-writing-progress) (2024): Lay the foundation for progress with self-discipline and deliberate practice.
 - [Finding the focus of life and embracing writing starts with establishing a sense of ritual](https://www.vista.tw/en/blog/finding-the-focus-of-life-and) (2023): Use a writing ritual to anchor your life and make writing steady.
@@ -67,6 +80,10 @@ The maintainer's suggested order. Skip around as you need.
 - [Learn Writing with Vista: Four Simple Mindsets to Share](https://www.youtube.com/watch?v=9BUvqt5WHTY) (Own channel · Vista Cheng, 2022): Avoid three writing blind spots and start with four simple mindsets.
 - [Vista's Little Voice EP.16: How to Build an Effective Writing Process](https://www.youtube.com/watch?v=ynm0IHhw37I) (Podcast · Vista Cheng, 2022): Before writing copy, slides or plans, get clear on purpose and target audience.
 - [Vista's Little Voice EP.13: How to Write a Good Article Quickly](https://www.youtube.com/watch?v=H619uR5qASc) (Podcast · Vista Cheng, 2022): For those who spend hours on every article, learn to write good pieces faster.
+
+## Slides (1)
+
+- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): 把不想寫論文拆成六種病因，配上兩週可執行的療程表。
 
 ## Free tools, guides and courses (2)
 

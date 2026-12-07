@@ -4,9 +4,9 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-184 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
+194 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（50）
+## 2026（56）
 
 | 記事 | ステップ |
 |---|---|
@@ -14,10 +14,12 @@
 | [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools) | [08](stations/08-professional.md) |
 | ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide) | [05](stations/05-content.md)、[09](stations/09-career.md) |
 | [AIを質問応答マシンとして使うのはもうやめよう：一人で複数プラットフォームを運営するための「コンテンツ制作5層システム」](https://www.vista.tw/ja/blog/ai-content-five-layer-system) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
+| [你的作品放在誰的地盤上？](https://www.vista.tw/ja/blog/owned-channels-where-your-work-lives) | [09](stations/09-career.md)、[05](stations/05-content.md) |
 | [AI 検索がコンテンツマーケティングのルールを書き換える：目を引く「釣り餌」から AI に引用される標準解答へ](https://www.vista.tw/ja/blog/ai-search-rewrites-content-marketing-rules) | [05](stations/05-content.md) |
 | [AI は文章を書くことができるのに、なぜ文章を学ぶ必要があるのでしょうか? 「ゆっくり読んで秒で理解するデジタルコピーライティング」第3版が再び始まります](https://www.vista.tw/ja/blog/writing-still-matters-ai-era) | [00](stations/00-start.md)、[06](stations/06-ai.md) |
 | ⭐ [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book) | [07](stations/07-book.md) |
 | [はっきりとは言えないし、おそらく雄弁さの問題ではない 「アイデアはあるけどうまく表現できない？『5日で正確な表現が身につく』3分間メモ術」](https://www.vista.tw/ja/blog/precise-expression-3-minute-note-taking) | [02](stations/02-structure.md) |
+| [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan) | [09](stations/09-career.md) |
 | ⭐ [なぜAIが書いたコピーライティングはいつも編集者のものに似てしまうのでしょうか？ 役割、使命、文脈、形式の4つの要素を加えると違ってきます。](https://www.vista.tw/ja/blog/ai-copywriting-four-elements) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | [6 つのプラットフォームのバランスをどう取るか?必要なのは文章を書くことではなく、効率的な生産ラインです](https://www.vista.tw/ja/blog/six-platforms-content-production-line) | [05](stations/05-content.md)、[06](stations/06-ai.md) |
 | [クリエイターのための AEO スタートガイド](https://www.vista.tw/ja/blog/aeo-for-content-creators) | [05](stations/05-content.md) |
@@ -33,24 +35,28 @@
 | [アイデアは一度聞くと忘れてしまいますか?ライティングの規律を今日から使える 2 つの無料ツールに変えました](https://www.vista.tw/ja/blog/writing-discipline-tools) | [00](stations/00-start.md) |
 | [無理にアイデアを考えるのではなく、未来からプレスリリースを書くことから始めましょう](https://www.vista.tw/ja/blog/future-press-release-tool) | [01](stations/01-ideas.md)、[02](stations/02-structure.md) |
 | [ライティングスキルを向上させるのではなく、まず良いストーリーを伝えることを学ぶ方が良いです。製品を販売する前に、まず自分自身を売る方法を学びましょう。](https://www.vista.tw/ja/blog/tell-a-good-story-sell-yourself) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
+| [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/ja/blog/ai-content-flywheel) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [字は醜いけど尊い 消えた墨跡に真実が隠されている](https://www.vista.tw/ja/blog/imperfect-writing-is-precious) | [00](stations/00-start.md) |
 | ⭐ [フリーライティング：ライティングスキルを向上させるための最も低い敷居、食後5分で練習できる](https://www.vista.tw/ja/blog/freewriting-five-minute-start) | [00](stations/00-start.md) |
 | [インスピレーションはボーナスですが、能力はあなたの義務です: ライティング コーチが創造的なインスピレーションを積極的に収集する 9 つのフィールドと一連のワークフロー](https://www.vista.tw/ja/blog/how-to-collect-creative-inspiration) | [01](stations/01-ideas.md) |
 | ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck) | [00](stations/00-start.md)、[04](stations/04-editing.md) |
 | ⭐ [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery) | [04](stations/04-editing.md) |
 | [インスピレーションはあなたを待っていません: MCP を使用してボイスノートとコンテンツ制作スキルを接続し、音声を記事に変えるための完全な方法](https://www.vista.tw/ja/blog/voicenotes-mcp-content-production-pipeline) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
+| [創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯](https://www.vista.tw/ja/blog/creator-awakening-monetization-levels) | [09](stations/09-career.md)、[05](stations/05-content.md) |
 | [AI時代に本当に差を広げるのは問答ではなく、コンテンツ制作体制の確立である](https://www.vista.tw/ja/blog/ai-content-production-system) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports) | [08](stations/08-professional.md)、[02](stations/02-structure.md) |
 | ⭐ [AI コピーライティングの 4 段階の方法論: 「正しいが冷たい」から「クリックしたくなる」まで](https://www.vista.tw/ja/blog/ai-copywriting-method) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | [AI パブリッシング パイプラインを設計した方法: 記事執筆を 4 時間から 40 分に短縮するための 6 つの段階](https://www.vista.tw/ja/blog/how-i-designed-ai-publish-pipeline) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [AI に関する記事があちこちに飛び交うとき: それは、あなたが十分にうまく書けていないのではなく、あまりにも簡単に置き換えられてしまうのです。](https://www.vista.tw/ja/blog/ai-feeling-content-irreplaceable) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method) | [04](stations/04-editing.md)、[08](stations/08-professional.md) |
+| [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/ja/blog/social-science-research-writing-tsai) | [08](stations/08-professional.md) |
 | [AI が執筆を支援するだけでなく、調査、フォーマット、公開も支援するとき: Claude Code で構築したコンテンツ制作ライン](https://www.vista.tw/ja/blog/claude-code-content-creation-workflow) | [06](stations/06-ai.md)、[05](stations/05-content.md) |
 | [私は AI を使用してコンテンツ制作ライン全体を構築しています。1 つの記事が 6 つの出力に自動的に変換されます。](https://www.vista.tw/ja/blog/ai-content-factory-system) | [05](stations/05-content.md)、[06](stations/06-ai.md) |
 | [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation) | [05](stations/05-content.md)、[01](stations/01-ideas.md) |
 | ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough) | [02](stations/02-structure.md)、[04](stations/04-editing.md) |
 | [Twitter から X へ: 20 年ぶりに復活、長文が信頼の通帳](https://www.vista.tw/ja/blog/twitter-to-x-long-form-writing) | [05](stations/05-content.md)、[09](stations/09-career.md) |
 | [Ulysses が AI と出会うとき: 摩擦の少ないクリエイティブなワークフローをどのように作成したか](https://www.vista.tw/ja/blog/ulysses-ai-writing-workflow) | [06](stations/06-ai.md) |
+| [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/ja/blog/publishing-industry-crisis) | [07](stations/07-book.md) |
 | [週末に論文の初稿を完成させる秘訣：デービッド・スタックラー教授から学ぶ「逆に書いて資料を準備する」という5つのステップのプロセス](https://www.vista.tw/ja/blog/weekend-paper-writing-five-step-method) | [08](stations/08-professional.md) |
 | [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy) | [08](stations/08-professional.md)、[07](stations/07-book.md) |
 | [ツールへの不安に別れを告げる: ライターがシンプルなライティングに戻るために Ulysses を選ぶ理由](https://www.vista.tw/ja/blog/why-i-choose-ulysses-writing-app) | [00](stations/00-start.md) |
@@ -61,14 +67,16 @@
 | [ChatGPT をあなたのライティングコーチにしましょう!創造的なインスピレーションを始めるための 5 つのステップ](https://www.vista.tw/ja/blog/chatgpt-writing-coach) | [06](stations/06-ai.md)、[00](stations/00-start.md) |
 | [「Vista コピーライティング ヘルス チェック ツール」へようこそ](https://www.vista.tw/ja/blog/vista-copywriting-check-tool-release) | [03](stations/03-copywriting.md)、[06](stations/06-ai.md) |
 
-## 2025（22）
+## 2025（24）
 
 | 記事 | ステップ |
 |---|---|
+| [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/ja/blog/ai-freelance-survival-guide) | [09](stations/09-career.md)、[06](stations/06-ai.md) |
 | [Hansheng Radio の「FB News」プログラムとの独占インタビュー: ライティングコーチの Vista が ChatGPT を使って魅力的なセールスコピーを書く方法を教えます](https://www.vista.tw/ja/blog/exclusive-interview-with-hansheng-radios-fb-news) | [03](stations/03-copywriting.md)、[06](stations/06-ai.md) |
 | [パーソナルブランドを構築してみませんか？ ブログを運営することから始めることができます](https://www.vista.tw/ja/blog/do-you-want-to-build-a) | [05](stations/05-content.md)、[09](stations/09-career.md) |
 | [インスピレーションを集めて、ChatGPT を上手に活用して始めましょう](https://www.vista.tw/ja/blog/gather-inspiration-and-start-by-making) | [01](stations/01-ideas.md)、[06](stations/06-ai.md) |
 | [AIと連携して、役立つ情報が満載のワクワクする記事を執筆しましょう！](https://www.vista.tw/ja/blog/collaborate-with-ai-to-write-an) | [06](stations/06-ai.md) |
+| [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an) | [07](stations/07-book.md)、[05](stations/05-content.md) |
 | [AI はあなたの主人ではなく、インスピレーションの代理人です。Mo Yan が AI を使って詩を書くことから得たインスピレーション](https://www.vista.tw/ja/blog/ai-is-not-your-master-but-the) | [06](stations/06-ai.md) |
 | [AIを活用してストーリーを伝える食品マーケティング](https://www.vista.tw/ja/blog/food-marketing-make-good-use-of) | [02](stations/02-structure.md)、[06](stations/06-ai.md) |
 | [AIがライティングアシスタントになるとき：私の実感と今後の展望](https://www.vista.tw/ja/blog/when-ai-becomes-a-writing-assistant-my) | [06](stations/06-ai.md) |
@@ -88,7 +96,7 @@
 | [3 つの段階を使用して SEO を考慮したコンテンツ戦略を作成する](https://www.vista.tw/ja/blog/use-three-stages-to-create-an) | [05](stations/05-content.md) |
 | [自分の意見を表明し、記事をはっきりと伝える勇気を持ってください](https://www.vista.tw/ja/blog/have-the-courage-to-express-your) | [01](stations/01-ideas.md)、[00](stations/00-start.md) |
 
-## 2024（33）
+## 2024（37）
 
 | 記事 | ステップ |
 |---|---|
@@ -99,14 +107,17 @@
 | [振り返りメモを上手に活用して、優れた講義ノートを作成しましょう](https://www.vista.tw/ja/blog/make-good-use-of-reflection-memos) | [01](stations/01-ideas.md)、[05](stations/05-content.md) |
 | [言葉の力を発見しましょう: あなたのストーリーを世界に伝えましょう](https://www.vista.tw/ja/blog/discover-the-power-of-words-let) | [02](stations/02-structure.md)、[05](stations/05-content.md) |
 | [日常生活の題材を描き、書く楽しみを味わう](https://www.vista.tw/ja/blog/draw-materials-from-daily-life-and) | [01](stations/01-ideas.md)、[00](stations/00-start.md) |
+| [用寫作帶領讀者探索未知的世界](https://www.vista.tw/ja/blog/lead-readers-to-explore-the-unknown) | [00](stations/00-start.md)、[02](stations/02-structure.md) |
 | [ペン先に描かれた素晴らしい旅: 鮮やかな旅行体験の書き方](https://www.vista.tw/ja/blog/a-fantastic-journey-at-the-tip) | [05](stations/05-content.md)、[02](stations/02-structure.md) |
 | [ビジュアルの力: 有益な記事をより鮮やかで興味深いものにします](https://www.vista.tw/ja/blog/the-power-of-visuals-make-your) | [05](stations/05-content.md) |
 | [書くことで幸運の領域を拡大する](https://www.vista.tw/ja/blog/increase-your-luck-area-through-writing) | [09](stations/09-career.md)、[00](stations/00-start.md) |
 | [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting) | [02](stations/02-structure.md)、[04](stations/04-editing.md) |
+| [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative) | [04](stations/04-editing.md) |
 | [ライティングスキルの向上は入出力システムの構築から始まります](https://www.vista.tw/ja/blog/improving-writing-skills-starts-with-building) | [00](stations/00-start.md)、[01](stations/01-ideas.md) |
 | [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading) | [05](stations/05-content.md)、[04](stations/04-editing.md) |
 | [ベストセラー作家が教える AI コピーライティングの達人になる方法](https://www.vista.tw/ja/blog/best-selling-author-teaches-you-to-become) | [06](stations/06-ai.md)、[03](stations/03-copywriting.md) |
 | [効率的に文章を書くための 4 つの方法をマスターする](https://www.vista.tw/ja/blog/master-four-methods-to-help-you) | [06](stations/06-ai.md)、[00](stations/00-start.md) |
+| [如何把握零碎時間從事寫作](https://www.vista.tw/ja/blog/how-to-seize-fragmented-time-for) | [00](stations/00-start.md) |
 | [言葉で豊かさを創る：本出版の魅力とは？](https://www.vista.tw/ja/blog/creating-wealth-with-words-whats-the) | [07](stations/07-book.md) |
 | [不動産広告チラシのコピーの書き方](https://www.vista.tw/ja/blog/how-to-write-copy-for-real) | [03](stations/03-copywriting.md) |
 | [「7 日間のライトニング ライティング キャンプ」開始前に執筆: 正しいライティングの考え方を確立することから始めましょう](https://www.vista.tw/ja/blog/written-before-the-start-of-the) | [00](stations/00-start.md) |
@@ -114,6 +125,7 @@
 | ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique) | [05](stations/05-content.md)、[00](stations/00-start.md) |
 | [水平思考による文章力の向上: 思考の冒険](https://www.vista.tw/ja/blog/improving-writing-through-lateral-thinking-a) | [01](stations/01-ideas.md) |
 | [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting) | [04](stations/04-editing.md)、[02](stations/02-structure.md) |
+| [運用ABZ計畫來精進寫作技巧](https://www.vista.tw/ja/blog/abz-plan-improve-writing-skills) | [09](stations/09-career.md)、[00](stations/00-start.md) |
 | [職場革命: ChatGPT で非の打ちどころのない履歴書を作成する](https://www.vista.tw/ja/blog/workplace-revolution-build-an-impeccable-resume) | [08](stations/08-professional.md)、[06](stations/06-ai.md) |
 | [インスピレーションを解き放つ: 自分の執筆テーマと方向性を見つける](https://www.vista.tw/ja/blog/unlock-inspiration-find-your-writing-theme) | [01](stations/01-ideas.md) |
 | [ペン先に勇気を 書くことへの恐怖を打ち破り、本来の創作意図を見つける](https://www.vista.tw/ja/blog/courage-on-the-tip-of-the) | [00](stations/00-start.md) |
@@ -126,7 +138,7 @@
 | [ソーシャル投稿を書くときは、感情的なつながりとブランドの統合を忘れないでください](https://www.vista.tw/ja/blog/when-writing-social-posts-dont-forget) | [05](stations/05-content.md)、[03](stations/03-copywriting.md) |
 | [好奇心、好奇心、共感力を上手に活かして、目を引くスピーチ体験や出来事の記録を書きましょう](https://www.vista.tw/ja/blog/make-good-use-of-curiosity-curiosity) | [05](stations/05-content.md)、[08](stations/08-professional.md) |
 
-## 2023（13）
+## 2023（14）
 
 | 記事 | ステップ |
 |---|---|
@@ -137,6 +149,7 @@
 | [雑誌『健康』元編集長黄輝琦氏が語る長文記事の書き方](https://www.vista.tw/ja/blog/huang-huiru-long-form-writing-method) | [02](stations/02-structure.md)、[08](stations/08-professional.md) |
 | [人生の焦点を見つけて書くことを受け入れることは、儀式の感覚を確立することから始まります](https://www.vista.tw/ja/blog/finding-the-focus-of-life-and) | [00](stations/00-start.md) |
 | [ポッドキャスト「Eating History」のホスト Zhan Haoyu が、「九功格思考法」を使ってストーリーを考える方法について語ります。](https://www.vista.tw/ja/blog/eating-history-podcast-host-zhan-haoyu) | [02](stations/02-structure.md)、[01](stations/01-ideas.md) |
+| [從媒體觀點看養粉訣竅：《天下雜誌》副總主筆王一芝談網路社群的經營](https://www.vista.tw/ja/blog/the-secret-to-cultivating-followers-from) | [05](stations/05-content.md) |
 | [個人的な文章スタイルを作成する方法](https://www.vista.tw/ja/blog/how-to-create-a-personal-writing) | [04](stations/04-editing.md)、[00](stations/00-start.md) |
 | ⭐ [コピーライティングの最初のレッスン: FAB セールス ルールの活用](https://www.vista.tw/ja/blog/the-first-lesson-in-copywriting-utilizing) | [03](stations/03-copywriting.md) |
 | [コンテンツの作成は、思考、観察、そして多くの練習から始まります](https://www.vista.tw/ja/blog/content-creation-starts-with-thinking-observation) | [00](stations/00-start.md) |
@@ -195,11 +208,11 @@
 
 | 記事 | ステップ |
 |---|---|
+| [知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟](https://www.vista.tw/ja/blog/knowledge-paid-content-subscription-summit-you) | [09](stations/09-career.md) |
 | [高品質なコンテンツを簡単に作る3ステップ「コンテンツタッチマーケティング」で学んだライティングスキル](https://www.vista.tw/ja/blog/three-steps-to-easily-produce-high-quality) | [05](stations/05-content.md) |
 | [マーケティングはストーリーに依存し、何を売ろうとも爆発的に売れる](https://www.vista.tw/ja/blog/marketing-with-stories-sells-anything) | [02](stations/02-structure.md)、[03](stations/03-copywriting.md) |
 | [描写力の向上：よしもとばななに学び、読者の心に空間を与える](https://www.vista.tw/ja/blog/improving-description-skills-learn-from-banana) | [02](stations/02-structure.md)、[04](stations/04-editing.md) |
 | [目を引く LINE@ メッセージを書くには、独自の価値提案を洗練することから始まります](https://www.vista.tw/ja/blog/writing-eye-catching-line-messages-starts-with) | [05](stations/05-content.md)、[03](stations/03-copywriting.md) |
-| [本を書きたいですか？ この Kickstarter 出版プラットフォームが役に立ちます。](https://www.vista.tw/ja/blog/want-to-write-a-book-this) | [07](stations/07-book.md) |
 | [コピーライティングで読者の注目を集め、言葉の価値を生み出す](https://www.vista.tw/ja/blog/capture-readers-attention-from-copywriting-and) | [03](stations/03-copywriting.md) |
 | [比喩を使用し、詳細をマスターすることから始めて、文章に風味を加えます](https://www.vista.tw/ja/blog/add-flavor-to-your-writing-starting) | [04](stations/04-editing.md)、[02](stations/02-structure.md) |
 | [目を引くオンライン コースの宣伝コピーを作成するにはどうすればよいですか?](https://www.vista.tw/ja/blog/how-to-write-promotional-copy-for) | [03](stations/03-copywriting.md) |
@@ -210,7 +223,7 @@
 | [文章を書くときに注意しなければならない重要なポイントは、具体的な興味を示し、読者の興味を引くことです。](https://www.vista.tw/ja/blog/the-key-points-that-must-be) | [03](stations/03-copywriting.md) |
 | [これら 3 つの地雷を避けて、食品記事のタイトルをより目を引くものにしましょう](https://www.vista.tw/ja/blog/avoid-these-three-landmines-to-make) | [03](stations/03-copywriting.md)、[05](stations/05-content.md) |
 
-## 2018（17）
+## 2018（15）
 
 | 記事 | ステップ |
 |---|---|
@@ -221,9 +234,7 @@
 | [有名シェフのアンソニーへ。 ボーデンはコンテンツ マーケティングを学び、5 つの方法を使って良いストーリーを伝えます](https://www.vista.tw/ja/blog/to-celebrity-chef-anthony-borden-learns) | [02](stations/02-structure.md)、[05](stations/05-content.md) |
 | [今日のLINEで見出しを作るにはどうすればよいですか？ デザイナーが自身の経験をもとに、人気記事を書くためにマスターすべき6つのポイントを教えます。](https://www.vista.tw/ja/blog/how-to-make-the-headlines-on) | [05](stations/05-content.md) |
 | [自然検索ランキングを向上させる新しいツール: トピック クラスターを上手に活用してコンテンツの力を統合します](https://www.vista.tw/ja/blog/a-new-tool-to-improve-your) | [05](stations/05-content.md) |
-| [Medium プラットフォーム上の記事のクリック率の向上: タグ管理、キーワードの最適化からコミュニティ管理まで](https://www.vista.tw/ja/blog/improving-the-click-through-rate-of-articles) | [05](stations/05-content.md) |
 | [人気記事を丁寧に作る：話題のスポットを把握して集中して作品を見てもらいましょう](https://www.vista.tw/ja/blog/carefully-create-popular-articles-grasp-the) | [05](stations/05-content.md) |
-| [問題のパッケージ化とアマチュアのツイートをうまく活用し、ネット民が強く支持する業界支援記事を書くこともできます。](https://www.vista.tw/ja/blog/make-good-use-of-issue-packaging) | [03](stations/03-copywriting.md)、[05](stations/05-content.md) |
 | [目を引き、高いコンバージョン率を実現するファンページの投稿を書くにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-write-a-fan-page) | [05](stations/05-content.md)、[03](stations/03-copywriting.md) |
 | [通知の書き方は？ まずはコンビニのお知らせから](https://www.vista.tw/ja/blog/how-to-write-a-notice-lets) | [03](stations/03-copywriting.md) |
 | [「ココ・ナイトクラブ」が教えてくれたこと: キャラクターの創造からプロットの展開まで、良いストーリーを語ること](https://www.vista.tw/ja/blog/what-coco-nightclub-taught-me-tell) | [02](stations/02-structure.md) |
@@ -232,10 +243,9 @@
 | [販売ページのコピーの書き方は？ オンライン コース「コンテンツ パワー: ブランド構築のスーパー パワー」を例に挙げてみましょう。](https://www.vista.tw/ja/blog/how-to-write-copy-for-a) | [03](stations/03-copywriting.md) |
 | [人々の共感を呼ぶ記事を書くために役立つ 3 つのパスワードと 3 つのロジック セットを学びましょう](https://www.vista.tw/ja/blog/learn-three-passwords-and-three-sets) | [02](stations/02-structure.md) |
 
-## 2017（3）
+## 2017（2）
 
 | 記事 | ステップ |
 |---|---|
-| [ミディアム ユーザーが意のままに集まる: サブスクリプションは未来の製品です。書くことでお金を稼ぎたいなら、規律を持たなければなりません。](https://www.vista.tw/ja/blog/medium-users-gather-at-will-subscription) | [09](stations/09-career.md)、[05](stations/05-content.md) |
 | [コンテンツの収益化: ビジネス モデルとブログ執筆の考え方についての簡単な説明](https://www.vista.tw/ja/blog/content-monetization-a-brief-discussion-on) | [09](stations/09-career.md)、[05](stations/05-content.md) |
 | [ニュース購読の哲学: 書く前に 3 秒間考えてください](https://www.vista.tw/ja/blog/the-philosophy-of-news-subscripting-before) | [03](stations/03-copywriting.md)、[08](stations/08-professional.md) |
