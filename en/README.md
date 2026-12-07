@@ -13,7 +13,7 @@ Writing lessons scattered across blogs, books, courses and interview videos, arr
 
 The map starts from the articles, books, courses and interviews that Vista Cheng (鄭緯筌) has produced over thirty years, and other writing teachers and creators are welcome to [join the map](JOIN.md) or [recommend a writing resource you find useful](CONTRIBUTING.md).
 
-> **Writing teachers can take it straight into class**: every station comes with a 15-minute writing exercise, with steps and a clear finish line, licensed CC BY 4.0 (just credit the source). See the [sample exercise at Station 00](stations/00-start.md#15-minute-exercise-ten-minutes-without-stopping), and the [teacher guide](FOR-TEACHERS.md) for details.
+> **Writing teachers can take it straight into class**: every station comes with a 15-minute writing exercise, with steps and a clear finish line, licensed CC BY 4.0 (just credit the source). See the [sample exercise at Station 00](stations/00-start.md#15-minute-exercise-ten-minutes-without-stopping), and the [teacher guide](../FOR-TEACHERS.md) for details.
 
 <!-- BEGIN:stats -->
 10 stations | 217 articles | 36 videos | 24 podcast episodes | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
