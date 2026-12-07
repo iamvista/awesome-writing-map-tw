@@ -1,0 +1,50 @@
+name: 推薦寫作資源
+description: 推薦一篇文章、一支影片、一門免費課或一個工具
+title: "[推薦] "
+labels: ["recommend"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝推薦！收錄標準見 [CONTRIBUTING.md](https://github.com/iamvista/awesome-writing-map-tw/blob/main/CONTRIBUTING.md)。送出的內容會公開在這個 issue 裡。
+  - type: input
+    id: url
+    attributes:
+      label: 網址
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 標題與作者
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 它能幫讀者解決什麼寫作問題？
+      description: 一兩句就好
+    validations:
+      required: true
+  - type: dropdown
+    id: station
+    attributes:
+      label: 你覺得適合哪一站？
+      options:
+        - 00 開始寫
+        - 01 找題材與觀點
+        - 02 結構與說故事
+        - 03 文案與標題
+        - 04 修改與用字
+        - 05 內容與社群寫作
+        - 06 與 AI 一起寫
+        - 07 出書與作者經營
+        - 08 專業與學術寫作
+        - 09 以寫作為業
+        - 不確定
+  - type: checkboxes
+    id: disclose
+    attributes:
+      label: 揭露
+      options:
+        - label: 這是我自己的作品（沒關係，勾起來讓大家知道就好）

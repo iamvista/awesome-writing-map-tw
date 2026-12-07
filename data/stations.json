@@ -1,0 +1,212 @@
+[
+  {
+    "id": "start",
+    "no": "00",
+    "title": "開始寫",
+    "solves": "想寫卻寫不出來，或寫了幾篇就停，先把寫作變成每天做得到的小事。",
+    "task": "想寫卻一直寫不出來，或總是半途而廢",
+    "path": [
+      {
+        "id": "freewriting-five-minute-start",
+        "why": "門檻最低：每天飯後 5 分鐘，先讓手動起來"
+      },
+      {
+        "id": "writing-without-inspiration",
+        "why": "不等靈感上門，把寫作當成每天的工作"
+      },
+      {
+        "id": "dancing-under-the-pen-a-practical",
+        "why": "把一次次的練習，變成持續下去的習慣"
+      }
+    ]
+  },
+  {
+    "id": "ideas",
+    "no": "01",
+    "title": "找題材與觀點",
+    "solves": "不知道要寫什麼，或寫出來跟別人都一樣，從觀察、筆記到找出自己的觀點。",
+    "task": "不知道要寫什麼，題材很快就用完",
+    "path": [
+      {
+        "id": "how-to-collect-creative-inspiration",
+        "why": "先建立收集靈感的九個場域，題材就不會斷"
+      },
+      {
+        "id": "have-the-courage-to-express-your",
+        "why": "從素材走到觀點，寫出只有你能說的話"
+      },
+      {
+        "id": "output-note",
+        "why": "把讀過的書轉成自己的話，累積寫作的原料"
+      }
+    ]
+  },
+  {
+    "id": "structure",
+    "no": "02",
+    "title": "結構與說故事",
+    "solves": "想到哪寫到哪、讀者看不下去，學會安排架構，把故事說得動人。",
+    "task": "文章寫得很散，讀者看不到重點",
+    "path": [
+      {
+        "id": "writing-difficulty-breakthrough",
+        "why": "先學會把腦中的網狀想法排成一條線"
+      },
+      {
+        "id": "story-generator",
+        "why": "用故事結構安排起承轉合"
+      },
+      {
+        "id": "how-to-write-a-brand-story",
+        "why": "把說故事用在品牌，練習完整的一篇"
+      }
+    ]
+  },
+  {
+    "id": "copywriting",
+    "no": "03",
+    "title": "文案與標題",
+    "solves": "寫了沒人點、點了不行動，用標題與文案說服對的人。",
+    "task": "文案寫了沒人看，標題也想不出來",
+    "path": [
+      {
+        "id": "the-first-lesson-in-copywriting-utilizing",
+        "why": "第一課：用 FAB 把特性翻成讀者在乎的利益"
+      },
+      {
+        "id": "writing-good-copy-starts-with-understanding",
+        "why": "下筆前先想清楚寫給誰"
+      },
+      {
+        "id": "copywriting-is-your-cashability",
+        "why": "把文案力放回 AI 時代，先讓自己變強"
+      }
+    ]
+  },
+  {
+    "id": "editing",
+    "no": "04",
+    "title": "修改與用字",
+    "solves": "初稿寫完不知道怎麼改，學會刪減、精煉與中文用字，讓文字乾淨好讀。",
+    "task": "初稿寫完了，卻不知道怎麼改得更好",
+    "path": [
+      {
+        "id": "writing-sense-of-audience-and-imagery",
+        "why": "修改前先確認兩個地基：對象感與畫面感"
+      },
+      {
+        "id": "poor-writing-try-to-create-sparkling-1",
+        "why": "用具體細節取代空泛的形容"
+      },
+      {
+        "id": "make-good-use-of-punctuation-marks-1",
+        "why": "最後檢查標點，讓句子讀起來有節奏"
+      }
+    ]
+  },
+  {
+    "id": "content",
+    "no": "05",
+    "title": "內容與社群寫作",
+    "solves": "經營部落格、社群、電子報與 SEO，讓文章被找到、被分享、被記住。",
+    "task": "經營部落格或社群，文章卻沒有人看",
+    "path": [
+      {
+        "id": "before-you-start-writing-develop-a",
+        "why": "動筆前先擬定內容策略"
+      },
+      {
+        "id": "vistas-fast-and-efficient-writing-technique",
+        "why": "半小時寫完一篇部落格文章的流程"
+      },
+      {
+        "id": "newsletter-complete-guide",
+        "why": "把文章累積成電子報，經營長期讀者"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "no": "06",
+    "title": "與 AI 一起寫",
+    "solves": "用 AI 加快發想、整理與修改，同時保住自己的語氣與判斷。",
+    "task": "想用 AI 幫忙寫，又怕寫出來不像自己",
+    "path": [
+      {
+        "id": "ai-copywriting-four-elements",
+        "why": "先學會給 AI 角色、任務、脈絡與格式"
+      },
+      {
+        "id": "ai-copywriting-method",
+        "why": "用四步驟把 AI 初稿改出溫度"
+      },
+      {
+        "id": "de-ai-writing-checklist",
+        "why": "發布前用檢查表去掉 AI 味"
+      }
+    ]
+  },
+  {
+    "id": "book",
+    "no": "07",
+    "title": "出書與作者經營",
+    "solves": "想出一本書，從企劃、投稿出版社到上市後的作者經營。",
+    "task": "想出一本書，不知道從哪裡開始",
+    "path": [
+      {
+        "id": "want-to-fulfill-your-publishing-dream",
+        "why": "先想清楚讀者、試寫內容和賣相"
+      },
+      {
+        "id": "how-to-submit-a-proposal-to",
+        "why": "寫好出版企畫，向出版社提案"
+      },
+      {
+        "id": "how-to-publish-your-first-book",
+        "why": "從選題到上市，看完整的出書流程"
+      }
+    ]
+  },
+  {
+    "id": "professional",
+    "no": "08",
+    "title": "專業與學術寫作",
+    "solves": "報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。",
+    "task": "要寫報告、新聞稿或論文，卻抓不到寫法",
+    "path": [
+      {
+        "id": "write-about-workplace-competitiveness-cleverly-use-1",
+        "why": "用黃金三角搞定商務郵件與提案"
+      },
+      {
+        "id": "year-end-self-evaluation-how-to-write",
+        "why": "年終績效自評，寫成主管看得懂的成果"
+      },
+      {
+        "id": "interview-note-taking-tips-for-novice-reporters",
+        "why": "採訪筆記與報導寫作的基本功"
+      }
+    ]
+  },
+  {
+    "id": "career",
+    "no": "09",
+    "title": "以寫作為業",
+    "solves": "把寫作變成收入，從接案、知識變現到經營自己的寫作事業。",
+    "task": "想靠寫作接案或賺錢，不知道怎麼開始",
+    "path": [
+      {
+        "id": "increase-your-luck-area-through-writing",
+        "why": "先看寫作能為職涯帶來什麼機會"
+      },
+      {
+        "id": "content-monetization-a-brief-discussion-on",
+        "why": "認識部落格寫作的商業模式與心態"
+      },
+      {
+        "id": "earning-3-million-a-year-lets",
+        "why": "看 Ben Thompson 怎麼把寫作做成事業"
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+# 參與貢獻
+
+謝謝你願意讓這張地圖更完整。任何寫作者、讀者與寫作老師都可以參與，不需要會寫程式。
+
+1. **推薦一項寫作資源**：[開推薦表單](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)，附上網址與一句話說明它解決什麼寫作問題。
+2. **寫作老師與創作者加入收錄**：看[加入收錄作者](JOIN.md)。
+3. **回報失效連結或錯字**：[開 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接開 PR。
+4. **不使用 GitHub**：到 https://www.vista.tw/contact 寫信寄來同樣的資料。
+
+## 收錄標準
+
+- 主旨是教人怎麼寫、怎麼改、怎麼用文字溝通或經營寫作，說得出能解決什麼寫作問題。
+- 以繁體中文為主，或對臺灣讀者特別有用。
+- 免費資源要不用付費、不用登入就看得到實質內容。
+- 書與付費課程可以列，但只放在各站末尾的「付費延伸」與 [PRODUCTS.md](PRODUCTS.md)，所有作者（包括維護者）規則相同。
+- 不收以「代寫作業或論文」「繞過 AI 偵測」「保證爆紅或賺錢」為賣點的資源。
+
+我們不依交情決定收誰：符合標準就收。
+
+## 資料格式
+
+想直接開 PR 的話，資料都在 `data/`，改完跑一次建置：
+
+```bash
+npm ci
+node scripts/build.mjs
+node scripts/lint-zh.mjs
+```
+
+`data/resources.json`：一項資源一筆。
+
+```json
+{
+  "id": "kebab-case-id",
+  "kind": "article",
+  "title": "標題",
+  "url": "https://完整網址",
+  "date": "2026-12-01",
+  "creator": "作者 slug，對應 data/creators.json",
+  "stations": ["structure"],
+  "roles": ["creator", "author"],
+  "takeaway": "一句話說明它能幫讀者解決什麼寫作問題，30 字內",
+  "featured": false,
+  "paid": false
+}
+```
+
+- `kind`：`article`（文章）、`video`（影片，另加 `videoKind`：`interview`／`talk`／`podcast`／`own`，以及 `channel`）、`tool`（工具）、`handbook`（免費手冊）、`course`（課程）、`book`（書，另加 `publisher`，一律 `paid: true`）。
+- `stations`：`start`、`ideas`、`structure`、`copywriting`、`editing`、`content`、`ai`、`book`、`professional`、`career`，第一個是主站。
+- `roles`：`student`、`workplace`、`marketer`、`creator`、`author`。
+
+`stations/`、`roles/`、`creators/`、`ARTICLES.md`、`VIDEOS.md`、`PRODUCTS.md`、`CREATORS.md`、`zh-CN/` 都是產生檔，不要手改。
+
+## 用字
+
+CI 會檢查：用「臺」不用「台」、用「批次」不用「批量」、中文段落用全形標點、不用單線破折號、不用「神器」「秒殺」這類誇大用語。

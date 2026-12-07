@@ -1,0 +1,12 @@
+{
+  "name": "awesome-writing-map-tw",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/lint-zh.mjs"
+  },
+  "devDependencies": {
+    "opencc-js": "1.4.2"
+  }
+}

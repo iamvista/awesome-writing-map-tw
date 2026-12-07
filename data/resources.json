@@ -1,0 +1,5105 @@
+[
+  {
+    "id": "year-end-self-evaluation-how-to-write",
+    "kind": "article",
+    "title": "你的年終績效自評，到底該怎麼寫",
+    "url": "https://www.vista.tw/blog/year-end-self-evaluation-how-to-write",
+    "date": "2026-11-01",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "用五個原則盤點全年成果，寫出主管能替你說明的自評。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "thesis-writing-two-free-tools",
+    "kind": "article",
+    "title": "我設計兩個免費小工具，送給正在寫論文的你",
+    "url": "https://www.vista.tw/blog/thesis-writing-two-free-tools",
+    "date": "2026-10-29",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "newsletter-complete-guide",
+    "kind": "article",
+    "title": "電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記",
+    "url": "https://www.vista.tw/blog/newsletter-complete-guide",
+    "date": "2026-10-18",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "author"
+    ],
+    "takeaway": "從選題、平臺到變現，一份寫電子報的完整做法。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-content-five-layer-system",
+    "kind": "article",
+    "title": "別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能",
+    "url": "https://www.vista.tw/blog/ai-content-five-layer-system",
+    "date": "2026-10-14",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用五層系統支撐多平臺內容產能，而不是只靠一問一答。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-search-rewrites-content-marketing-rules",
+    "kind": "article",
+    "title": "AI 搜尋改寫內容行銷規則：從吸睛誘餌到被 AI 引用的標準答案",
+    "url": "https://www.vista.tw/blog/ai-search-rewrites-content-marketing-rules",
+    "date": "2026-09-28",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "開頭兩句就給定論，提高文章被 AI 搜尋引用的機會。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-still-matters-ai-era",
+    "kind": "article",
+    "title": "AI 都會寫了，為什麼你還要學寫作？《慢讀秒懂數位好文案》第三版重新出發",
+    "url": "https://www.vista.tw/blog/writing-still-matters-ai-era",
+    "date": "2026-09-15",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "ai"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "AI 能代筆的時代，學寫作仍能練出觀點與判斷力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-publish-your-first-book",
+    "kind": "article",
+    "title": "寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程",
+    "url": "https://www.vista.tw/blog/how-to-publish-your-first-book",
+    "date": "2026-09-09",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author",
+      "creator"
+    ],
+    "takeaway": "從選題、提案到上市，一步步走完出書流程。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "precise-expression-3-minute-note-taking",
+    "kind": "article",
+    "title": "說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術",
+    "url": "https://www.vista.tw/blog/precise-expression-3-minute-note-taking",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "用筆記術把想法整理成別人一聽就懂的一句話。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-copywriting-four-elements",
+    "kind": "article",
+    "title": "AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣",
+    "url": "https://www.vista.tw/blog/ai-copywriting-four-elements",
+    "date": "2026-08-11",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "補上角色、任務、脈絡與格式，讓 AI 文案不再平庸。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "six-platforms-content-production-line",
+    "kind": "article",
+    "title": "如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線",
+    "url": "https://www.vista.tw/blog/six-platforms-content-production-line",
+    "date": "2026-08-06",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "拆解寫作工序，建立一稿改寫成六個平臺的生產線。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "aeo-for-content-creators",
+    "kind": "article",
+    "title": "寫給創作者的 AEO 入門指南",
+    "url": "https://www.vista.tw/blog/aeo-for-content-creators",
+    "date": "2026-07-28",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "調整文章寫法，讓內容在 AI 搜尋中被引用。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-dividend-three-forces",
+    "kind": "article",
+    "title": "內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力",
+    "url": "https://www.vista.tw/blog/content-dividend-three-forces",
+    "date": "2026-07-27",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "AI 時代寫內容，要靠文案力、內容力與品牌力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "de-ai-writing-checklist",
+    "kind": "article",
+    "title": "當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表",
+    "url": "https://www.vista.tw/blog/de-ai-writing-checklist",
+    "date": "2026-07-27",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "workplace",
+      "author"
+    ],
+    "takeaway": "用檢查表把 AI 潤飾後冰冷的中文改回你的聲音。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-disclosure-ethics",
+    "kind": "article",
+    "title": "用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢",
+    "url": "https://www.vista.tw/blog/ai-disclosure-ethics",
+    "date": "2026-06-30",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "投稿論文時，照步驟寫出 AI 使用揭露聲明。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "research-prompt-scaffold",
+    "kind": "article",
+    "title": "別再叫 AI 幫你整理論文主題：用研究提問鷹架，把模糊念頭問成能寫的研究問題",
+    "url": "https://www.vista.tw/blog/research-prompt-scaffold",
+    "date": "2026-06-30",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ai"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "用提問鷹架，把模糊念頭問成可以動筆的研究問題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "output-note",
+    "kind": "article",
+    "title": "讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記",
+    "url": "https://www.vista.tw/blog/output-note",
+    "date": "2026-06-29",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "start"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "把讀過的書寫成可行動的輸出筆記。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-without-inspiration",
+    "kind": "article",
+    "title": "沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門",
+    "url": "https://www.vista.tw/blog/writing-without-inspiration",
+    "date": "2026-06-27",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "ideas"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "專業寫作者不等靈感，靠流程與習慣動筆。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yung-hsi-ai-book-thebrain",
+    "kind": "article",
+    "title": "看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手",
+    "url": "https://www.vista.tw/blog/yung-hsi-ai-book-thebrain",
+    "date": "2026-06-26",
+    "creator": "vista",
+    "stations": [
+      "book",
+      "ai"
+    ],
+    "roles": [
+      "author"
+    ],
+    "takeaway": "看書稿如何用卡片盒加 AI 語意搜尋整理成書。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "story-generator",
+    "kind": "article",
+    "title": "你不是不會說故事，只是沒人告訴你故事有結構",
+    "url": "https://www.vista.tw/blog/story-generator",
+    "date": "2026-06-26",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "marketer",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "故事有結構，學會它就能把經驗說得動人。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "discipline-beats-inspiration-ai-era",
+    "kind": "article",
+    "title": "靈感只能寫五百字，紀律才能寫十萬字：AI 時代，寫作為什麼更重要",
+    "url": "https://www.vista.tw/blog/discipline-beats-inspiration-ai-era",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "靈感撐不起長篇，紀律才能累積十萬字的產出。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-discipline-tools",
+    "kind": "article",
+    "title": "觀念聽過就忘？我把寫作紀律，做成了兩個你今天就能用的免費工具",
+    "url": "https://www.vista.tw/blog/writing-discipline-tools",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "用兩個免費工具，把寫作紀律變成每天可做的練習。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "future-press-release-tool",
+    "kind": "article",
+    "title": "與其逼自己想點子，不如先寫一篇來自未來的新聞稿",
+    "url": "https://www.vista.tw/blog/future-press-release-tool",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "先寫一篇來自未來的新聞稿，逼自己想清楚目標。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "tell-a-good-story-sell-yourself",
+    "kind": "article",
+    "title": "與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己",
+    "url": "https://www.vista.tw/blog/tell-a-good-story-sell-yourself",
+    "date": "2026-06-24",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "學會說好故事，比雕琢文筆更能讓人買單。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "imperfect-writing-is-precious",
+    "kind": "article",
+    "title": "寫得醜，反而珍貴：那些塗改的墨漬裡，藏著寫作的真相",
+    "url": "https://www.vista.tw/blog/imperfect-writing-is-precious",
+    "date": "2026-05-31",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "接受粗糙的草稿，從塗改與重寫中練出寫作力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "freewriting-five-minute-start",
+    "kind": "article",
+    "title": "自由書寫：精進寫作技巧的最低門檻，飯後 5 分鐘也能練習",
+    "url": "https://www.vista.tw/blog/freewriting-five-minute-start",
+    "date": "2026-05-25",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "飯後五分鐘的自由書寫，是門檻最低的入門練習。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "how-to-collect-creative-inspiration",
+    "kind": "article",
+    "title": "靈感是加分，能力才是本分：寫作教練主動收集創作靈感的九個場域與一套工作流",
+    "url": "https://www.vista.tw/blog/how-to-collect-creative-inspiration",
+    "date": "2026-05-24",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "用九個場域與四個觀察重點，建立長期可用的靈感庫。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-three-flats-bottleneck",
+    "kind": "article",
+    "title": "寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式",
+    "url": "https://www.vista.tw/blog/writing-three-flats-bottleneck",
+    "date": "2026-05-24",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace",
+      "author"
+    ],
+    "takeaway": "拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "writing-sense-of-audience-and-imagery",
+    "kind": "article",
+    "title": "寫作的兩個地基：對象感與畫面感，讓你的文字穿過螢幕、住進讀者腦海",
+    "url": "https://www.vista.tw/blog/writing-sense-of-audience-and-imagery",
+    "date": "2026-05-23",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "用對象感與畫面感，讓文字真正打動讀者。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "voicenotes-mcp-content-production-pipeline",
+    "kind": "article",
+    "title": "靈感不會等你：用 MCP 串接 Voicenotes 與內容產製 Skills，把語音變成文章的完整方法",
+    "url": "https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline",
+    "date": "2026-05-22",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用語音筆記串接 AI 技能，把錄音變成文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-content-production-system",
+    "kind": "article",
+    "title": "AI 時代真正拉開差距的，從來不是一問一答，而是建立內容產製系統",
+    "url": "https://www.vista.tw/blog/ai-content-production-system",
+    "date": "2026-05-10",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "建立內容產製系統，才拉得開與只會一問一答的差距。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "precise-data-storytelling-monetize-reports",
+    "kind": "article",
+    "title": "精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力",
+    "url": "https://www.vista.tw/blog/precise-data-storytelling-monetize-reports",
+    "date": "2026-04-27",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "structure"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "把報表數據講成商業故事，說服決策者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-copywriting-method",
+    "kind": "article",
+    "title": "AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼",
+    "url": "https://www.vista.tw/blog/ai-copywriting-method",
+    "date": "2026-04-23",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "用四步驟拆開文案結構，讓 AI 稿更有溫度。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "how-i-designed-ai-publish-pipeline",
+    "kind": "article",
+    "title": "我如何設計一套 AI 發布流水線：6 個階段，讓寫文章從 4 小時縮短到 40 分鐘",
+    "url": "https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline",
+    "date": "2026-03-15",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "把寫文章拆成六階段，讓 AI 分擔大半工序。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-feeling-content-irreplaceable",
+    "kind": "article",
+    "title": "當 AI 感文章滿天飛：你不是寫得不夠好，而是太容易被替代",
+    "url": "https://www.vista.tw/blog/ai-feeling-content-irreplaceable",
+    "date": "2026-02-24",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "認出 AI 感文章的成因，用工作流寫出辨識度。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "huang-huiru-short-writing-method",
+    "kind": "article",
+    "title": "黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來",
+    "url": "https://www.vista.tw/blog/huang-huiru-short-writing-method",
+    "date": "2026-02-20",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "professional"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "養素材池塘、設定座標，練出精練短文。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "claude-code-content-creation-workflow",
+    "kind": "article",
+    "title": "當 AI 不只幫你寫，還幫你研究、排版和發布：我用 Claude Code 打造的內容生產線",
+    "url": "https://www.vista.tw/blog/claude-code-content-creation-workflow",
+    "date": "2026-02-15",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "串接研究、寫作到發布，打造 AI 內容生產線。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-content-factory-system",
+    "kind": "article",
+    "title": "我用 AI 搭建一整條內容生產線：讓一篇文章自動變成六種產出",
+    "url": "https://www.vista.tw/blog/ai-content-factory-system",
+    "date": "2026-02-15",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "把一份內容系統化改寫成六種產出並多平臺發布。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-original-vs-curation",
+    "kind": "article",
+    "title": "AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南",
+    "url": "https://www.vista.tw/blog/ai-original-vs-curation",
+    "date": "2026-02-14",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "分辨搬運與原創，用深度與真實站穩個人內容。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-difficulty-breakthrough",
+    "kind": "article",
+    "title": "從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路",
+    "url": "https://www.vista.tw/blog/writing-difficulty-breakthrough",
+    "date": "2026-02-08",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "workplace",
+      "student",
+      "author"
+    ],
+    "takeaway": "把腦中網狀想法轉成讀者走得完的線性文章。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "twitter-to-x-long-form-writing",
+    "kind": "article",
+    "title": "從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺",
+    "url": "https://www.vista.tw/blog/twitter-to-x-long-form-writing",
+    "date": "2026-02-05",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "回頭經營長文，累積讀者對你的信任。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ulysses-ai-writing-workflow",
+    "kind": "article",
+    "title": "當 Ulysses 遇上 AI：我如何打造低摩擦的創作工作流",
+    "url": "https://www.vista.tw/blog/ulysses-ai-writing-workflow",
+    "date": "2026-01-31",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "搭配 Ulysses 與 AI，建立低摩擦的寫作流程。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "weekend-paper-writing-five-step-method",
+    "kind": "article",
+    "title": "週末完成論文初稿的秘密：從 Prof. David Stuckler 學到的「逆寫備料」五步流程",
+    "url": "https://www.vista.tw/blog/weekend-paper-writing-five-step-method",
+    "date": "2026-01-25",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "用逆寫備料五步流程，週末就完成論文初稿。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "journal-selection-strategy",
+    "kind": "article",
+    "title": "從選擇期刊到掌控學術命運：一套可複製的投稿策略",
+    "url": "https://www.vista.tw/blog/journal-selection-strategy",
+    "date": "2026-01-24",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "book"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "依目標與適配度選期刊，建立可複製的投稿策略。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "why-i-choose-ulysses-writing-app",
+    "kind": "article",
+    "title": "Ulysses 使用心得：一個作家為何告別工具焦慮，選擇 Ulysses 回歸簡單寫作",
+    "url": "https://www.vista.tw/blog/why-i-choose-ulysses-writing-app",
+    "date": "2026-01-24",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "放下工具焦慮，用簡單環境專心動筆。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-as-my-editor",
+    "kind": "article",
+    "title": "當 AI 成為我的編輯：一位創作者如何用 AI 找回被擱置多年的內容計畫",
+    "url": "https://www.vista.tw/blog/ai-as-my-editor",
+    "date": "2026-01-21",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "請 AI 擔任編輯，整理並復活擱置多年的舊稿。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ulysses-claude-mcp-writing-workflow",
+    "kind": "article",
+    "title": "Ulysses + Claude + MCP：打造 AI 驅動的智慧寫作系統，讓產出效率翻倍",
+    "url": "https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow",
+    "date": "2026-01-21",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "串接 Claude 與寫作軟體，打造 AI 驅動的寫作系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "copywriting-is-your-cashability",
+    "kind": "article",
+    "title": "文案力就是你的「鈔能力」：在把 ChatGPT 變神隊友之前，你得先讓自己變強",
+    "url": "https://www.vista.tw/blog/copywriting-is-your-cashability",
+    "date": "2026-01-19",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "ai"
+    ],
+    "roles": [
+      "marketer",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "先練好文案力，再讓 ChatGPT 成為你的助手。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "four-steps-copywriting-magic",
+    "kind": "article",
+    "title": "四步驟玩轉文案魔法",
+    "url": "https://www.vista.tw/blog/four-steps-copywriting-magic",
+    "date": "2026-01-12",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "用可複製的四步驟寫文案，而不是靠作文式發揮。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "chatgpt-writing-coach",
+    "kind": "article",
+    "title": "讓 ChatGPT 當你的寫作教練！五步驟啟動創作靈感",
+    "url": "https://www.vista.tw/blog/chatgpt-writing-coach",
+    "date": "2026-01-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator"
+    ],
+    "takeaway": "用五步驟讓 ChatGPT 擔任寫作教練並啟動靈感。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-copywriting-check-tool-release",
+    "kind": "article",
+    "title": "歡迎使用「Vista 文案健檢工具」",
+    "url": "https://www.vista.tw/blog/vista-copywriting-check-tool-release",
+    "date": "2026-01-11",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "ai"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "用文案健檢工具找出盲點，校準成能成交的文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "exclusive-interview-with-hansheng-radios-fb-news",
+    "kind": "article",
+    "title": "漢聲廣播電臺《FB 新鮮事》節目專訪：寫作教練 Vista 教你用 ChatGPT 寫出引人入勝的銷售文案",
+    "url": "https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news",
+    "date": "2025-10-26",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "ai"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "跟著寫作教練，用 ChatGPT 寫出引人入勝的銷售文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "do-you-want-to-build-a",
+    "kind": "article",
+    "title": "你想打造個人品牌嗎？可以從經營部落格開始",
+    "url": "https://www.vista.tw/blog/do-you-want-to-build-a",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "從經營部落格起步，累積個人品牌與長期影響力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "gather-inspiration-and-start-by-making",
+    "kind": "article",
+    "title": "搜集靈感，從善用 ChatGPT 開始",
+    "url": "https://www.vista.tw/blog/gather-inspiration-and-start-by-making",
+    "date": "2025-10-24",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用 ChatGPT 協助搜集與延伸寫作靈感。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "collaborate-with-ai-to-write-an",
+    "kind": "article",
+    "title": "與AI協作寫一篇充滿乾貨的精彩文章吧！",
+    "url": "https://www.vista.tw/blog/collaborate-with-ai-to-write-an",
+    "date": "2025-08-22",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "示範如何一步步與 AI 協作，寫出內容紮實的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-is-not-your-master-but-the",
+    "kind": "article",
+    "title": "AI 不是你的主子，而是靈感的副手：莫言用 AI 寫詩的啟示",
+    "url": "https://www.vista.tw/blog/ai-is-not-your-master-but-the",
+    "date": "2025-07-14",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "把 AI 當成靈感副手，而不是代筆者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "food-marketing-make-good-use-of",
+    "kind": "article",
+    "title": "食品行銷，善用 AI 說故事",
+    "url": "https://www.vista.tw/blog/food-marketing-make-good-use-of",
+    "date": "2025-06-09",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "ai"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用 AI 協助食品品牌發想並寫出行銷故事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "when-ai-becomes-a-writing-assistant-my",
+    "kind": "article",
+    "title": "當 AI 成為寫作助手：我的真實體驗與未來展望",
+    "url": "https://www.vista.tw/blog/when-ai-becomes-a-writing-assistant-my",
+    "date": "2025-03-01",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "專業寫作教練分享與 AI 協作寫作的真實經驗。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "interview-note-taking-tips-for-novice-reporters",
+    "kind": "article",
+    "title": "給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導",
+    "url": "https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters",
+    "date": "2025-02-02",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ideas"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "takeaway": "採訪時以終為始記錄，並把筆記轉成深度報導。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "must-learn-writing-strategies-in-2025-how",
+    "kind": "article",
+    "title": "2025 年必學的寫作策略：如何讓你的內容脫穎而出？",
+    "url": "https://www.vista.tw/blog/must-learn-writing-strategies-in-2025-how",
+    "date": "2025-02-02",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "掌握最新寫作策略，讓內容在競爭中脫穎而出。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "can-you-use-ai-to-write",
+    "kind": "article",
+    "title": "你會用 AI 寫作嗎",
+    "url": "https://www.vista.tw/blog/can-you-use-ai-to-write",
+    "date": "2025-02-01",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "用角色設定與精準提問，讓 AI 成為寫作夥伴。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "grasp-the-five-directions-and-write",
+    "kind": "article",
+    "title": "把握五個方向，寫出吸引人的商品文案",
+    "url": "https://www.vista.tw/blog/grasp-the-five-directions-and-write",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "從五個方向寫出讓人想買的商品文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-improve-writing-skills",
+    "kind": "article",
+    "title": "如何提升寫作能力？",
+    "url": "https://www.vista.tw/blog/how-to-improve-writing-skills",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "先求通順表達，再逐步練習提升寫作能力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-good-column",
+    "kind": "article",
+    "title": "如何寫好一篇專欄？",
+    "url": "https://www.vista.tw/blog/how-to-write-a-good-column",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "professional"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "掌握專欄的三個基本要素，寫出有觀點的專欄。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "step-out-of-your-comfort-zone-1",
+    "kind": "article",
+    "title": "踏出舒適圈，挑戰更多元的寫作型態與風格",
+    "url": "https://www.vista.tw/blog/step-out-of-your-comfort-zone-1",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用說故事強化認知，嘗試更多元的寫作型態。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "queen-of-copywriting-li-xinpin-write",
+    "kind": "article",
+    "title": "「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好",
+    "url": "https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "ideas"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "從文案天后的訪談，學習如何寫出獨特觀點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "understanding-copywriting-starting-from-form-attributes",
+    "kind": "article",
+    "title": "認識文案：從形式、屬性與使用時機談起",
+    "url": "https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "認識文案的形式、屬性與適合的使用時機。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-leverage-skillfully-to-write",
+    "kind": "article",
+    "title": "巧妙運用「槓桿」來寫作",
+    "url": "https://www.vista.tw/blog/use-leverage-skillfully-to-write",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "借用槓桿概念，放大長年寫作累積的成果。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-good-copy-starts-with-understanding",
+    "kind": "article",
+    "title": "寫出好文案，從理解目標受眾開始",
+    "url": "https://www.vista.tw/blog/writing-good-copy-starts-with-understanding",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "寫商品文案先理解受眾困擾，而不是堆砌規格。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "before-you-start-writing-develop-a",
+    "kind": "article",
+    "title": "動筆寫作前，請先擬定內容策略",
+    "url": "https://www.vista.tw/blog/before-you-start-writing-develop-a",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "動筆前先訂內容策略，說清楚目的與讀者。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "building-workplace-writing-skills-starts-with",
+    "kind": "article",
+    "title": "打造職場寫作力，從做筆記開始",
+    "url": "https://www.vista.tw/blog/building-workplace-writing-skills-starts-with",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ideas"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "takeaway": "從做筆記練起，簡明記錄會議與講座重點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-three-stages-to-create-an",
+    "kind": "article",
+    "title": "運用三個階段，打造 SEO 思維的內容策略",
+    "url": "https://www.vista.tw/blog/use-three-stages-to-create-an",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用三個階段建立 SEO 思維的內容策略。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "have-the-courage-to-express-your",
+    "kind": "article",
+    "title": "勇於表達觀點，讓文章擲地有聲",
+    "url": "https://www.vista.tw/blog/have-the-courage-to-express-your",
+    "date": "2025-01-25",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "勇於表達觀點，文章才有分量。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "earning-3-million-a-year-lets",
+    "kind": "article",
+    "title": "年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國",
+    "url": "https://www.vista.tw/blog/earning-3-million-a-year-lets",
+    "date": "2024-08-25",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "拆解 Ben Thompson 如何靠寫作與訂閱經營事業。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-note-taking-tools-to-thinking-framework",
+    "kind": "article",
+    "title": "從筆記工具到思維架構：打造真正屬於你的筆記系統",
+    "url": "https://www.vista.tw/blog/from-note-taking-tools-to-thinking-framework",
+    "date": "2024-07-26",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "takeaway": "從工具轉到思維，建立屬於自己的筆記系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-food-notes-to",
+    "kind": "article",
+    "title": "食記該怎麼寫才能引人入勝",
+    "url": "https://www.vista.tw/blog/how-to-write-food-notes-to",
+    "date": "2024-07-23",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "structure"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "寫食記先想受眾，再用細節讓人想按圖索驥。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-the-card-box-note-taking-method",
+    "kind": "article",
+    "title": "運用卡片盒筆記法來創造知識複利",
+    "url": "https://www.vista.tw/blog/use-the-card-box-note-taking-method",
+    "date": "2024-07-22",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "student"
+    ],
+    "takeaway": "用卡片盒筆記法累積知識，轉成寫作素材。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-reflection-memos",
+    "kind": "article",
+    "title": "善用反思備忘錄，寫出精采的聽講筆記",
+    "url": "https://www.vista.tw/blog/make-good-use-of-reflection-memos",
+    "date": "2024-07-21",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "content"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "用反思備忘錄，把聽講筆記寫成精采的心得。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "discover-the-power-of-words-let",
+    "kind": "article",
+    "title": "探索文字的力量：讓你的故事感動全世界",
+    "url": "https://www.vista.tw/blog/discover-the-power-of-words-let",
+    "date": "2024-05-18",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "示範社群故事文案的寫作要點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "draw-materials-from-daily-life-and",
+    "kind": "article",
+    "title": "從日常生活中取材，享受寫作帶來的樂趣",
+    "url": "https://www.vista.tw/blog/draw-materials-from-daily-life-and",
+    "date": "2024-04-24",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "從日常生活取材，把想法與情感轉成文字。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "a-fantastic-journey-at-the-tip",
+    "kind": "article",
+    "title": "筆尖下的奇幻旅程：如何寫出生動的旅遊心得",
+    "url": "https://www.vista.tw/blog/a-fantastic-journey-at-the-tip",
+    "date": "2024-04-07",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "structure"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用生動細節寫出讓人想出發的旅遊心得。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-power-of-visuals-make-your",
+    "kind": "article",
+    "title": "視覺的力量：讓你的知識性文章更生動有趣",
+    "url": "https://www.vista.tw/blog/the-power-of-visuals-make-your",
+    "date": "2024-04-05",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用圖像與視覺元素，讓知識性文章更好讀。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "increase-your-luck-area-through-writing",
+    "kind": "article",
+    "title": "透過寫作，增加你的運氣面積",
+    "url": "https://www.vista.tw/blog/increase-your-luck-area-through-writing",
+    "date": "2024-03-28",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用 Naval 的觀點，看寫作如何增加被機會找到的機率。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "create-a-vivid-writing-scene-starting",
+    "kind": "article",
+    "title": "營造生動的寫作場景，從精心鋪陳細節開始",
+    "url": "https://www.vista.tw/blog/create-a-vivid-writing-scene-starting",
+    "date": "2024-03-27",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "鋪陳場景與細節，讓文字有畫面。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "improving-writing-skills-starts-with-building",
+    "kind": "article",
+    "title": "提升寫作能力，從打造輸入與輸出系統開始",
+    "url": "https://www.vista.tw/blog/improving-writing-skills-starts-with-building",
+    "date": "2024-03-24",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "建立輸入與輸出系統，穩定提升寫作能力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-touching-reading",
+    "kind": "article",
+    "title": "如何寫一篇讓人有感的讀書心得",
+    "url": "https://www.vista.tw/blog/how-to-write-a-touching-reading",
+    "date": "2024-03-18",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "寫讀書心得時，與書對話並寫出個人觀點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "best-selling-author-teaches-you-to-become",
+    "kind": "article",
+    "title": "暢銷書作家教你成為AI文案寫作高手",
+    "url": "https://www.vista.tw/blog/best-selling-author-teaches-you-to-become",
+    "date": "2024-03-17",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "學會與 AI 有效溝通，寫出更好的文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-four-methods-to-help-you",
+    "kind": "article",
+    "title": "掌握四個方法，幫助你有效率地寫作",
+    "url": "https://www.vista.tw/blog/master-four-methods-to-help-you",
+    "date": "2024-03-13",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "用四個方法搭配 AI，提升寫作效率。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "creating-wealth-with-words-whats-the",
+    "kind": "article",
+    "title": "文字創富：出書有什麼魅力？",
+    "url": "https://www.vista.tw/blog/creating-wealth-with-words-whats-the",
+    "date": "2024-03-10",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author",
+      "creator"
+    ],
+    "takeaway": "認識出版對作者的價值，再決定要不要出書。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-copy-for-real",
+    "kind": "article",
+    "title": "房地產廣告傳單的文案該怎麼寫",
+    "url": "https://www.vista.tw/blog/how-to-write-copy-for-real",
+    "date": "2024-03-04",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "掌握房地產傳單的文案寫法，兩秒內抓住路人。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "written-before-the-start-of-the",
+    "kind": "article",
+    "title": "寫在「七天閃電寫作營」開營之前：讓我們從建立正確的寫作心態開始",
+    "url": "https://www.vista.tw/blog/written-before-the-start-of-the",
+    "date": "2024-03-04",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator"
+    ],
+    "takeaway": "寫作前先建立正確心態，比技巧更重要。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "unlocking-creativity-how-to-use-ai",
+    "kind": "article",
+    "title": "解鎖創意：如何運用AI工具輔助創作",
+    "url": "https://www.vista.tw/blog/unlocking-creativity-how-to-use-ai",
+    "date": "2024-03-03",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "運用 AI 工具輔助發想與創作。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-fast-and-efficient-writing-technique",
+    "kind": "article",
+    "title": "Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章",
+    "url": "https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique",
+    "date": "2024-03-02",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用固定流程，半小時寫完一篇部落格文章。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "improving-writing-through-lateral-thinking-a",
+    "kind": "article",
+    "title": "透過水平思考精進寫作：來一場思維的冒險",
+    "url": "https://www.vista.tw/blog/improving-writing-through-lateral-thinking-a",
+    "date": "2024-03-01",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用水平思考打破慣性，找到新的寫作角度。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-the-details-of-writing-starting",
+    "kind": "article",
+    "title": "掌握寫作的細節，從雕琢顆粒感與層次感開始",
+    "url": "https://www.vista.tw/blog/master-the-details-of-writing-starting",
+    "date": "2024-02-29",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "用細節的顆粒感與層次感，讓文字更立體。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "workplace-revolution-build-an-impeccable-resume",
+    "kind": "article",
+    "title": "職場革命：運用ChatGPT打造無懈可擊的履歷",
+    "url": "https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume",
+    "date": "2024-02-15",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ai"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "用 ChatGPT 協助釐清目標，寫出有競爭力的履歷。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "unlock-inspiration-find-your-writing-theme",
+    "kind": "article",
+    "title": "解鎖靈感：找到你的寫作主題和方向",
+    "url": "https://www.vista.tw/blog/unlock-inspiration-find-your-writing-theme",
+    "date": "2024-02-12",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "從興趣與經驗中，找到寫作主題與方向。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "courage-on-the-tip-of-the",
+    "kind": "article",
+    "title": "筆尖上的勇氣：破解寫作恐懼，找回創作初心",
+    "url": "https://www.vista.tw/blog/courage-on-the-tip-of-the",
+    "date": "2024-02-11",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "面對空白頁的恐懼，用小步驟找回創作初心。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "dancing-under-the-pen-a-practical",
+    "kind": "article",
+    "title": "筆尖下的舞蹈：養成寫作習慣的實用指南",
+    "url": "https://www.vista.tw/blog/dancing-under-the-pen-a-practical",
+    "date": "2024-02-10",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "用具體做法養成每天寫作的習慣。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "lay-the-foundation-for-writing-progress",
+    "kind": "article",
+    "title": "奠定寫作進步的基石，從自律與刻意練習開始",
+    "url": "https://www.vista.tw/blog/lay-the-foundation-for-writing-progress",
+    "date": "2024-02-09",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator"
+    ],
+    "takeaway": "以自律與刻意練習，奠定寫作進步的基礎。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-opening-copy-create",
+    "kind": "article",
+    "title": "開幕文案該如何寫？打造無法抗拒的慶典誘惑",
+    "url": "https://www.vista.tw/blog/how-to-write-opening-copy-create",
+    "date": "2024-02-08",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用細節與誘因，寫出讓人想到場的開幕貼文。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "media-person-zhu-shujuan-from-writing-1",
+    "kind": "article",
+    "title": "媒體人朱淑娟：從寫作到經營，如何成為專業型的記者",
+    "url": "https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1",
+    "date": "2024-02-01",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "career"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "了解記者如何從寫作走到經營，成為專業工作者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-punctuation-marks-1",
+    "kind": "article",
+    "title": "善用標點符號，強化銷售宣傳",
+    "url": "https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1",
+    "date": "2024-01-29",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "善用標點符號，強化文案的節奏與說服力。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "enhance-punctuation-to-make-your-article",
+    "kind": "article",
+    "title": "強化標點符號，讓您的文章讀起來更鏗鏘有力",
+    "url": "https://www.vista.tw/blog/enhance-punctuation-to-make-your-article",
+    "date": "2024-01-19",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "換用不同標點，讓文章讀起來更有力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "when-writing-social-posts-dont-forget",
+    "kind": "article",
+    "title": "撰寫社群貼文，別忘了情感連結與品牌融入",
+    "url": "https://www.vista.tw/blog/when-writing-social-posts-dont-forget",
+    "date": "2024-01-19",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "社群貼文要加入情感連結，並自然融入品牌。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-curiosity-curiosity-1",
+    "kind": "article",
+    "title": "善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄",
+    "url": "https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity-1",
+    "date": "2024-01-18",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "student",
+      "creator"
+    ],
+    "takeaway": "用求知心、好奇心與同理心，寫出吸睛的活動紀錄。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-eight-steps-to-help-you",
+    "kind": "article",
+    "title": "掌握八個步驟，協助您寫出爆紅文章",
+    "url": "https://www.vista.tw/blog/master-eight-steps-to-help-you",
+    "date": "2023-11-26",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "照八個步驟，打造有機會爆紅的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-the-content-calendar-with-template",
+    "kind": "article",
+    "title": "活用內容行事曆（附模板），為您的內容策略找到方向",
+    "url": "https://www.vista.tw/blog/use-the-content-calendar-with-template",
+    "date": "2023-11-21",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用內容行事曆規劃發文節奏，附模板。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-five-basic-principles-to-help",
+    "kind": "article",
+    "title": "掌握五個基本原則，幫你寫出一篇吸睛的新聞稿",
+    "url": "https://www.vista.tw/blog/master-five-basic-principles-to-help",
+    "date": "2023-10-15",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "掌握五個原則，寫出媒體願意採用的新聞稿。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "zhong-ting-chairman-of-china-self-media",
+    "kind": "article",
+    "title": "中華自媒體暨部落客協會理事長鍾婷談AI自媒體創作",
+    "url": "https://www.vista.tw/blog/zhong-ting-chairman-of-china-self-media",
+    "date": "2023-08-08",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "了解 AI 如何改變自媒體的創作與經營。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "huang-huiru-long-form-writing-method",
+    "kind": "article",
+    "title": "前《康健》雜誌總編輯黃惠如談長篇文章的寫作方法",
+    "url": "https://www.vista.tw/blog/huang-huiru-long-form-writing-method",
+    "date": "2023-07-23",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "professional"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "拆解長篇文章的寫作方法與結構安排。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "finding-the-focus-of-life-and",
+    "kind": "article",
+    "title": "尋找生活重心，擁抱寫作從建立儀式感開始",
+    "url": "https://www.vista.tw/blog/finding-the-focus-of-life-and",
+    "date": "2023-07-10",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "用寫作儀式感建立生活重心，讓動筆變穩定。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "eating-history-podcast-host-zhan-haoyu",
+    "kind": "article",
+    "title": "《吃史》Podcast節目主持人詹皓宇談如何運用「九宮格思考法」構思故事",
+    "url": "https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu",
+    "date": "2023-07-08",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "用九宮格思考法構思故事與內容。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-create-a-personal-writing",
+    "kind": "article",
+    "title": "如何營造個人的寫作風格",
+    "url": "https://www.vista.tw/blog/how-to-create-a-personal-writing",
+    "date": "2023-07-01",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "透過多看、多聽、多想，營造自己的寫作風格。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-first-lesson-in-copywriting-utilizing",
+    "kind": "article",
+    "title": "文案寫作的第一課：活用FAB銷售法則",
+    "url": "https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing",
+    "date": "2023-06-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "用 FAB 銷售法則，寫出第一份像樣的商品文案。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "content-creation-starts-with-thinking-observation",
+    "kind": "article",
+    "title": "內容創作，從思考、觀摩與大量練習開始",
+    "url": "https://www.vista.tw/blog/content-creation-starts-with-thinking-observation",
+    "date": "2023-06-26",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "內容創作從思考、觀摩與大量練習開始。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "write-about-workplace-competitiveness-cleverly-use-1",
+    "kind": "article",
+    "title": "寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫",
+    "url": "https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use-1",
+    "date": "2023-06-25",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "copywriting"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "用黃金三角法則，寫好商務郵件與提案企畫。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "want-to-learn-to-write-well-1",
+    "kind": "article",
+    "title": "想學好寫作？請小心避免這三個盲點",
+    "url": "https://www.vista.tw/blog/want-to-learn-to-write-well-1",
+    "date": "2023-06-25",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "避開三個常見盲點，寫作學習才不走冤枉路。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-create-an-effective-writing",
+    "kind": "article",
+    "title": "如何建立有效的寫作流程",
+    "url": "https://www.vista.tw/blog/how-to-create-an-effective-writing",
+    "date": "2023-01-10",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "建立有效的寫作流程，把感受與場景寫給讀者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-submit-a-proposal-to",
+    "kind": "article",
+    "title": "如何向出版社提案一次就成功？",
+    "url": "https://www.vista.tw/blog/how-to-submit-a-proposal-to",
+    "date": "2022-11-15",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author"
+    ],
+    "takeaway": "了解編輯想看什麼，向出版社提案才容易成功。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "create-everlasting-content-and-leverage-content",
+    "kind": "article",
+    "title": "打造長青內容，發揮內容行銷影響力",
+    "url": "https://www.vista.tw/blog/create-everlasting-content-and-leverage-content",
+    "date": "2022-11-14",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "打造長青內容，讓文章長期被搜尋找到。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "do-you-need-to-make-an",
+    "kind": "article",
+    "title": "寫作前是否要先擬定大綱？",
+    "url": "https://www.vista.tw/blog/do-you-need-to-make-an",
+    "date": "2022-11-05",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "takeaway": "大綱是為了確立方向，不必拘泥格式。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-great-opening",
+    "kind": "article",
+    "title": "如何寫出一個精彩的開場白？",
+    "url": "https://www.vista.tw/blog/how-to-write-a-great-opening",
+    "date": "2022-10-23",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "copywriting"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "把開場白當成邀請函，用它抓住讀者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "say-goodbye-to-original-inheritance-transference",
+    "kind": "article",
+    "title": "告別「起承轉合」，善用四個邏輯寫出吸睛的商品文案",
+    "url": "https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference",
+    "date": "2022-09-29",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "告別起承轉合，用四種邏輯寫商品文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "write-a-touching-title-to-catch",
+    "kind": "article",
+    "title": "寫出有感標題，巧妙抓住眼球",
+    "url": "https://www.vista.tw/blog/write-a-touching-title-to-catch",
+    "date": "2022-09-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "寫出有感標題，抓住讀者眼球。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-skills-that-every-office-worker",
+    "kind": "article",
+    "title": "上班族都應該具備的「寫作力」",
+    "url": "https://www.vista.tw/blog/writing-skills-that-every-office-worker",
+    "date": "2022-09-26",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "start"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "上班族需要寫作力，這是職場溝通的核心能力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-full-use-of-title-elements-1",
+    "kind": "article",
+    "title": "活用標題元素，寫出讓人過目不忘的好文章",
+    "url": "https://www.vista.tw/blog/make-full-use-of-title-elements-1",
+    "date": "2022-09-09",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "活用標題元素，寫出讓人過目不忘的標題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "poor-writing-try-to-create-sparkling-1",
+    "kind": "article",
+    "title": "文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光",
+    "url": "https://www.vista.tw/blog/poor-writing-try-to-create-sparkling-1",
+    "date": "2022-08-25",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "文筆普通時，用閃閃發光的細節抓住讀者。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "use-the-echo-method-to-help-1",
+    "kind": "article",
+    "title": "活用「回音法」，幫助您寫出精彩的文章",
+    "url": "https://www.vista.tw/blog/use-the-echo-method-to-help-1",
+    "date": "2022-08-09",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "用回音法仿寫學習對象，練出自己的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "a-guide-to-running-a-blog",
+    "kind": "article",
+    "title": "給新手的部落格經營指南",
+    "url": "https://www.vista.tw/blog/a-guide-to-running-a-blog",
+    "date": "2022-08-01",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "新手經營部落格前，先做好市場區隔與定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-brand-story",
+    "kind": "article",
+    "title": "品牌故事怎麼寫？4 大原則、5 個步驟與感人範例",
+    "url": "https://www.vista.tw/blog/how-to-write-a-brand-story",
+    "date": "2022-07-31",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用四原則與五步驟，寫出真實動人的品牌故事。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "use-stories-to-package-facts-to",
+    "kind": "article",
+    "title": "用故事包裝事實吸引消費者：向 BBC 專業故事團隊學內容行銷",
+    "url": "https://www.vista.tw/blog/use-stories-to-package-facts-to",
+    "date": "2022-07-30",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "向 BBC 故事團隊學習，用故事包裝事實。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "can-you-organize-inspiration-vista-teaches",
+    "kind": "article",
+    "title": "你會組織靈感嗎？Vista教你打造靈感資料庫",
+    "url": "https://www.vista.tw/blog/can-you-organize-inspiration-vista-teaches",
+    "date": "2022-06-10",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "建立靈感資料庫，讓素材隨時可取用。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-do-seo-from-scratch",
+    "kind": "article",
+    "title": "如何從零開始做SEO",
+    "url": "https://www.vista.tw/blog/how-to-do-seo-from-scratch",
+    "date": "2022-06-05",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "從換位思考與搜尋關鍵字出發，從零做 SEO。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-the-five-steps-to-write-1",
+    "kind": "article",
+    "title": "掌握五個步驟，寫出超好賣的文案",
+    "url": "https://www.vista.tw/blog/master-the-five-steps-to-write-1",
+    "date": "2022-06-05",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "從顧客需求出發，用五個步驟寫出好賣的文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "managing-corporate-self-media-starts-from-becoming-1",
+    "kind": "article",
+    "title": "經營企業自媒體，從化身「成長編輯」開始",
+    "url": "https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1",
+    "date": "2022-06-05",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "了解成長編輯的角色，用編輯思維經營企業自媒體。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-podcasts-to",
+    "kind": "article",
+    "title": "善用Podcast助攻，鎖定目標受眾說一個好故事",
+    "url": "https://www.vista.tw/blog/make-good-use-of-podcasts-to",
+    "date": "2022-05-30",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "鎖定目標受眾，用 Podcast 說一個好故事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "want-to-write-great-social-posts-1",
+    "kind": "article",
+    "title": "想寫出精彩的社群貼文？請先制定社群媒體的內容策略",
+    "url": "https://www.vista.tw/blog/want-to-write-great-social-posts-1",
+    "date": "2022-05-07",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "先訂社群內容策略，再產出精彩貼文。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-first-lesson-in-content-creation",
+    "kind": "article",
+    "title": "內容創作的第一堂課：先求有再求好，勇於輸出與分享",
+    "url": "https://www.vista.tw/blog/the-first-lesson-in-content-creation",
+    "date": "2022-04-10",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "先求有再求好，勇於輸出與分享。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "to-promote-content-marketing-start-by",
+    "kind": "article",
+    "title": "推動內容行銷，先從打造支柱內容開始",
+    "url": "https://www.vista.tw/blog/to-promote-content-marketing-start-by",
+    "date": "2022-04-10",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "打造支柱內容頁，完整解答潛在客戶的搜尋問題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "publish-your-own-book-and-use",
+    "kind": "article",
+    "title": "出版自己的書，當名片對外自我介紹",
+    "url": "https://www.vista.tw/blog/publish-your-own-book-and-use",
+    "date": "2021-12-13",
+    "creator": "vista",
+    "stations": [
+      "book",
+      "career"
+    ],
+    "roles": [
+      "author",
+      "workplace"
+    ],
+    "takeaway": "用出版自己的書當名片，建立對外的專業身分。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pollys-slash-path-podcast-interview-vistas",
+    "kind": "article",
+    "title": "《波莉的斜槓路》Podcast專訪：Vista的寫作職人路",
+    "url": "https://www.vista.tw/blog/pollys-slash-path-podcast-interview-vistas",
+    "date": "2021-11-12",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "了解寫作職人的轉型路徑與接案經驗。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reporteristics-class-taught-by-the-department",
+    "kind": "article",
+    "title": "真理大學台文系「報導文學」授課：如何練就採訪報導好本領？",
+    "url": "https://www.vista.tw/blog/reporteristics-class-taught-by-the-department",
+    "date": "2021-10-20",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "structure"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "學習人物報導的規劃、採訪與寫作要領。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-why-publish-an",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：為何要發行電子報",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-why-publish-an",
+    "date": "2021-08-15",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "說明為何要發行電子報，以及起步的想法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-five-tips-for",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：寫好文案的五個訣竅",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for",
+    "date": "2021-07-25",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用五個訣竅，讓文案更吸睛。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-make-good-use",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：善用心智圖規劃寫作架構",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-make-good-use",
+    "date": "2021-06-28",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "用心智圖規劃文章架構。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-write-your-own",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：寫自己的故事",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-write-your-own",
+    "date": "2021-06-24",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "學會把自己的經歷寫成故事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vesta-cocoon-diaries-how-to-submit",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：如何投稿給媒體",
+    "url": "https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit",
+    "date": "2021-06-14",
+    "creator": "vista",
+    "stations": [
+      "book",
+      "professional"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "了解如何向媒體投稿並被採用。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "josie-coffee-salon-podcast-interview-vista",
+    "kind": "article",
+    "title": "「喬西咖啡沙龍」Podcast專訪：Vista談如何在日常中培養寫作力？為何寫作是各行各業必備能力？",
+    "url": "https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista",
+    "date": "2021-05-01",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "takeaway": "從日常培養寫作力，理解為何各行各業都需要寫作。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "seo-tips-start-with-optimizing-titles",
+    "kind": "article",
+    "title": "SEO入門技巧：從優化標題和調整文字排版開始",
+    "url": "https://www.vista.tw/blog/seo-tips-start-with-optimizing-titles",
+    "date": "2021-03-02",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "從優化標題與調整排版開始做 SEO。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-about-us-start",
+    "kind": "article",
+    "title": "「關於我們」該怎麼寫？從好好說個品牌故事開始",
+    "url": "https://www.vista.tw/blog/how-to-write-about-us-start",
+    "date": "2020-02-23",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用品牌故事寫好關於我們頁面。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "three-steps-to-easily-produce-high-quality",
+    "kind": "article",
+    "title": "三個步驟，輕鬆產製高質感內容：我從《內容感動行銷》學到的寫作技巧",
+    "url": "https://www.vista.tw/blog/three-steps-to-easily-produce-high-quality",
+    "date": "2019-12-04",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用三個步驟，製作高質感的內容。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "marketing-with-stories-sells-anything",
+    "kind": "article",
+    "title": "行銷靠故事，賣什麼都狂銷",
+    "url": "https://www.vista.tw/blog/marketing-with-stories-sells-anything",
+    "date": "2019-09-20",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "用故事行銷，讓消費者因共鳴而購買。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "improving-description-skills-learn-from-banana",
+    "kind": "article",
+    "title": "增進描寫的技巧：師法吉本芭娜娜，在讀者腦海中創造空間感",
+    "url": "https://www.vista.tw/blog/improving-description-skills-learn-from-banana",
+    "date": "2019-05-03",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "學習在讀者腦海中營造空間感的描寫技巧。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-eye-catching-line-messages-starts-with",
+    "kind": "article",
+    "title": "撰寫吸睛的LINE@訊息，從淬煉獨特價值主張開始",
+    "url": "https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with",
+    "date": "2019-04-11",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "撰寫吸睛的 LINE@ 訊息，先淬煉價值主張。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "want-to-write-a-book-this",
+    "kind": "article",
+    "title": "想出書嗎？這個出版界的Kickstarter平臺可以幫你搞定！",
+    "url": "https://www.vista.tw/blog/want-to-write-a-book-this",
+    "date": "2019-04-06",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author"
+    ],
+    "takeaway": "認識出版界的集資平臺，協助實現出書計畫。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "capture-readers-attention-from-copywriting-and",
+    "kind": "article",
+    "title": "從文案中抓住讀者的目光，創造文字的價值",
+    "url": "https://www.vista.tw/blog/capture-readers-attention-from-copywriting-and",
+    "date": "2019-03-24",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "從抓住讀者目光開始，創造文字價值。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "add-flavor-to-your-writing-starting",
+    "kind": "article",
+    "title": "為您的寫作增添風味，從運用譬喻、掌握細節開始",
+    "url": "https://www.vista.tw/blog/add-flavor-to-your-writing-starting",
+    "date": "2019-02-28",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "structure"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "運用譬喻與細節，為寫作增添風味。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-promotional-copy-for",
+    "kind": "article",
+    "title": "線上課程的宣傳文案，該怎麼寫才吸睛？",
+    "url": "https://www.vista.tw/blog/how-to-write-promotional-copy-for",
+    "date": "2019-02-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用具體利益與痛點，寫出線上課程宣傳文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-art-of-subscripting-eye-catching-copywriting",
+    "kind": "article",
+    "title": "吸睛文案下標術：從設定議題主軸，營造畫面感開始",
+    "url": "https://www.vista.tw/blog/the-art-of-subscripting-eye-catching-copywriting",
+    "date": "2019-02-20",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "設定議題主軸並營造畫面感，寫出吸睛標題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-three-keys-to-make-your",
+    "kind": "article",
+    "title": "掌握三個關鍵，讓您的電子報更具吸引力",
+    "url": "https://www.vista.tw/blog/master-three-keys-to-make-your",
+    "date": "2019-02-06",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "掌握三個關鍵，讓電子報更具吸引力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "teaching-primary-school-students-to-write",
+    "kind": "article",
+    "title": "教小學生寫作文，讓我體會三個寫作的原則",
+    "url": "https://www.vista.tw/blog/teaching-primary-school-students-to-write",
+    "date": "2019-01-28",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "從教小學生寫作文，體會三個寫作原則。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "want-to-fulfill-your-publishing-dream",
+    "kind": "article",
+    "title": "想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相",
+    "url": "https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream",
+    "date": "2019-01-24",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author"
+    ],
+    "takeaway": "出書前先理解潛在讀者、試寫內容並評估賣相。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-key-points-that-must-be",
+    "kind": "article",
+    "title": "寫作必須注意的重點，從展現具體利益、勾引讀者產生興趣開始",
+    "url": "https://www.vista.tw/blog/the-key-points-that-must-be",
+    "date": "2019-01-22",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "展現具體利益並勾起興趣，讓讀者想繼續讀。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "avoid-these-three-landmines-to-make",
+    "kind": "article",
+    "title": "避踩三大地雷，讓您的美食文章標題更吸睛",
+    "url": "https://www.vista.tw/blog/avoid-these-three-landmines-to-make",
+    "date": "2019-01-14",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "避開三個地雷，讓美食文章標題更吸睛。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-make-the-article-more",
+    "kind": "article",
+    "title": "如何讓文章更有內涵？以利他為核心，透過書寫傳遞價值",
+    "url": "https://www.vista.tw/blog/how-to-make-the-article-more",
+    "date": "2018-12-27",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "以利他為核心，透過書寫傳遞價值。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "take-stock-of-development-history-concepts",
+    "kind": "article",
+    "title": "盤點發展沿革、理念願景與價值主張，輕鬆寫出吸睛的公司簡介",
+    "url": "https://www.vista.tw/blog/take-stock-of-development-history-concepts",
+    "date": "2018-12-16",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "professional"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "盤點沿革、願景與價值主張，寫出吸睛的公司簡介。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lesson-1-of-pr-activities-master",
+    "kind": "article",
+    "title": "公關活動第一課：掌握媒體偏好，寫出更具吸引力的採訪通知",
+    "url": "https://www.vista.tw/blog/lesson-1-of-pr-activities-master",
+    "date": "2018-08-16",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "掌握媒體偏好，寫出更吸引人的採訪通知。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-ability-in-the-workplace-is",
+    "kind": "article",
+    "title": "職場寫作力，就是你的超能力",
+    "url": "https://www.vista.tw/blog/writing-ability-in-the-workplace-is",
+    "date": "2018-07-24",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "takeaway": "用對方想聽的角度寫作，別只說自己想說的。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "to-celebrity-chef-anthony-borden-learns",
+    "kind": "article",
+    "title": "向名廚安東尼．波登學內容行銷，用五個方法說出好故事",
+    "url": "https://www.vista.tw/blog/to-celebrity-chef-anthony-borden-learns",
+    "date": "2018-06-18",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "向名廚波登學五個方法，說出好故事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-make-the-headlines-on",
+    "kind": "article",
+    "title": "如何登上LINE Today的頭條？設計師以親身經歷，教你寫出爆紅文章必須掌握的六大重點",
+    "url": "https://www.vista.tw/blog/how-to-make-the-headlines-on",
+    "date": "2018-05-24",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用六個重點，寫出能登上 LINE Today 的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "a-new-tool-to-improve-your",
+    "kind": "article",
+    "title": "提升自然搜尋排名新利器：善用主題群集（Topic Cluster），凝聚你的內容力",
+    "url": "https://www.vista.tw/blog/a-new-tool-to-improve-your",
+    "date": "2018-04-19",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用主題群集組織內容，提升自然搜尋排名。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "improving-the-click-through-rate-of-articles",
+    "kind": "article",
+    "title": "提昇Medium平臺的文章點閱率：從標籤管理、關鍵字優化到社群經營",
+    "url": "https://www.vista.tw/blog/improving-the-click-through-rate-of-articles",
+    "date": "2018-04-17",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "管理標籤並優化關鍵字，提高 Medium 文章點閱。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "carefully-create-popular-articles-grasp-the",
+    "kind": "article",
+    "title": "精心打造爆款文章：掌握熱點與焦點，讓自己的作品被看見",
+    "url": "https://www.vista.tw/blog/carefully-create-popular-articles-grasp-the",
+    "date": "2018-03-26",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "掌握熱點與焦點，讓作品被看見。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-issue-packaging",
+    "kind": "article",
+    "title": "善用議題包裝和素人推文，你也能寫出讓網友鼎力支持的業配文",
+    "url": "https://www.vista.tw/blog/make-good-use-of-issue-packaging",
+    "date": "2018-03-22",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用議題包裝與素人推文，寫出網友支持的業配文。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-fan-page",
+    "kind": "article",
+    "title": "如何寫出既吸睛又有高轉換率的粉絲專頁貼文？",
+    "url": "https://www.vista.tw/blog/how-to-write-a-fan-page",
+    "date": "2018-03-21",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "寫出吸睛又有高轉換率的粉專貼文。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-a-notice-lets",
+    "kind": "article",
+    "title": "告示該怎麼寫？從一張便利商店的告示談起",
+    "url": "https://www.vista.tw/blog/how-to-write-a-notice-lets",
+    "date": "2018-03-16",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "從一張告示談起，學習用簡短文字清楚傳達。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "what-coco-nightclub-taught-me-tell",
+    "kind": "article",
+    "title": "《可可夜總會》教會我的事：說一個好故事，從角色塑造到劇情鋪陳",
+    "url": "https://www.vista.tw/blog/what-coco-nightclub-taught-me-tell",
+    "date": "2018-03-12",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "學習從角色塑造到劇情鋪陳，說好一個故事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "five-ways-to-write-eye-catching-titles",
+    "kind": "article",
+    "title": "吸睛標題的五種寫法，迅速增加閱讀量",
+    "url": "https://www.vista.tw/blog/five-ways-to-write-eye-catching-titles",
+    "date": "2018-02-04",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用五種吸睛標題寫法，快速增加閱讀量。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "thinking-from-the-readers-perspectivehow-to",
+    "kind": "article",
+    "title": "從讀者角度思考──如何撰寫有價值的文章？",
+    "url": "https://www.vista.tw/blog/thinking-from-the-readers-perspectivehow-to",
+    "date": "2018-01-28",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "站在讀者角度，寫出對讀者有價值的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-copy-for-a",
+    "kind": "article",
+    "title": "銷售頁的文案該如何撰寫？以《內容力：打造品牌的超能力》線上課程為例",
+    "url": "https://www.vista.tw/blog/how-to-write-copy-for-a",
+    "date": "2018-01-13",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "以線上課程為例，拆解銷售頁文案寫法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "learn-three-passwords-and-three-sets",
+    "kind": "article",
+    "title": "學會三個密碼和三套邏輯，讓你寫出能引人共鳴的文章",
+    "url": "https://www.vista.tw/blog/learn-three-passwords-and-three-sets",
+    "date": "2018-01-09",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "用三個密碼與三套邏輯，寫出能引起共鳴的文章。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "medium-users-gather-at-will-subscription",
+    "kind": "article",
+    "title": "Medium使用者隨意聚：訂閱制是販賣未來的產品，想靠寫作賺錢首重紀律",
+    "url": "https://www.vista.tw/blog/medium-users-gather-at-will-subscription",
+    "date": "2017-12-19",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "了解訂閱制如何讓寫作者靠長期紀律獲利。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-monetization-a-brief-discussion-on",
+    "kind": "article",
+    "title": "內容變現：淺談部落格寫作的商業模式與心態",
+    "url": "https://www.vista.tw/blog/content-monetization-a-brief-discussion-on",
+    "date": "2017-12-09",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "了解部落格寫作的商業模式與心態。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-philosophy-of-news-subscripting-before",
+    "kind": "article",
+    "title": "新聞下標的哲學：動筆之前，先想三秒鐘",
+    "url": "https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before",
+    "date": "2017-10-21",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "下標前先想三秒鐘，避免新聞標題讓人看不懂。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-deai-checklist",
+    "kind": "handbook",
+    "title": "中文寫作去 AI 味檢查表",
+    "url": "https://writers.tw/#checklist",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "辨識並修掉文章裡 AI 腔的中文檢查表。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-topic-scaffold",
+    "kind": "tool",
+    "title": "選題鷹架",
+    "url": "https://writers.tw/tools/topic-scaffold/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "author",
+      "student"
+    ],
+    "takeaway": "填四個欄位，把念頭收斂成寫得完的題目。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-opening-remix",
+    "kind": "tool",
+    "title": "開場白改造器",
+    "url": "https://writers.tw/tools/opening-remix/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "貼上開場白，揪出公式化起手式並給改法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-rhythm-map",
+    "kind": "tool",
+    "title": "稿件節奏圖",
+    "url": "https://writers.tw/tools/rhythm-map/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "畫出句長分布，看見稿件的節奏。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-ai-taste-check",
+    "kind": "tool",
+    "title": "AI 味自檢器",
+    "url": "https://writers.tw/tools/ai-taste-check/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "editing",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "貼上草稿，抓出臺灣用字與 AI 腔問題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-writing-boundary",
+    "kind": "tool",
+    "title": "寫作 AI 界線卡",
+    "url": "https://writers.tw/tools/writing-boundary/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "takeaway": "標出寫作八階段交給 AI 的程度。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-quote-harvest",
+    "kind": "tool",
+    "title": "金句萃取器",
+    "url": "https://writers.tw/tools/quote-harvest/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "從長文排序出適合單獨發的金句候選。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writers-resources",
+    "kind": "handbook",
+    "title": "寫作工具資源目錄",
+    "url": "https://writers.tw/resources/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author",
+      "student"
+    ],
+    "takeaway": "依寫作六階段整理的 36 項工具目錄。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-content-system-starter",
+    "kind": "handbook",
+    "title": "AI 內容產製系統藍圖",
+    "url": "https://www.vista.tw/ai-content-system-starter",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "一張圖看懂寫一次發六平臺的內容產線。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "advisor-letter-templates",
+    "kind": "handbook",
+    "title": "寫給指導教授的信：研究生師生溝通範本集",
+    "url": "https://www.vista.tw/advisor-letter-templates",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "研究生寫給指導教授的 18 則信件範本。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-viewpoint",
+    "kind": "tool",
+    "title": "觀點先決器",
+    "url": "https://lab.vista.tw/m/viewpoint/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "先逼出只有你能說的觀點，再讓 AI 協作。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-readertime",
+    "kind": "tool",
+    "title": "讀者時間三關",
+    "url": "https://lab.vista.tw/m/readertime/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "貼上草稿，過讀者時間三關自我審查。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-discipline",
+    "kind": "tool",
+    "title": "寫作紀律系統設計器",
+    "url": "https://lab.vista.tw/m/discipline/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "設計一套不靠意志力的專屬寫作紀律系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-vault",
+    "kind": "tool",
+    "title": "靈感存摺",
+    "url": "https://lab.vista.tw/m/vault/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "隨手存靈感，要寫時再依類型提領。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-future-press",
+    "kind": "tool",
+    "title": "未來新聞稿產生器",
+    "url": "https://lab.vista.tw/m/future-press/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "為還沒開始的計畫先寫一篇未來新聞稿。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-story",
+    "kind": "tool",
+    "title": "故事產生器",
+    "url": "https://lab.vista.tw/m/story/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "marketer",
+      "author"
+    ],
+    "takeaway": "融合英雄之旅等心法，產生故事架構。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-pillars",
+    "kind": "tool",
+    "title": "內容支柱規劃器",
+    "url": "https://lab.vista.tw/m/pillars/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用三問盤點，選出三個內容支柱主題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-prompt-skeleton",
+    "kind": "tool",
+    "title": "提示詞骨架器",
+    "url": "https://lab.vista.tw/prompt-skeleton/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "補齊角色、任務、脈絡、格式，寫出好提示詞。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-line-group-post",
+    "kind": "tool",
+    "title": "LINE 群組分眾文案產生器",
+    "url": "https://lab.vista.tw/line-group-post/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "把一篇文章改寫成各 LINE 群組的分眾文案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-interview-plan",
+    "kind": "tool",
+    "title": "採訪企畫器",
+    "url": "https://lab.vista.tw/m/interview-plan/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "替採訪設計提問，避免問出空泛的問題。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-prepublish",
+    "kind": "tool",
+    "title": "報導發布前風險自檢",
+    "url": "https://lab.vista.tw/prepublish/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "發布前檢查報導的誹謗、個資與著作權風險。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-crisis-statement",
+    "kind": "tool",
+    "title": "危機聲明產生器",
+    "url": "https://lab.vista.tw/m/crisis-statement/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "套用四段鷹架，寫出危機聲明。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "copywriting-checker",
+    "kind": "tool",
+    "title": "Vista 文案健檢工具",
+    "url": "https://copywriting.vista.tw/",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "editing"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "貼上文案，依六大維度給評分與改善建議。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-academic-writing-free-mini",
+    "kind": "course",
+    "title": "AI 學術寫作免費迷你課",
+    "url": "https://share.minicoursegenerator.com/category/c/caab3884-358e-45d3-bc5d-ad8e2fc8afec",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "ai"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "六堂免費迷你課，先試學 AI 輔助學術寫作的流程",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "book-copywriting",
+    "kind": "book",
+    "title": "慢讀秒懂數位好文案",
+    "publisher": "大寫出版",
+    "year": 2026,
+    "url": "https://www.vista.tw/books/copywriting?utm_source=github&utm_medium=writing-map",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "structure",
+      "content",
+      "ai"
+    ],
+    "roles": [
+      "marketer",
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "文案力＝表達力 × 說服力 × 感動力，三版加入 AI 寫作一章",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "book-cash-power",
+    "kind": "book",
+    "title": "文案力就是你的鈔能力",
+    "publisher": "布克文化",
+    "year": 2022,
+    "url": "https://vista.im/copywriting-book",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "copywriting",
+      "content",
+      "ideas",
+      "professional"
+    ],
+    "roles": [
+      "workplace",
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "從破除寫作盲點到 FABE、行動呼籲與標題，職場文案一本入門",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "book-content-touch",
+    "kind": "book",
+    "title": "內容感動行銷",
+    "publisher": "方言文化",
+    "year": 2019,
+    "url": "https://www.books.com.tw/products/0010838761",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "structure"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用 FAB 法則與說故事，寫出讓人有感的內容行銷",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "book-chatgpt-copy",
+    "kind": "book",
+    "title": "1 分鐘驚豔 ChatGPT 爆款文案寫作聖經",
+    "publisher": "布克文化",
+    "year": 2023,
+    "url": "https://vista.im/chatgpt-book",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用 ChatGPT 起草銷售文案，再補上自己的觀點與風格",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "course-hahow-content-power",
+    "kind": "course",
+    "title": "內容力：打造品牌的超能力（Hahow）",
+    "url": "https://hahow.in/cr/content-power",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "structure"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "建立內容產製邏輯，寫出通順又吸睛的文章",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "course-biz-writing",
+    "kind": "course",
+    "title": "Vista的職場寫作力",
+    "url": "https://course.vista.tw/courses/biz-writing",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "寫好商務郵件與提案企畫的職場寫作課",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "course-inspiration",
+    "kind": "course",
+    "title": "給職場人士的第一堂靈感搜集課",
+    "url": "https://course.vista.tw/courses/get-the-inspiration",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "建立靈感搜集習慣，找出寫作與行銷的題材",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "course-etstar-ai-writing",
+    "kind": "course",
+    "title": "AI文案寫作課：職場人士的AI寫作策略必修課（ETtoday）",
+    "url": "https://etstar.ettoday.net/courses/k3",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "職場人士用 ChatGPT 寫文案的策略與實作",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "course-ai-academic-writing",
+    "kind": "course",
+    "title": "AI 賦能學術研究與寫作實戰工作坊",
+    "url": "https://www.vista.tw/courses/ai-academic-writing?utm_source=github&utm_medium=writing-map",
+    "date": "",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "讓 AI 當研究副駕駛，輔助而不代寫",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "yt-nfMNR67JGx4",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "1111人力銀行",
+    "title": "如何打造個人品牌｜線上職涯講座【完整版】",
+    "url": "https://www.youtube.com/watch?v=nfMNR67JGx4",
+    "date": "2023-07-27",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "career"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "非行銷人也能用寫作與自媒體經營個人品牌",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt--trdJFYN8kY",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "1111人力銀行",
+    "title": "AI寫作鍊金術 鄭緯筌:叫ChatGPT寫！｜線上講座【完整版】",
+    "url": "https://www.youtube.com/watch?v=-trdJFYN8kY",
+    "date": "2023-05-29",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "學會跟 ChatGPT 對話的提問框架，讓 AI 幫你起草",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-pRKRoiabBpA",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "AI好好用",
+    "title": "用AI文案力行銷自己！Vista的線上履歷健診",
+    "url": "https://www.youtube.com/watch?v=pRKRoiabBpA",
+    "date": "2023-06-28",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "copywriting"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "用文案思維寫履歷自傳，看個案改出重點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-KM1Sgbv_CHI",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "1111人力銀行",
+    "title": "用AI文案力行銷自己！線上履歷健診｜線上講座【上】",
+    "url": "https://www.youtube.com/watch?v=KM1Sgbv_CHI",
+    "date": "2023-06-27",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "copywriting"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "履歷自傳常見問題與修改方向，個案逐一示範",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-PPVyBed6UZI",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "AI好好用",
+    "title": "「叫ChatGPT幫你做行銷」系列之六：如何讓AI聊天機器人幫你寫產品簡介？",
+    "url": "https://www.youtube.com/watch?v=PPVyBed6UZI",
+    "date": "2023-02-27",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "ai"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "示範讓 AI 起草產品簡介，再由你補上賣點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-vaN4whcHs_Q",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "ChatGPT應用社群",
+    "title": "【大咖開講Live！給企業人士的ChatGPT寫作課】鄭緯筌",
+    "url": "https://www.youtube.com/watch?v=vaN4whcHs_Q",
+    "date": "2023-08-01",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "企業人士用 ChatGPT 提升寫作品質與效率的做法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-AlynSz-pd6E",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "M觀點",
+    "title": "打動人心的文案究竟是怎麼煉成的? 怎樣才能寫出吸睛又有轉換力的文案? - 寫作達人 Vista 專訪 |【M觀點聊天室】#22",
+    "url": "https://www.youtube.com/watch?v=AlynSz-pd6E",
+    "date": "2018-09-07",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "打動人心又有轉換力的文案，從受眾與利益寫起",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-GP7ydYUMXyQ",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "周詳",
+    "title": "周詳 新書快報 內容感動行銷 方言文化 鄭緯筌 文字還有力量嗎？寫部落格還有人看嗎？",
+    "url": "https://www.youtube.com/watch?v=GP7ydYUMXyQ",
+    "date": "2019-12-06",
+    "creator": "vista",
+    "stations": [
+      "content",
+      "book"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "影像時代寫部落格還有人看嗎，談文字的力量",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-njge9ra3YS8",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "周詳",
+    "title": "1分鐘驚豔ChatGPT爆款文案寫作聖經 布克文化出版 鄭緯筌 AI工具其實是答案的推理引擎，而不是搜尋引擎。 周詳 新書快報",
+    "url": "https://www.youtube.com/watch?v=njge9ra3YS8",
+    "date": "2023-08-31",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "AI 是推理引擎，個人觀點與風格仍要自己來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt--j1IoxQ7BsI",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "閱讀人 鄭俊德",
+    "title": "閱讀人專題讀書會 《文案力就是你的鈔能力》專訪 寫作教練Vista",
+    "url": "https://www.youtube.com/watch?v=-j1IoxQ7BsI",
+    "date": "2022-11-06",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "copywriting"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "談《文案力就是你的鈔能力》與突破寫作瓶頸",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-wdprtEZxVis",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "閱讀人 鄭俊德",
+    "title": "閱讀人專訪《ChatGPT提問課，做個懂AI的高效工作者》《慢讀秒懂數位好文案》專訪 Vista",
+    "url": "https://www.youtube.com/watch?v=wdprtEZxVis",
+    "date": "2024-02-19",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "文案別賣弄文采，把 ChatGPT 當同事好好提問",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-pSY2Sed5S6k",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "波莉的自主生活",
+    "title": "要怎麼用興趣來創業？斜槓超展開的寫作職人路 ft 寫作教練Vista｜波莉的斜槓路#49",
+    "url": "https://www.youtube.com/watch?v=pSY2Sed5S6k",
+    "date": "2021-11-08",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "從興趣出發，把寫作走成斜槓職涯的經驗談",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-JCDC_B2uewo",
+    "kind": "video",
+    "videoKind": "talk",
+    "channel": "臺大EMS臺大跨領域整合與創新高階主管碩士在職專班",
+    "title": "【EMS創業創新線上演講】鄭緯筌校友分享「內容感動行銷：幫你的商品、服務說個好故事」",
+    "url": "https://www.youtube.com/watch?v=JCDC_B2uewo",
+    "date": "2020-11-18",
+    "creator": "vista",
+    "stations": [
+      "structure",
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "用內容感動行銷，幫商品與服務說個好故事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-gWaW27ulYH4",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "Vista Cheng",
+    "title": "鄭立德的深夜讀書會：多產快手暢銷作家講師鄭緯筌（Vista）老師分享新書：《ChatGPT提問課，做個懂AI的高效工作者》",
+    "url": "https://www.youtube.com/watch?v=gWaW27ulYH4",
+    "date": "2024-02-17",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "文案別賣弄文采，把 ChatGPT 當同事好好提問",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-AhrKx6Esb3M",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "Vista Cheng",
+    "title": "高效人生商學院專訪Vista：《1分鐘驚豔ChatGPT爆款文案寫作聖經：寫作教練Vista教你用ChatGPT寫出引人入勝的銷售文案》",
+    "url": "https://www.youtube.com/watch?v=AhrKx6Esb3M",
+    "date": "2023-07-15",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "新書訪談：用 ChatGPT 輔助文案寫作的心法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-7aHDCATDXY8",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "Vista Cheng",
+    "title": "鄭立德的深夜讀書會：《文案力就是你的鈔能力》作者鄭緯筌 Vista 老師導讀",
+    "url": "https://www.youtube.com/watch?v=7aHDCATDXY8",
+    "date": "2023-03-25",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "copywriting"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "作者導讀《文案力就是你的鈔能力》，重新愛上寫作",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-ALQyfJkGi88",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "Vista Cheng",
+    "title": "《高效人生商學院》新書訪談｜EP.008《文案力就是你的鈔能力》（作者：鄭緯筌Vista）",
+    "url": "https://www.youtube.com/watch?v=ALQyfJkGi88",
+    "date": "2022-09-23",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "book"
+    ],
+    "roles": [
+      "marketer",
+      "author"
+    ],
+    "takeaway": "新書訪談：這本文案書想解決哪些寫作卡關",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-JV6ZESlJb0A",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋",
+    "title": "【鄭緯筌的職場經驗談-Chat GPT是什麼？】",
+    "url": "https://www.youtube.com/watch?v=JV6ZESlJb0A",
+    "date": "2024-08-13",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "善用 ChatGPT 與智能工具，建立 AI 輔助寫作的做法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-tfEagZCHKUY",
+    "kind": "video",
+    "videoKind": "interview",
+    "channel": "下一本讀什麼？",
+    "title": "EP.227 《文案力就是你的鈔能力》親訪作者四個重點整理",
+    "url": "https://www.youtube.com/watch?v=tfEagZCHKUY",
+    "date": "2022-12-29",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "文案是帶有明確銷售意圖的寫作，並整理作者親訪四個重點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-36u7p48FP3A",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "你不是不會寫，而是被工具拖累：Ulysses 幫你找回寫作的初心（含AI協作流程）",
+    "url": "https://www.youtube.com/watch?v=36u7p48FP3A",
+    "date": "2026-02-08",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "別被工具拖累，用 Ulysses 找回寫作初心與 AI 協作",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-sx64dxyuol4",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺",
+    "url": "https://www.youtube.com/watch?v=sx64dxyuol4",
+    "date": "2026-02-06",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "長文寫作是累積信任的存摺，談回歸 X 的心得",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-xeb1tCMoUOc",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "別再怪 AI 不夠聰明：用這套結構化指令，穩定產出你真正想要的內容",
+    "url": "https://www.youtube.com/watch?v=xeb1tCMoUOc",
+    "date": "2025-12-03",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "用結構化指令與 AI 溝通，穩定產出文案、企劃與簡報內容",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-afVsUfRkV8Q",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺",
+    "url": "https://www.youtube.com/watch?v=afVsUfRkV8Q",
+    "date": "2025-08-08",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "structure"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "takeaway": "從作文零分到冠軍，學主題句加分論法的一招寫作心法",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-M7KhNIoS_YE",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "想用ChatGPT輔助寫作？你可能漏掉了這關鍵技巧！",
+    "url": "https://www.youtube.com/watch?v=M7KhNIoS_YE",
+    "date": "2025-03-19",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "了解 ChatGPT 以英文語料為主，調整提問提升寫作與發想",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-tPwjK348v3I",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "如何成為一位成功的內容創作者",
+    "url": "https://www.youtube.com/watch?v=tPwjK348v3I",
+    "date": "2024-03-21",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "分享自媒體創作者脫穎而出的實證心法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-e4DXYaYPooE",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "暢銷書作家教你成為AI文案寫作高手",
+    "url": "https://www.youtube.com/watch?v=e4DXYaYPooE",
+    "date": "2024-03-16",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "workplace"
+    ],
+    "takeaway": "學會具體明確地向 AI 提問，並認識思維鏈提問框架",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-WHbZJXqWqa8",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "探索靈感的奇妙旅程：與Vista一起運用生成式AI工具來搜集靈感",
+    "url": "https://www.youtube.com/watch?v=WHbZJXqWqa8",
+    "date": "2024-03-11",
+    "creator": "vista",
+    "stations": [
+      "ideas",
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "示範用生成式 AI 工具，搜集日常生活中稍縱即逝的靈感",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-S0IbShZwBmo",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "搜集靈感的六個方法",
+    "url": "https://www.youtube.com/watch?v=S0IbShZwBmo",
+    "date": "2022-05-22",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "用六個方法搜集靈感，例如觀摩標語文案、逛生活消費場域",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-ATCecQuS-Ys",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.14 如何建立靈感資料庫",
+    "url": "https://www.youtube.com/watch?v=ATCecQuS-Ys",
+    "date": "2022-01-14",
+    "creator": "vista",
+    "stations": [
+      "ideas"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "建立靈感資料庫，不必過度依賴靈感也能穩定創作",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-9BUvqt5WHTY",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "跟Vista學寫作：四個簡單心法與你分享",
+    "url": "https://www.youtube.com/watch?v=9BUvqt5WHTY",
+    "date": "2022-09-22",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "student",
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "避開寫作三個盲點，用四個簡單心法開始動筆",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-HzWH9EOc49w",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "如何寫出吸引人的個人簡介",
+    "url": "https://www.youtube.com/watch?v=HzWH9EOc49w",
+    "date": "2022-05-21",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "寫個人簡介時避免流水帳，先說明你是誰、做什麼",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-mhrjfHi_fIQ",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "總編輯教你寫文案",
+    "url": "https://www.youtube.com/watch?v=mhrjfHi_fIQ",
+    "date": "2019-08-13",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "學寫出觸動人心的文案，並掌握粉專發文的轉換原則",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-5-NGo4Hs1sA",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "The Future of AI Writing | 淺探人工智慧寫作的未來",
+    "url": "https://www.youtube.com/watch?v=5-NGo4Hs1sA",
+    "date": "2023-01-18",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "takeaway": "認識人工智慧寫作，了解 AI 能如何幫助寫作",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-l8TDP1Sudhk",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "年終績效自評怎麼寫？寫成主管念得出口的那一句",
+    "url": "https://www.youtube.com/watch?v=l8TDP1Sudhk",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "年終績效自評寫成主管念得出口的句子，先盤點全年紀錄",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-VNKLajqEM1Y",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "寫信給指導教授，老師只回「再說說看」？研究生寫信的三個原則",
+    "url": "https://www.youtube.com/watch?v=VNKLajqEM1Y",
+    "date": "2026-11-11",
+    "creator": "vista",
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "寫信給指導教授的三個原則：一信一問、說明行動、主旨寫日期",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-VIih6kkd8_4",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環",
+    "url": "https://www.youtube.com/watch?v=VIih6kkd8_4",
+    "date": "2026-11-10",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "start"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "題目未定也能開始：用讀、記、想、寫四步循環累積論文",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-3sqr97mc9Dg",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "AI 能幫你寫論文嗎？60 秒看懂研究生怎麼讓 AI 當副駕駛",
+    "url": "https://www.youtube.com/watch?v=3sqr97mc9Dg",
+    "date": "2026-09-29",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "professional"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "讓 AI 當研究副駕駛而非代筆，提問與判斷仍歸自己",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-aFsBYV5ZsUU",
+    "kind": "video",
+    "videoKind": "own",
+    "channel": "Vista Cheng",
+    "title": "AI 寫的文章為什麼沒有你的味道？品味、判斷力與風格檔案｜AI 內容產製系統工作坊課堂實錄",
+    "url": "https://www.youtube.com/watch?v=aFsBYV5ZsUU",
+    "date": "2026-09-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "AI 文章缺乏個人味道，先建立風格檔案再讓 AI 先寫你再修",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-ZIDmPaeICYU",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.27 如何營造個人的寫作風格",
+    "url": "https://www.youtube.com/watch?v=ZIDmPaeICYU",
+    "date": "2022-01-27",
+    "creator": "vista",
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "把性格、趣味與價值觀融入作品，營造個人寫作風格",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-d6JYLw4U-xA",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.95 如何透過寫作改寫人生 feat. 《7分鐘豐盛心靈寫作》作者劉滄碩",
+    "url": "https://www.youtube.com/watch?v=d6JYLw4U-xA",
+    "date": "2022-10-16",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "從《7分鐘豐盛心靈寫作》談如何透過寫作認識自己",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-JfwGayBTTGA",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.75 寫作者如何取材、執筆和推敲 feat. 「編笑邊哭。」粉絲專頁經營者B編",
+    "url": "https://www.youtube.com/watch?v=JfwGayBTTGA",
+    "date": "2022-05-27",
+    "creator": "vista",
+    "stations": [
+      "start",
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "從取材、執筆到推敲，談寫作者的完整寫作流程",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-DhnLUwR2Rp0",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.56 再談行動呼籲的設計",
+    "url": "https://www.youtube.com/watch?v=DhnLUwR2Rp0",
+    "date": "2022-03-04",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "設計行動呼籲，激發讀者看完文案後真正採取行動",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-0SMXHcT2flo",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.55 如何開始做內容行銷",
+    "url": "https://www.youtube.com/watch?v=0SMXHcT2flo",
+    "date": "2022-03-02",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "認識什麼是內容行銷，以及如何開始做",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-50zfFEkej48",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.51 如何寫一個感動人心的品牌故事",
+    "url": "https://www.youtube.com/watch?v=50zfFEkej48",
+    "date": "2022-02-21",
+    "creator": "vista",
+    "stations": [
+      "copywriting",
+      "structure"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "認識品牌故事，學習如何寫出感動人心的品牌故事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-l3o8AQ64OZU",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.49 如何打造一個有聲有色的部落格",
+    "url": "https://www.youtube.com/watch?v=l3o8AQ64OZU",
+    "date": "2022-02-18",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator",
+      "marketer"
+    ],
+    "takeaway": "經營部落格能精進寫作並表達觀點，也是內容行銷的起點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-8lDeVlziQS0",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.47 如何建立內容行事曆",
+    "url": "https://www.youtube.com/watch?v=8lDeVlziQS0",
+    "date": "2022-02-16",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "用內容行事曆掌握內容產製流程與發布管道",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-R2JbqMwphfE",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.46 如何寫出讓人心動的履歷",
+    "url": "https://www.youtube.com/watch?v=R2JbqMwphfE",
+    "date": "2022-02-15",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "定期更新履歷與自傳，寫出讓人心動的工作經歷",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-H95lBRwII8k",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.45 如何寫出一篇精采的食記",
+    "url": "https://www.youtube.com/watch?v=H95lBRwII8k",
+    "date": "2022-02-14",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "聊如何寫出一篇引人入勝的食記",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-1tSP4SCBjms",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.42 為何現在還要經營部落格",
+    "url": "https://www.youtube.com/watch?v=1tSP4SCBjms",
+    "date": "2022-02-11",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "社群興起後部落格是否過時，為何仍值得經營",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-BovTJxOSsZM",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.25 如何寫出能夠抓住讀者眼球的標題",
+    "url": "https://www.youtube.com/watch?v=BovTJxOSsZM",
+    "date": "2022-01-25",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer",
+      "creator"
+    ],
+    "takeaway": "學習寫出能抓住讀者眼球的標題",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "yt-1nPEfgoD49o",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.18 如何寫出吸睛的商品文案",
+    "url": "https://www.youtube.com/watch?v=1nPEfgoD49o",
+    "date": "2022-01-18",
+    "creator": "vista",
+    "stations": [
+      "copywriting"
+    ],
+    "roles": [
+      "marketer"
+    ],
+    "takeaway": "掌握目標受眾等三個面向，寫出吸引人的商品文案",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-AaqnDeyt8VM",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.17 如何為寫作增添風味",
+    "url": "https://www.youtube.com/watch?v=AaqnDeyt8VM",
+    "date": "2022-01-17",
+    "creator": "vista",
+    "stations": [
+      "structure"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "文章別只講道理，加入情感為寫作增添風味",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-ynm0IHhw37I",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.16 如何建立有效的寫作流程",
+    "url": "https://www.youtube.com/watch?v=ynm0IHhw37I",
+    "date": "2022-01-16",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "workplace",
+      "marketer"
+    ],
+    "takeaway": "寫文案、簡報或企劃前，先想清楚目的與目標受眾",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-H619uR5qASc",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.13 如何快速寫好文章",
+    "url": "https://www.youtube.com/watch?v=H619uR5qASc",
+    "date": "2022-01-13",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "takeaway": "針對寫一篇文章動輒花數小時的困擾，學習快速寫好文章",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-jKfxEvg3uS4",
+    "kind": "video",
+    "videoKind": "podcast",
+    "channel": "Vista Cheng",
+    "title": "《Vista的小聲音》 EP.12 為何要經營自媒體",
+    "url": "https://www.youtube.com/watch?v=jKfxEvg3uS4",
+    "date": "2022-01-12",
+    "creator": "vista",
+    "stations": [
+      "content"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "takeaway": "聊為何要經營自媒體，以及如何分享興趣與專業",
+    "featured": false,
+    "paid": false
+  }
+]

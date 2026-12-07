@@ -1,0 +1,90 @@
+<!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
+
+# 第 00 站｜开始写
+
+**这一站回答什么**：想写却写不出来，或写了几篇就停，先把写作变成每天做得到的小事。
+
+共 48 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+
+## 建议先看这三篇
+
+维护者建议的顺序，可以依自己的需要跳着看。
+
+1. [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)：门槛最低：每天饭后 5 分钟，先让手动起来
+2. [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)：不等灵感上门，把写作当成每天的工作
+3. [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)：把一次次的练习，变成持续下去的习惯
+
+## 文章（36）
+
+- ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
+- ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
+- ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
+- ⭐ [动笔写作前，请先拟定内容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a)（2025）：动笔前先订内容策略，说清楚目的与读者。
+- ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique)（2024）：用固定流程，半小时写完一篇部落格文章。
+- ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)（2024）：用具体做法养成每天写作的习惯。
+- [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
+- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note)（2026）：把读过的书写成可行动的输出笔记。
+- [灵感只能写五百字，纪律才能写十万字：AI 时代，写作为什么更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era)（2026）：灵感撑不起长篇，纪律才能累积十万字的产出。
+- [观念听过就忘？我把写作纪律，做成了两个你今天就能用的免费工具](https://www.vista.tw/blog/writing-discipline-tools)（2026）：用两个免费工具，把写作纪律变成每天可做的练习。
+- [写得丑，反而珍贵：那些涂改的墨渍里，藏着写作的真相](https://www.vista.tw/blog/imperfect-writing-is-precious)（2026）：接受粗糙的草稿，从涂改与重写中练出写作力。
+- [Ulysses 使用心得：一个作家为何告别工具焦虑，选择 Ulysses 回归简单写作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app)（2026）：放下工具焦虑，用简单环境专心动笔。
+- [让 ChatGPT 当你的写作教练！五步骤启动创作灵感](https://www.vista.tw/blog/chatgpt-writing-coach)（2026）：用五步骤让 ChatGPT 担任写作教练并启动灵感。
+- [如何提升写作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills)（2025）：先求通顺表达，再逐步练习提升写作能力。
+- [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone-1)（2025）：用说故事强化认知，尝试更多元的写作型态。
+- [巧妙运用「杠杆」来写作](https://www.vista.tw/blog/use-leverage-skillfully-to-write)（2025）：借用杠杆概念，放大长年写作累积的成果。
+- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇于表达观点，文章才有分量。
+- [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and)（2024）：从日常生活取材，把想法与情感转成文字。
+- [透过写作，增加你的运气面积](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的观点，看写作如何增加被机会找到的机率。
+- [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building)（2024）：建立输入与输出系统，稳定提升写作能力。
+- [掌握四个方法，帮助你有效率地写作](https://www.vista.tw/blog/master-four-methods-to-help-you)（2024）：用四个方法搭配 AI，提升写作效率。
+- [写在「七天闪电写作营」开营之前：让我们从建立正确的写作心态开始](https://www.vista.tw/blog/written-before-the-start-of-the)（2024）：写作前先建立正确心态，比技巧更重要。
+- [笔尖上的勇气：破解写作恐惧，找回创作初心](https://www.vista.tw/blog/courage-on-the-tip-of-the)（2024）：面对空白页的恐惧，用小步骤找回创作初心。
+- [奠定写作进步的基石，从自律与刻意练习开始](https://www.vista.tw/blog/lay-the-foundation-for-writing-progress)（2024）：以自律与刻意练习，奠定写作进步的基础。
+- [寻找生活重心，拥抱写作从建立仪式感开始](https://www.vista.tw/blog/finding-the-focus-of-life-and)（2023）：用写作仪式感建立生活重心，让动笔变稳定。
+- [如何营造个人的写作风格](https://www.vista.tw/blog/how-to-create-a-personal-writing)（2023）：透过多看、多听、多想，营造自己的写作风格。
+- [内容创作，从思考、观摩与大量练习开始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation)（2023）：内容创作从思考、观摩与大量练习开始。
+- [想学好写作？请小心避免这三个盲点](https://www.vista.tw/blog/want-to-learn-to-write-well-1)（2023）：避开三个常见盲点，写作学习才不走冤枉路。
+- [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的写作流程，把感受与场景写给读者。
+- [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大纲是为了确立方向，不必拘泥格式。
+- [上班族都应该具备的「写作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要写作力，这是职场沟通的核心能力。
+- [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help-1)（2022）：用回音法仿写学习对象，练出自己的文章。
+- [内容创作的第一堂课：先求有再求好，勇于输出与分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation)（2022）：先求有再求好，勇于输出与分享。
+- [《维斯塔茧居日记》：善用心智图规划写作架构](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use)（2021）：用心智图规划文章架构。
+- [「乔西咖啡沙龙」Podcast专访：Vista谈如何在日常中培养写作力？为何写作是各行各业必备能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista)（2021）：从日常培养写作力，理解为何各行各业都需要写作。
+- [教小学生写作文，让我体会三个写作的原则](https://www.vista.tw/blog/teaching-primary-school-students-to-write)（2019）：从教小学生写作文，体会三个写作原则。
+
+## 影片、访谈与讲座（10）
+
+- ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
+- ⭐ [《Vista的小声音》 EP.75 写作者如何取材、执笔和推敲 feat. 「编笑边哭。」粉丝专页经营者B编](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：从取材、执笔到推敲，谈写作者的完整写作流程
+- [题目还没定，就能开始写论文？读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)（自制节目・Vista Cheng，2026）：题目未定也能开始：用读、记、想、写四步循环累积论文
+- [你不是不会写，而是被工具拖累：Ulysses 帮你找回写作的初心（含AI协作流程）](https://www.youtube.com/watch?v=36u7p48FP3A)（自制节目・Vista Cheng，2026）：别被工具拖累，用 Ulysses 找回写作初心与 AI 协作
+- [郑立德的深夜读书会：《文案力就是你的钞能力》作者郑纬筌 Vista 老师导读](https://www.youtube.com/watch?v=7aHDCATDXY8)（访谈・Vista Cheng，2023）：作者导读《文案力就是你的钞能力》，重新爱上写作
+- [阅读人专题读书会 《文案力就是你的钞能力》专访 写作教练Vista](https://www.youtube.com/watch?v=-j1IoxQ7BsI)（访谈・阅读人 郑俊德，2022）：谈《文案力就是你的钞能力》与突破写作瓶颈
+- [《Vista的小声音》 EP.95 如何透过写作改写人生 feat. 《7分钟丰盛心灵写作》作者刘沧硕](https://www.youtube.com/watch?v=d6JYLw4U-xA)（Podcast・Vista Cheng，2022）：从《7分钟丰盛心灵写作》谈如何透过写作认识自己
+- [跟Vista学写作：四个简单心法与你分享](https://www.youtube.com/watch?v=9BUvqt5WHTY)（自制节目・Vista Cheng，2022）：避开写作三个盲点，用四个简单心法开始动笔
+- [《Vista的小声音》 EP.16 如何建立有效的写作流程](https://www.youtube.com/watch?v=ynm0IHhw37I)（Podcast・Vista Cheng，2022）：写文案、简报或企划前，先想清楚目的与目标受众
+- [《Vista的小声音》 EP.13 如何快速写好文章](https://www.youtube.com/watch?v=H619uR5qASc)（Podcast・Vista Cheng，2022）：针对写一篇文章动辄花数小时的困扰，学习快速写好文章
+
+## 免费工具、手册与课程（2）
+
+- [写作工具资源目录](https://writers.tw/resources/)（免费手册）：依写作六阶段整理的 36 项工具目录。
+- [写作纪律系统设计器](https://lab.vista.tw/m/discipline/)（工具）：设计一套不靠意志力的专属写作纪律系统。
+
+## 书里的一个观念
+
+> 第一个盲点，把写作这事想得太困难。第二个盲点，把写作当成了作文比赛。第三个盲点，写不出强而有力的诉求。
+>
+> 摘自[《文案力就是你的钞能力》](https://vista.im/copywriting-book)第 1 章
+
+书摘逐字引自原书，著作权属作者与出版社，不在本地图的 CC BY 授权范围内。
+
+## 付费延伸：书与课程（1）
+
+以下是需要付费的书与课程，列出来方便想深入的读者找到，**作者都会清楚标示**，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
+
+- [文案力就是你的钞能力](https://vista.im/copywriting-book)（书，布克文化，2022）｜Vista Cheng（郑纬筌）：从破除写作盲点到 FABE、行动呼吁与标题，职场文案一本入门。这一站对应第 1 章〈走出迷雾森林，不再害怕写作〉、附录〈给未来写作者的备忘录〉
+
+---
+
+[回到总览](../README.md)｜[01｜找题材与观点](01-ideas.md) →

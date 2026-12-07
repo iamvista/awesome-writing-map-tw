@@ -1,0 +1,41 @@
+<!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
+
+# 第 09 站｜以寫作為業
+
+**這一站回答什麼**：把寫作變成收入，從接案、知識變現到經營自己的寫作事業。
+
+共 16 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+
+## 建議先看這三篇
+
+維護者建議的順序，可以依自己的需要跳著看。
+
+1. [透過寫作，增加你的運氣面積](https://www.vista.tw/blog/increase-your-luck-area-through-writing)：先看寫作能為職涯帶來什麼機會
+2. [內容變現：淺談部落格寫作的商業模式與心態](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)：認識部落格寫作的商業模式與心態
+3. [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets)：看 Ben Thompson 怎麼把寫作做成事業
+
+## 文章（12）
+
+- ⭐ [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)（2026）：從選題、平臺到變現，一份寫電子報的完整做法。
+- [內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力](https://www.vista.tw/blog/content-dividend-three-forces)（2026）：AI 時代寫內容，要靠文案力、內容力與品牌力。
+- [從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺](https://www.vista.tw/blog/twitter-to-x-long-form-writing)（2026）：回頭經營長文，累積讀者對你的信任。
+- [你想打造個人品牌嗎？可以從經營部落格開始](https://www.vista.tw/blog/do-you-want-to-build-a)（2025）：從經營部落格起步，累積個人品牌與長期影響力。
+- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets)（2024）：拆解 Ben Thompson 如何靠寫作與訂閱經營事業。
+- [透過寫作，增加你的運氣面積](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的觀點，看寫作如何增加被機會找到的機率。
+- [媒體人朱淑娟：從寫作到經營，如何成為專業型的記者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1)（2024）：了解記者如何從寫作走到經營，成為專業工作者。
+- [經營企業自媒體，從化身「成長編輯」開始](https://www.vista.tw/blog/managing-corporate-self-media-starts-from-becoming-1)（2022）：了解成長編輯的角色，用編輯思維經營企業自媒體。
+- [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的書當名片，建立對外的專業身分。
+- [《波莉的斜槓路》Podcast專訪：Vista的寫作職人路](https://www.vista.tw/blog/pollys-slash-path-podcast-interview-vistas)（2021）：了解寫作職人的轉型路徑與接案經驗。
+- [Medium使用者隨意聚：訂閱制是販賣未來的產品，想靠寫作賺錢首重紀律](https://www.vista.tw/blog/medium-users-gather-at-will-subscription)（2017）：了解訂閱制如何讓寫作者靠長期紀律獲利。
+- [內容變現：淺談部落格寫作的商業模式與心態](https://www.vista.tw/blog/content-monetization-a-brief-discussion-on)（2017）：了解部落格寫作的商業模式與心態。
+
+## 影片、訪談與講座（4）
+
+- [如何打造個人品牌｜線上職涯講座【完整版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講座・1111人力銀行，2023）：非行銷人也能用寫作與自媒體經營個人品牌
+- [如何寫出吸引人的個人簡介](https://www.youtube.com/watch?v=HzWH9EOc49w)（自製節目・Vista Cheng，2022）：寫個人簡介時避免流水帳，先說明你是誰、做什麼
+- [《Vista的小聲音》 EP.46 如何寫出讓人心動的履歷](https://www.youtube.com/watch?v=R2JbqMwphfE)（Podcast・Vista Cheng，2022）：定期更新履歷與自傳，寫出讓人心動的工作經歷
+- [要怎麼用興趣來創業？斜槓超展開的寫作職人路 ft 寫作教練Vista｜波莉的斜槓路#49](https://www.youtube.com/watch?v=pSY2Sed5S6k)（訪談・波莉的自主生活，2021）：從興趣出發，把寫作走成斜槓職涯的經驗談
+
+---
+
+← [08｜專業與學術寫作](08-professional.md)｜[回到總覽](../README.md)

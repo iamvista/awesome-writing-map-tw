@@ -1,0 +1,7 @@
+[
+  { "id": "student", "title": "學生", "intro": "要交報告、寫論文、準備自傳或作品集，想把話寫清楚。", "stations": ["start", "structure", "editing", "professional"] },
+  { "id": "workplace", "title": "職場工作者", "intro": "每天寫信、寫報告、寫提案，想讓文字幫自己加分。", "stations": ["structure", "editing", "professional", "ai"] },
+  { "id": "marketer", "title": "行銷與小編", "intro": "負責文案、社群貼文與電子報，想寫出有人看、有人買單的內容。", "stations": ["copywriting", "content", "structure", "ai"] },
+  { "id": "creator", "title": "創作者與自媒體", "intro": "經營部落格、方格子、電子報或個人品牌，想穩定產出、累積讀者。", "stations": ["start", "ideas", "content", "career"] },
+  { "id": "author", "title": "想出書的人", "intro": "想寫一本自己的書，從累積作品、寫企劃到和出版社合作。", "stations": ["ideas", "structure", "book", "career"] }
+]

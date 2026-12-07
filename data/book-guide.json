@@ -1,0 +1,47 @@
+{
+  "note": "書摘引文逐字取自原書，著作權屬作者與出版社，不在本 repo 的 CC BY 4.0 授權範圍內。每則 100 字內。",
+  "books": [
+    {
+      "resource": "book-cash-power",
+      "edition": "2022 年初版",
+      "chapters": [
+        { "no": "第 1 章", "title": "走出迷霧森林，不再害怕寫作", "stations": ["start"] },
+        { "no": "第 2 章", "title": "搞定寫作元素，讓你無往不利", "stations": ["copywriting"] },
+        { "no": "第 3 章", "title": "如何設定精準的目標受眾？", "stations": ["copywriting", "content"] },
+        { "no": "第 4 章", "title": "活用「FABE 銷售法則」，寫出鏗鏘有力好文案", "stations": ["copywriting"] },
+        { "no": "第 5 章", "title": "打造有效的行動呼籲，與客戶產生共鳴", "stations": ["copywriting"] },
+        { "no": "第 6 章", "title": "擬定內容策略，讓優質內容被看見", "stations": ["content"] },
+        { "no": "第 7 章", "title": "寫出吸睛好標題，擄獲讀者的芳心", "stations": ["copywriting"] },
+        { "no": "第 8 章", "title": "寫出引人入勝公司簡介，建立和客戶的強大接觸點", "stations": ["professional"] },
+        { "no": "第 9 章", "title": "培養獨到觀點，讓目標受眾建立深刻印象", "stations": ["ideas"] },
+        { "no": "附錄", "title": "給未來寫作者的備忘錄", "stations": ["start", "career"] }
+      ]
+    },
+    {
+      "resource": "book-copywriting",
+      "edition": "2026 年三版（內文沿用 2023 年二版）",
+      "chapters": [
+        { "no": "第 1 章", "title": "揭開文案的神祕面紗", "stations": ["copywriting"] },
+        { "no": "第 2 章", "title": "何謂文案力", "stations": ["copywriting"] },
+        { "no": "第 3 章", "title": "奠定文案力的利基", "stations": ["copywriting"] },
+        { "no": "第 4 章", "title": "表達力：文案如何協助行銷", "stations": ["structure", "copywriting"] },
+        { "no": "第 5 章", "title": "說服力：用利益收買顧客的心", "stations": ["copywriting"] },
+        { "no": "第 6 章", "title": "感動力：用故事拉攏顧客與你同一國", "stations": ["structure"] },
+        { "no": "第 7 章", "title": "如何經營自己的社群媒體", "stations": ["content"] },
+        { "no": "第 8 章", "title": "不同類型的文案怎麼寫", "stations": ["professional", "copywriting"] },
+        { "no": "第 9 章", "title": "陪您走過一段創作的精神旅程", "stations": ["start"] },
+        { "no": "第 10 章", "title": "AI 寫作煉金術", "stations": ["ai"] }
+      ]
+    }
+  ],
+  "quotes": [
+    { "station": "start", "resource": "book-cash-power", "chapter": "第 1 章", "text": "第一個盲點，把寫作這事想得太困難。第二個盲點，把寫作當成了作文比賽。第三個盲點，寫不出強而有力的訴求。" },
+    { "station": "ideas", "resource": "book-cash-power", "chapter": "第 9 章", "text": "「我認為」測試：你的觀點能否放在「我認為」後，形成一個完整的句子。" },
+    { "station": "ideas", "resource": "book-cash-power", "chapter": "附錄", "text": "如果你想寫出擲地有聲的精彩篇章，光是文筆好還不夠，更要在字裡行間勾勒出明確、獨到的觀點。" },
+    { "station": "copywriting", "resource": "book-copywriting", "chapter": "第 2 章", "text": "文案力＝表達力 × 說服力 × 感動力" },
+    { "station": "copywriting", "resource": "book-cash-power", "chapter": "第 4 章", "text": "F（Features，特性）：介紹產品的特性和特質。A（Advantages，優點）：介紹產品本身的優點。B（Benefits，利益）：介紹產品帶給客戶的利益。E（Evidence，證據）：闡述產品卓越之處的具體證據。" },
+    { "station": "copywriting", "resource": "book-cash-power", "chapter": "第 7 章", "text": "六個好用的標題元素，分別是：問題、幫助、口碑、承諾、好奇以及數據。" },
+    { "station": "content", "resource": "book-cash-power", "chapter": "第 6 章", "text": "釐清目標與動機，讓行銷更有方向。勾勒目標受眾，針對需求來撰寫內容。鎖定利基市場，把資源聚焦在值得投入的領域。" },
+    { "station": "professional", "resource": "book-cash-power", "chapter": "第 8 章", "text": "引發關注：不要過度美化公司形象，而是要講重點，吸引大眾的關注。" }
+  ]
+}

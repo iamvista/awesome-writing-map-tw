@@ -1,0 +1,36 @@
+<!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
+
+# 第 07 站｜出书与作者经营
+
+**这一站回答什么**：想出一本书，从企划、投稿出版社到上市后的作者经营。
+
+共 11 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+
+## 建议先看这三篇
+
+维护者建议的顺序，可以依自己的需要跳着看。
+
+1. [想要一圆出版梦？请先理解潜在读者、试写内容和评估卖相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream)：先想清楚读者、试写内容和卖相
+2. [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)：写好出版企画，向出版社提案
+3. [写给想出书的朋友：从选题到上市，我在《零基础学 Vibe Coding》走过的完整出书流程](https://www.vista.tw/blog/how-to-publish-your-first-book)：从选题到上市，看完整的出书流程
+
+## 文章（9）
+
+- ⭐ [写给想出书的朋友：从选题到上市，我在《零基础学 Vibe Coding》走过的完整出书流程](https://www.vista.tw/blog/how-to-publish-your-first-book)（2026）：从选题、提案到上市，一步步走完出书流程。
+- ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)（2022）：了解编辑想看什么，向出版社提案才容易成功。
+- [看好友永锡用 AI 写一本书：当卡片盒长出了第三只手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain)（2026）：看书稿如何用卡片盒加 AI 语意搜寻整理成书。
+- [从选择期刊到掌控学术命运：一套可复制的投稿策略](https://www.vista.tw/blog/journal-selection-strategy)（2026）：依目标与适配度选期刊，建立可复制的投稿策略。
+- [文字创富：出书有什么魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the)（2024）：认识出版对作者的价值，再决定要不要出书。
+- [出版自己的书，当名片对外自我介绍](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的书当名片，建立对外的专业身分。
+- [《维斯塔茧居日记》：如何投稿给媒体](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒体投稿并被采用。
+- [想出书吗？这个出版界的Kickstarter平台可以帮你搞定！](https://www.vista.tw/blog/want-to-write-a-book-this)（2019）：认识出版界的集资平台，协助实现出书计划。
+- [想要一圆出版梦？请先理解潜在读者、试写内容和评估卖相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream)（2019）：出书前先理解潜在读者、试写内容并评估卖相。
+
+## 影片、访谈与讲座（2）
+
+- [《高效人生商学院》新书访谈｜EP.008《文案力就是你的钞能力》（作者：郑纬筌Vista）](https://www.youtube.com/watch?v=ALQyfJkGi88)（访谈・Vista Cheng，2022）：新书访谈：这本文案书想解决哪些写作卡关
+- [周详 新书快报 内容感动行销 方言文化 郑纬筌 文字还有力量吗？写部落格还有人看吗？](https://www.youtube.com/watch?v=GP7ydYUMXyQ)（访谈・周详，2019）：影像时代写部落格还有人看吗，谈文字的力量
+
+---
+
+← [06｜与 AI 一起写](06-ai.md)｜[回到总览](../README.md)｜[08｜专业与学术写作](08-professional.md) →

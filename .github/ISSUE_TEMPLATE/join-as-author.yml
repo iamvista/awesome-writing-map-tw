@@ -1,0 +1,42 @@
+name: 申請成為收錄作者
+description: 寫作老師、編輯或創作者，想把自己的免費寫作資源收進地圖
+title: "[作者申請] "
+labels: ["author-application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        送出前請先看過[加入說明](https://github.com/iamvista/awesome-writing-map-tw/blob/main/JOIN.md)。
+        資料送出後會公開在這個 issue 裡，請只填你願意公開的內容。
+  - type: input
+    id: name
+    attributes:
+      label: 顯示名稱
+    validations:
+      required: true
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一段自我介紹（80 字內）
+      description: 你教什麼、教誰。請避免「最強」「保證」這類用語
+    validations:
+      required: true
+  - type: textarea
+    id: channels
+    attributes:
+      label: 網站與頻道
+      description: 一行一個完整網址
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: 免費資源（至少 5 項）
+      description: 一行一項：標題｜完整網址｜一句話說明它解決什麼寫作問題
+    validations:
+      required: true
+  - type: textarea
+    id: paid
+    attributes:
+      label: 書或付費課程（選填）
+      description: 一行一項：名稱｜網址

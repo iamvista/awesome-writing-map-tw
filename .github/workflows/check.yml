@@ -1,0 +1,27 @@
+name: 檢查
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 1 * * 1" # 每週一 09:00（臺灣時間）掃一次失效連結
+  workflow_dispatch:
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: 資料格式與四語產生檔一致
+        run: node scripts/build.mjs --check
+      - name: 中文用字
+        run: node scripts/lint-zh.mjs
+      - name: 失效連結
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --exclude-path i18n --exclude-path node_modules --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "github\.com/iamvista/awesome-writing-map-tw" "./**/*.md"
+          fail: ${{ github.event_name != 'schedule' }}
