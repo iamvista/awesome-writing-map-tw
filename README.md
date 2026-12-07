@@ -11,7 +11,7 @@
 
 地圖從 Vista（鄭緯筌）三十年來寫過的文章、書、開過的課與接受過的訪談開始整理，也歡迎其他寫作老師與創作者[加入收錄](JOIN.md)，或[推薦你覺得有用的寫作資源](CONTRIBUTING.md)。
 
-> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外三張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外四張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
 
 <!-- BEGIN:stats -->
 10 站寫作路線｜217 篇文章｜60 支影片｜9 份簡報｜24 項免費工具與課程｜9 項書與付費課程｜1 位作者
@@ -114,4 +114,4 @@
 
 ## 維護者
 
-這份地圖由鄭緯筌（Vista Cheng）維護，聯絡方式見 [MAINTAINER.md](MAINTAINER.md)。姊妹地圖：[臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)、[臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)、[AI 賦能學術研究與寫作資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)。
+這份地圖由鄭緯筌（Vista Cheng）維護，聯絡方式見 [MAINTAINER.md](MAINTAINER.md)。姊妹地圖：[臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)、[臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)、[AI 賦能學術研究與寫作資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)、[臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)。
