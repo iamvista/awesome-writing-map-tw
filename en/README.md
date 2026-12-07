@@ -13,8 +13,10 @@ Writing lessons scattered across blogs, books, courses and interview videos, arr
 
 The map starts from the articles, books, courses and interviews that Vista Cheng (鄭緯筌) has produced over thirty years, and other writing teachers and creators are welcome to [join the map](JOIN.md) or [recommend a writing resource you find useful](CONTRIBUTING.md).
 
+> **Writing teachers can take it straight into class**: every station comes with a 15-minute writing exercise, with steps and a clear finish line, licensed CC BY 4.0 (just credit the source). See the [sample exercise at Station 00](stations/00-start.md#15-minute-exercise-ten-minutes-without-stopping), and the [teacher guide](FOR-TEACHERS.md) for details.
+
 <!-- BEGIN:stats -->
-10 stations | 217 articles | 60 videos | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
+10 stations | 217 articles | 36 videos | 24 podcast episodes | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
 <!-- END:stats -->
 
 ---
@@ -28,6 +30,8 @@ The map starts from the articles, books, courses and interviews that Vista Cheng
 ---
 
 ## Get started
+
+**Want book notes first?** [How to read the two copywriting books](BOOKS.md) shows which station each chapter maps to, so you can start with the chapter that fits where you are stuck. Station pages also carry verbatim book excerpts.
 
 **By what you're stuck on:**
 
@@ -104,7 +108,7 @@ For good books about writing, see the writing shelf of the sister map, the [Taiw
 
 - **Recommend a writing resource**: articles, videos, free courses and tools are all welcome. [Recommend it with the form](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml).
 - **Writing teachers and creators, join the map**: if you have five or more free, public writing resources, you can [apply to be a listed author](JOIN.md).
-- **Report a broken link or typo**: [open an issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new), or send a pull request directly.
+- **Report a broken link**: [use the form](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml) (in Chinese; English is fine). For typos, [open an issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new) or send a pull request directly.
 
 No GitHub account? You can also write via the [vista.tw contact page](https://www.vista.tw/contact). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
 

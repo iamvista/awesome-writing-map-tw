@@ -11,10 +11,12 @@
 
 地图从 Vista（郑纬筌）三十年来写过的文章、书、开过的课与接受过的访谈开始整理，也欢迎其他写作老师与创作者[加入收录](JOIN.md)，或[推荐你觉得有用的写作资源](CONTRIBUTING.md)。
 
+> **写作老师可以直接带进课堂**：每一站都附一个 15 分钟的写作练习，有步骤、有完成的样子，授权 CC BY 4.0，注明出处就能用。先看[第 00 站的范例](stations/00-start.md#15-分钟练习十分钟不停笔)，更多说明见[给老师的说明](FOR-TEACHERS.md)。
+
 > 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地图的网页版，可以依身分、类型筛选，也能搜寻。另外四张姊妹地图的总览在 [vista.tw/maps](https://www.vista.tw/maps)。
 
 <!-- BEGIN:stats -->
-10 站写作路线｜217 篇文章｜60 支影片｜9 份简报｜24 项免费工具与课程｜9 项书与付费课程｜1 位作者
+10 站写作路线｜217 篇文章｜36 支影片｜24 集 Podcast｜9 份简报｜24 项免费工具与课程｜9 项书与付费课程｜1 位作者
 <!-- END:stats -->
 
 ---
@@ -28,6 +30,8 @@
 ---
 
 ## 现在就开始
+
+**想先读书摘导读：** [两本文案书怎么读](BOOKS.md)，每一章对应哪一站，卡在哪就先读哪一章，各站页面还有逐字书摘。
 
 **依你现在卡住的事：**
 
@@ -104,7 +108,7 @@
 
 - **推荐一项写作资源**：文章、影片、免费课或工具都可以，[用表单推荐](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)。
 - **写作老师与创作者加入收录**：有 5 项以上公开免费的写作教学资源，就可以[申请成为收录作者](JOIN.md)。不熟 GitHub 的老师请看[给老师的说明](FOR-TEACHERS.md)，寄一份资料就好。
-- **回报失效连结或错字**：[开 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接开 PR。
+- **回报失效连结**：[用表单回报](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml)。错字请[开 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接开 PR。
 
 不会用 GitHub 也没关系，可以到 [vista.tw 联络页](https://www.vista.tw/contact)写信寄来。收录标准与格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

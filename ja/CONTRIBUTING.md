@@ -6,7 +6,7 @@
 
 1. **執筆リソースの推薦**：[推薦フォーム](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)に、URL と、そのリソースがどんな書く悩みを解決するかを一文で書いてください（フォームは中国語です）。
 2. **ライティング講師・クリエイターとしての掲載**：[掲載著者に応募する](JOIN.md)をご覧ください。
-3. **リンク切れや誤字の報告**：[issue を作成](https://github.com/iamvista/awesome-writing-map-tw/issues/new)するか、そのまま PR を送ってください。
+3. **リンク切れの報告**：[フォームから報告](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml)してください（フォームは中国語です）。誤字は [issue を作成](https://github.com/iamvista/awesome-writing-map-tw/issues/new)するか、そのまま PR を送ってください。
 4. **GitHub を使わない場合**：https://www.vista.tw/contact から、同じ内容をメールで送ってください。
 
 ## 掲載基準

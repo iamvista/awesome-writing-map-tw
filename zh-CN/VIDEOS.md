@@ -8,7 +8,7 @@
 
 - [【郑纬筌的职场经验谈-Chat GPT是什么？】](https://www.youtube.com/watch?v=JV6ZESlJb0A)（访谈・品硕创新・职场冰淇淋，2024）：善用 ChatGPT 与智能工具，建立 AI 辅助写作的做法
 - [阅读人专访《ChatGPT提问课，做个懂AI的高效工作者》《慢读秒懂数位好文案》专访 Vista](https://www.youtube.com/watch?v=wdprtEZxVis)（访谈・阅读人 郑俊德，2024）：文案别卖弄文采，把 ChatGPT 当同事好好提问
-- [郑立德的深夜读书会：多产快手畅销作家讲师郑纬筌（Vista）老师分享新书：《ChatGPT提问课，做个懂AI的高效工作者》](https://www.youtube.com/watch?v=gWaW27ulYH4)（访谈・Vista Cheng，2024）：文案别卖弄文采，把 ChatGPT 当同事好好提问
+- [郑立德的深夜读书会：多产快手畅销作家讲师郑纬筌（Vista）老师分享新书：《ChatGPT提问课，做个懂AI的高效工作者》](https://www.youtube.com/watch?v=gWaW27ulYH4)（访谈・Vista Cheng，2024）：新书导读：把 ChatGPT 当同事好好提问，答案才用得上
 - [1分钟惊艳ChatGPT爆款文案写作圣经 布克文化出版 郑纬筌 AI工具其实是答案的推理引擎，而不是搜寻引擎。 周详 新书快报](https://www.youtube.com/watch?v=njge9ra3YS8)（访谈・周详，2023）：AI 是推理引擎，个人观点与风格仍要自己来
 - [高效人生商学院专访Vista：《1分钟惊艳ChatGPT爆款文案写作圣经：写作教练Vista教你用ChatGPT写出引人入胜的销售文案》](https://www.youtube.com/watch?v=AhrKx6Esb3M)（访谈・Vista Cheng，2023）：新书访谈：用 ChatGPT 辅助文案写作的心法
 - [郑立德的深夜读书会：《文案力就是你的钞能力》作者郑纬筌 Vista 老师导读](https://www.youtube.com/watch?v=7aHDCATDXY8)（访谈・Vista Cheng，2023）：作者导读《文案力就是你的钞能力》，重新爱上写作

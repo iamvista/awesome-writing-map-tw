@@ -10,7 +10,7 @@
 
 - [【鄭緯筌の職場体験談：ChatGPT とは？】](https://www.youtube.com/watch?v=JV6ZESlJb0A)（インタビュー・品碩創新・職場冰淇淋、2024）：ChatGPT とスマートツールを活かし、AI 補助の執筆の進め方を作る。
 - [読書人インタビュー『ChatGPT 質問講座』『ゆっくり読んですぐわかるデジタルコピー』Vista に聞く](https://www.youtube.com/watch?v=wdprtEZxVis)（インタビュー・閱讀人 鄭俊德、2024）：コピーは文才をひけらかさず、ChatGPT を同僚のように丁寧に質問する。
-- [鄭立徳の深夜読書会：多作で執筆の速いベストセラー作家・講師 鄭緯筌（Vista）さんの新刊『ChatGPT 質問講座』を語る](https://www.youtube.com/watch?v=gWaW27ulYH4)（インタビュー・Vista Cheng、2024）：コピーは文才をひけらかさず、ChatGPT を同僚のように丁寧に質問する。
+- [鄭立徳の深夜読書会：多作で執筆の速いベストセラー作家・講師 鄭緯筌（Vista）さんの新刊『ChatGPT 質問講座』を語る](https://www.youtube.com/watch?v=gWaW27ulYH4)（インタビュー・Vista Cheng、2024）：新刊の紹介：ChatGPT を同僚のように丁寧に質問して、使える答えを引き出す。
 - [『1分で驚く ChatGPT ヒットコピー執筆バイブル』布克文化 鄭緯筌：AI ツールは検索エンジンではなく答えの推論エンジン。周詳の新刊速報](https://www.youtube.com/watch?v=njge9ra3YS8)（インタビュー・周詳、2023）：AI は推論エンジン。個人の視点と文体は、自分で持つ必要がある。
 - [高効率人生ビジネススクール Vista インタビュー：『1分で驚く ChatGPT ヒットコピー執筆バイブル』](https://www.youtube.com/watch?v=AhrKx6Esb3M)（インタビュー・Vista Cheng、2023）：新刊インタビュー：ChatGPT を使ったコピー執筆の考え方。
 - [鄭立徳の深夜読書会：『コピー力はあなたの稼ぐ力』著者・鄭緯筌 Vista さんによる解説](https://www.youtube.com/watch?v=7aHDCATDXY8)（インタビュー・Vista Cheng、2023）：著者による解説：『コピー力はあなたの稼ぐ力』で、書くことをもう一度好きになる。

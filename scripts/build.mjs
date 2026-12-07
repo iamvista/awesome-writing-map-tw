@@ -69,7 +69,7 @@ const UI = {
     crH1: "# 收錄作者", crIntro: "地圖裡每一項資源都標明作者。想加入的寫作老師與創作者，請看[加入收錄作者](JOIN.md)。",
     crCols: "| 作者 | 介紹 | 免費資源 |", maint: "（維護者）", items: (n) => `${n} 項`,
     sitesH: "## 網站與頻道", perStH: "## 各站收錄", perStCols: "| 站別 | 免費 | 付費 |", crBack: "回到收錄作者",
-    stats: (a, v, sl, t, p, c) => `10 站寫作路線｜${a} 篇文章｜${v} 支影片｜${sl} 份簡報｜${t} 項免費工具與課程｜${p} 項書與付費課程｜${c} 位作者`,
+    stats: (a, v, pod, sl, t, p, c) => `10 站寫作路線｜${a} 篇文章｜${v} 支影片｜${pod} 集 Podcast｜${sl} 份簡報｜${t} 項免費工具與課程｜${p} 項書與付費課程｜${c} 位作者`,
     taskCols: "| 你現在…… | 從這一站開始 |",
     stLine: (s, l, f, p) => `- **${l}**（${f} 項${p ? `＋付費 ${p}` : ""}）：${s.solves}`,
     note: "",
@@ -111,7 +111,7 @@ const UI = {
     crH1: "# Listed Authors", crIntro: "Every resource on the map names its author. Writing teachers and creators who want to join: see [Join as a listed author](JOIN.md).",
     crCols: "| Author | About | Free resources |", maint: " (maintainer)", items: (n) => `${n}`,
     sitesH: "## Websites and channels", perStH: "## Resources by station", perStCols: "| Station | Free | Paid |", crBack: "Back to listed authors",
-    stats: (a, v, sl, t, p, c) => `10 stations | ${a} articles | ${v} videos | ${sl} slide decks | ${t} free tools and courses | ${p} books and paid courses | ${c} author${c > 1 ? "s" : ""}`,
+    stats: (a, v, pod, sl, t, p, c) => `10 stations | ${a} articles | ${v} videos | ${pod} podcast episodes | ${sl} slide decks | ${t} free tools and courses | ${p} books and paid courses | ${c} author${c > 1 ? "s" : ""}`,
     taskCols: "| Where you are stuck | Start at |",
     stLine: (s, l, f, p) => `- **${l}** (${f} items${p ? ` + ${p} paid` : ""}): ${s.solves}`,
     note: "> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.\n",
@@ -153,7 +153,7 @@ const UI = {
     crH1: "# 掲載著者", crIntro: "マップのすべてのリソースに著者を明記しています。参加したいライティング講師やクリエイターは[掲載著者になるには](JOIN.md)をご覧ください。",
     crCols: "| 著者 | 紹介 | 無料リソース |", maint: "（メンテナー）", items: (n) => `${n} 件`,
     sitesH: "## サイトとチャンネル", perStH: "## ステップ別の掲載数", perStCols: "| ステップ | 無料 | 有料 |", crBack: "掲載著者一覧へ戻る",
-    stats: (a, v, sl, t, p, c) => `10 ステップ｜記事 ${a} 本｜動画 ${v} 本｜スライド ${sl} 本｜無料ツールと講座 ${t} 件｜書籍と有料講座 ${p} 件｜著者 ${c} 名`,
+    stats: (a, v, pod, sl, t, p, c) => `10 ステップ｜記事 ${a} 本｜動画 ${v} 本｜ポッドキャスト ${pod} 本｜スライド ${sl} 本｜無料ツールと講座 ${t} 件｜書籍と有料講座 ${p} 件｜著者 ${c} 名`,
     taskCols: "| いま…… | ここから |",
     stLine: (s, l, f, p) => `- **${l}**（${f} 件${p ? `＋有料 ${p}` : ""}）：${s.solves}`,
     note: "> 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。\n",
@@ -402,7 +402,7 @@ function render(lang) {
   const free = R.filter((r) => !isPaid(r));
   const cnt = (k) => free.filter((r) => r.kind === k).length;
   const blocks = {
-    stats: U.stats(cnt("article"), cnt("video"), cnt("slides"), cnt("tool") + cnt("handbook") + cnt("course"), R.filter(isPaid).length, CRE.length),
+    stats: U.stats(cnt("article"), free.filter((r) => r.kind === "video" && r.videoKind !== "podcast").length, free.filter((r) => r.kind === "video" && r.videoKind === "podcast").length, cnt("slides"), cnt("tool") + cnt("handbook") + cnt("course"), R.filter(isPaid).length, CRE.length),
     tasks: [U.taskCols, "|---|---|", ...STA.map((s) => `| ${s.task} | [${U.full(s)}](stations/${file(s)}) |`)].join("\n"),
     stations: STA.map((s) => U.stLine(s, `[${U.full(s)}](stations/${file(s)})`, counts[s.id].free, counts[s.id].paid)).join("\n"),
     roles: ROL.map((r) => `- **[${r.title}](roles/${r.id}.md)**${U.sep}${r.intro}`).join("\n"),

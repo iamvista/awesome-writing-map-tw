@@ -11,10 +11,12 @@
 
 地圖從 Vista（鄭緯筌）三十年來寫過的文章、書、開過的課與接受過的訪談開始整理，也歡迎其他寫作老師與創作者[加入收錄](JOIN.md)，或[推薦你覺得有用的寫作資源](CONTRIBUTING.md)。
 
+> **寫作老師可以直接帶進課堂**：每一站都附一個 15 分鐘的寫作練習，有步驟、有完成的樣子，授權 CC BY 4.0，註明出處就能用。先看[第 00 站的範例](stations/00-start.md#15-分鐘練習十分鐘不停筆)，更多說明見[給老師的說明](FOR-TEACHERS.md)。
+
 > 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外四張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
 
 <!-- BEGIN:stats -->
-10 站寫作路線｜217 篇文章｜60 支影片｜9 份簡報｜24 項免費工具與課程｜9 項書與付費課程｜1 位作者
+10 站寫作路線｜217 篇文章｜36 支影片｜24 集 Podcast｜9 份簡報｜24 項免費工具與課程｜9 項書與付費課程｜1 位作者
 <!-- END:stats -->
 
 ---
@@ -28,6 +30,8 @@
 ---
 
 ## 現在就開始
+
+**想先讀書摘導讀：** [兩本文案書怎麼讀](BOOKS.md)，每一章對應哪一站，卡在哪就先讀哪一章，各站頁面還有逐字書摘。
 
 **依你現在卡住的事：**
 
@@ -104,7 +108,7 @@
 
 - **推薦一項寫作資源**：文章、影片、免費課或工具都可以，[用表單推薦](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)。
 - **寫作老師與創作者加入收錄**：有 5 項以上公開免費的寫作教學資源，就可以[申請成為收錄作者](JOIN.md)。不熟 GitHub 的老師請看[給老師的說明](FOR-TEACHERS.md)，寄一份資料就好。
-- **回報失效連結或錯字**：[開 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接開 PR。
+- **回報失效連結**：[用表單回報](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml)。錯字請[開 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接開 PR。
 
 不會用 GitHub 也沒關係，可以到 [vista.tw 聯絡頁](https://www.vista.tw/contact)寫信寄來。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

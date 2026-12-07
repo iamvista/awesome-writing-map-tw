@@ -1,0 +1,30 @@
+name: 回報失效連結
+description: 地圖上的連結打不開、跳轉錯誤，或內容已經下架
+title: "[失效連結] "
+labels: ["broken-link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝回報！送出的內容會公開在這個 issue 裡。
+  - type: input
+    id: url
+    attributes:
+      label: 失效的連結
+      description: 打不開或內容不對的完整網址
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 出現在哪一頁
+      description: 例如某一站、某位作者頁，或 ARTICLES.md
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補充
+      description: 看到什麼狀況（404、轉到別頁、需要登入等），如果知道新網址也請附上
+    validations:
+      required: false

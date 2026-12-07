@@ -4,7 +4,7 @@ Thank you for helping make this map more complete. Any writer, reader or writing
 
 1. **Recommend a writing resource**: [open the recommendation form](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml) and give the URL plus a sentence on which writing problem it solves. (The form itself is in Chinese; English submissions are fine.)
 2. **Writing teachers and creators, join the map**: see [Join as a Listed Author](JOIN.md).
-3. **Report a broken link or typo**: [open an issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new), or send a pull request directly.
+3. **Report a broken link**: [use the form](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml) (the form is in Chinese; English is fine). For typos, [open an issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new) or send a pull request directly.
 4. **Not on GitHub?** Send the same information via https://www.vista.tw/contact .
 
 The map is maintained in Traditional Chinese, and the English pages are translated from it.

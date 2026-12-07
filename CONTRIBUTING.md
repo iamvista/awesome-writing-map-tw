@@ -4,7 +4,7 @@
 
 1. **推薦一項寫作資源**：[開推薦表單](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)，附上網址與一句話說明它解決什麼寫作問題。
 2. **寫作老師與創作者加入收錄**：看[加入收錄作者](JOIN.md)。
-3. **回報失效連結或錯字**：[開 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接開 PR。
+3. **回報失效連結**：[用表單回報](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml)。錯字請[開 issue](https://github.com/iamvista/awesome-writing-map-tw/issues/new)，或直接開 PR。
 4. **不使用 GitHub**：到 https://www.vista.tw/contact 寫信寄來同樣的資料。
 
 ## 收錄標準

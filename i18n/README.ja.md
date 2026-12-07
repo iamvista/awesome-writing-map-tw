@@ -13,6 +13,8 @@
 
 > **日本語版について**：このマップは台湾の読者向けに作られており、掲載しているリソースの多くは繁体字中国語です。記事のリンクは vista.tw にある日本語訳のページを指します。動画やツールは中国語です。開くかどうかを判断できるよう、タイトルと一言の要点を日本語に訳しています。書名の日本語訳は内容を伝えるための参考訳です。
 
+> **ライティング講師はそのまま授業で使えます**：各ステップに 15 分間の練習が付いています。手順と「できあがりの目安」があり、CC BY 4.0 なので出典を書けば使えます。まず[ステップ 00 の例](stations/00-start.md#15分間の練習10分間手を止めない)をご覧ください。詳しくは[講師向けの説明](FOR-TEACHERS.md)（中国語）へ。
+
 <!-- BEGIN:stats -->
 <!-- END:stats -->
 
@@ -27,6 +29,8 @@
 ---
 
 ## さっそく始める
+
+**まず書籍の読みどころから：** [二冊のコピー本の読み方](BOOKS.md)で、各章がどのステップに対応するかが分かります。困っているところの章から読めば大丈夫です。各ステップのページには原書からの抜粋もあります。
 
 **いま困っていることから選ぶ：**
 
@@ -64,7 +68,7 @@
 
 - **執筆リソースを推薦する**：記事、動画、無料講座、ツールのどれでも歓迎します。[フォームから推薦](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=recommend-resource.yml)してください（フォームは中国語です）。
 - **ライティング講師・クリエイターとして掲載を申し込む**：公開・無料の執筆教材が 5 件以上あれば、[掲載著者に応募](JOIN.md)できます。
-- **リンク切れや誤字を報告する**：[issue を作成](https://github.com/iamvista/awesome-writing-map-tw/issues/new)するか、そのまま PR を送ってください。
+- **リンク切れを報告する**：[フォームから報告](https://github.com/iamvista/awesome-writing-map-tw/issues/new?template=report-broken-link.yml)してください（フォームは中国語です）。誤字は [issue を作成](https://github.com/iamvista/awesome-writing-map-tw/issues/new)するか、そのまま PR を送ってください。
 
 GitHub を使わない場合は、[vista.tw のお問い合わせページ](https://www.vista.tw/contact)からメールで送ってください。掲載基準と形式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
