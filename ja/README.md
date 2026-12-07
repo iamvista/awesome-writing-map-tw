@@ -75,17 +75,17 @@
 
 <!-- BEGIN:featured -->
 - [指導教員への手紙に「もう少し考えてみて」としか返ってこない？大学院生の手紙の三原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)：指導教員への手紙の三原則：一通一問、行動を明記、件名に日付。
-- [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide)：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
-- [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book)：テーマ選びから発売まで、本を出す流れを順を追ってたどる。
+- [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：テーマ選びからプラットフォーム、収益化まで、ニュースレター運営の一通りのやり方。
+- [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：テーマ選びから発売まで、本を出す流れを順を追ってたどる。
 - [AI の文章になぜあなたらしさがない？センス、判断力、スタイルファイル｜AI コンテンツ制作システムワークショップ授業記録](https://www.youtube.com/watch?v=aFsBYV5ZsUU)：AI の文章に自分らしさが出ない。先にスタイルファイルを作り、AI が下書きして自分が直す。
-- [なぜAIが書いたコピーライティングはいつも編集者のものに似てしまうのでしょうか？ 役割、使命、文脈、形式の4つの要素を加えると違ってきます。](https://www.vista.tw/ja/blog/ai-copywriting-four-elements)：役割・タスク・文脈・形式を補い、AI のコピーが平凡になるのを防ぐ。
-- [読者があなたの記事は AI によって書かれたようだと言われたとき: 中国のライターが脱 AI を行うためのチェックリスト](https://www.vista.tw/ja/blog/de-ai-writing-checklist)：チェックリストで、AI 推敲後の冷たい中国語を自分の声に戻す。
-- [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration)：プロの書き手はひらめきを待たず、手順と習慣で書き始める。
-- [ストーリーの伝え方がわからないのではなく、ストーリーには構造があることを誰も教えてくれなかっただけです。](https://www.vista.tw/ja/blog/story-generator)：物語には構造がある。それを学べば経験を人の心に届く形で語れる。
-- [フリーライティング：ライティングスキルを向上させるための最も低い敷居、食後5分で練習できる](https://www.vista.tw/ja/blog/freewriting-five-minute-start)：食後の五分間フリーライティングは、最もハードルの低い入門練習。
-- [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck)：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
-- [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery)：対象への意識と画面への意識で、文章を読み手の心に届ける。
-- [AI コピーライティングの 4 段階の方法論: 「正しいが冷たい」から「クリックしたくなる」まで](https://www.vista.tw/ja/blog/ai-copywriting-method)：四段階でコピーを分解し、AI の文章に温かみを加える。
+- [なぜAIが書いたコピーライティングはいつも編集者のものに似てしまうのでしょうか？ 役割、使命、文脈、形式の4つの要素を加えると違ってきます。](https://www.vista.tw/ja/blog/ai-copywriting-four-elements?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：役割・タスク・文脈・形式を補い、AI のコピーが平凡になるのを防ぐ。
+- [読者があなたの記事は AI によって書かれたようだと言われたとき: 中国のライターが脱 AI を行うためのチェックリスト](https://www.vista.tw/ja/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：チェックリストで、AI 推敲後の冷たい中国語を自分の声に戻す。
+- [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：プロの書き手はひらめきを待たず、手順と習慣で書き始める。
+- [ストーリーの伝え方がわからないのではなく、ストーリーには構造があることを誰も教えてくれなかっただけです。](https://www.vista.tw/ja/blog/story-generator?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：物語には構造がある。それを学べば経験を人の心に届く形で語れる。
+- [フリーライティング：ライティングスキルを向上させるための最も低い敷居、食後5分で練習できる](https://www.vista.tw/ja/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：食後の五分間フリーライティングは、最もハードルの低い入門練習。
+- [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
+- [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：対象への意識と画面への意識で、文章を読み手の心に届ける。
+- [AI コピーライティングの 4 段階の方法論: 「正しいが冷たい」から「クリックしたくなる」まで](https://www.vista.tw/ja/blog/ai-copywriting-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：四段階でコピーを分解し、AI の文章に温かみを加える。
 <!-- END:featured -->
 
 ---

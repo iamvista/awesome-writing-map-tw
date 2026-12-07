@@ -12,9 +12,9 @@
 
 The maintainer's suggested order. Skip around as you need.
 
-1. [Want to fulfill your publishing dream? Please first understand potential readers, test content and evaluate sales](https://www.vista.tw/en/blog/want-to-fulfill-your-publishing-dream): First get clear on your readers, sample content and how it will sell
-2. [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to): Write a publishing proposal and pitch it to publishers
-3. [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book): From topic to launch: see the whole publishing process
+1. [Want to fulfill your publishing dream? Please first understand potential readers, test content and evaluate sales](https://www.vista.tw/en/blog/want-to-fulfill-your-publishing-dream?utm_source=github&utm_medium=writing-map&utm_campaign=en): First get clear on your readers, sample content and how it will sell
+2. [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=en): Write a publishing proposal and pitch it to publishers
+3. [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=en): From topic to launch: see the whole publishing process
 
 ## 15-minute exercise: A One-Page Book Proposal
 
@@ -28,16 +28,16 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Articles (10)
 
-- ⭐ [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book) (2026): Walk through the whole publishing process, from topic and proposal to launch.
-- ⭐ [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to) (2022): Know what editors want, and your proposal to a publisher is more likely to succeed.
-- [Watch my friend Yong Xi use AI to write a book: When the card box grows a third hand](https://www.vista.tw/en/blog/yung-hsi-ai-book-thebrain) (2026): See how a manuscript was organized into a book with a card-box system and AI semantic search.
-- [What the publishing industry really lacks is not exposure, but relationships](https://www.vista.tw/en/blog/publishing-industry-crisis) (2026): Why book marketing fades fast, and how nurturing reader relationships extends a new book's life.
-- [From choosing a journal to controlling your academic destiny: a replicable submission strategy](https://www.vista.tw/en/blog/journal-selection-strategy) (2026): Choose journals by goals and fit, and build a repeatable submission strategy.
-- [From book promotion to building an ecosystem of loyal fans: Pat Flynn’s all-round funnel marketing](https://www.vista.tw/en/blog/from-book-promotion-to-building-an) (2025): From pre-launch groundwork to ongoing marketing, learn how authors build a loyal fan ecosystem.
-- [Creating Wealth with Words: What’s the Charm of Publishing a Book?](https://www.vista.tw/en/blog/creating-wealth-with-words-whats-the) (2024): Understand what publishing offers an author before deciding to write a book.
-- [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use) (2021): Use your own book as a calling card to build professional standing.
-- [Vesta Cocoon Diaries: How to Submit to the Press](https://www.vista.tw/en/blog/vesta-cocoon-diaries-how-to-submit) (2021): Learn how to pitch the media and get published.
-- [Want to fulfill your publishing dream? Please first understand potential readers, test content and evaluate sales](https://www.vista.tw/en/blog/want-to-fulfill-your-publishing-dream) (2019): Before publishing, understand your readers, draft sample content and judge its appeal.
+- ⭐ [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Walk through the whole publishing process, from topic and proposal to launch.
+- ⭐ [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): Know what editors want, and your proposal to a publisher is more likely to succeed.
+- [Watch my friend Yong Xi use AI to write a book: When the card box grows a third hand](https://www.vista.tw/en/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): See how a manuscript was organized into a book with a card-box system and AI semantic search.
+- [What the publishing industry really lacks is not exposure, but relationships](https://www.vista.tw/en/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Why book marketing fades fast, and how nurturing reader relationships extends a new book's life.
+- [From choosing a journal to controlling your academic destiny: a replicable submission strategy](https://www.vista.tw/en/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Choose journals by goals and fit, and build a repeatable submission strategy.
+- [From book promotion to building an ecosystem of loyal fans: Pat Flynn’s all-round funnel marketing](https://www.vista.tw/en/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2025): From pre-launch groundwork to ongoing marketing, learn how authors build a loyal fan ecosystem.
+- [Creating Wealth with Words: What’s the Charm of Publishing a Book?](https://www.vista.tw/en/blog/creating-wealth-with-words-whats-the?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Understand what publishing offers an author before deciding to write a book.
+- [Publish your own book and use it as a business card to introduce yourself to the outside world](https://www.vista.tw/en/blog/publish-your-own-book-and-use?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2021): Use your own book as a calling card to build professional standing.
+- [Vesta Cocoon Diaries: How to Submit to the Press](https://www.vista.tw/en/blog/vesta-cocoon-diaries-how-to-submit?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2021): Learn how to pitch the media and get published.
+- [Want to fulfill your publishing dream? Please first understand potential readers, test content and evaluate sales](https://www.vista.tw/en/blog/want-to-fulfill-your-publishing-dream?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2019): Before publishing, understand your readers, draft sample content and judge its appeal.
 
 ## Videos, interviews and talks (4)
 

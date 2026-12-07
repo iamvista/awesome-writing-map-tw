@@ -249,7 +249,10 @@ function localize(lang) {
 // ---------- 產生一種語言 ----------
 function render(lang) {
   const U = UI[lang];
-  const { stations: STA, roles: ROL, creators: CRE, res: R, guide: G } = localize(lang);
+  const { stations: STA, roles: ROL, creators: CRE, res: R0, guide: G } = localize(lang);
+  // 連回 vista.tw 的網址加上來源參數，後臺才分得出地圖帶來的流量；已帶 utm 的（書頁）不重複加
+  const track = (u) => (/^https:\/\/www\.vista\.tw\//.test(u) && !/[?&]utm_/.test(u) ? `${u}${u.includes("?") ? "&" : "?"}utm_source=github&utm_medium=writing-map&utm_campaign=${lang}` : u);
+  const R = R0.map((r) => ({ ...r, url: track(r.url) }));
   const st = Object.fromEntries(STA.map((s) => [s.id, s]));
   const dkey = (r) => r.date || String(r.year || "");
   const byDate = (a, b) => dkey(b).localeCompare(dkey(a));

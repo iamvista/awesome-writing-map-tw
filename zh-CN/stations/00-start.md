@@ -10,9 +10,9 @@
 
 维护者建议的顺序，可以依自己的需要跳着看。
 
-1. [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)：门槛最低：每天饭后 5 分钟，先让手动起来
-2. [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)：不等灵感上门，把写作当成每天的工作
-3. [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)：把一次次的练习，变成持续下去的习惯
+1. [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：门槛最低：每天饭后 5 分钟，先让手动起来
+2. [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：不等灵感上门，把写作当成每天的工作
+3. [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：把一次次的练习，变成持续下去的习惯
 
 ## 15 分钟练习：十分钟不停笔
 
@@ -26,50 +26,50 @@
 
 ## 文章（44）
 
-- ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
-- ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
-- ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
-- ⭐ [动笔写作前，请先拟定内容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a)（2025）：动笔前先订内容策略，说清楚目的与读者。
-- ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique)（2024）：用固定流程，半小时写完一篇部落格文章。
-- ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical)（2024）：用具体做法养成每天写作的习惯。
-- [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
-- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note)（2026）：把读过的书写成可行动的输出笔记。
-- [灵感只能写五百字，纪律才能写十万字：AI 时代，写作为什么更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era)（2026）：灵感撑不起长篇，纪律才能累积十万字的产出。
-- [观念听过就忘？我把写作纪律，做成了两个你今天就能用的免费工具](https://www.vista.tw/blog/writing-discipline-tools)（2026）：用两个免费工具，把写作纪律变成每天可做的练习。
-- [写得丑，反而珍贵：那些涂改的墨渍里，藏着写作的真相](https://www.vista.tw/blog/imperfect-writing-is-precious)（2026）：接受粗糙的草稿，从涂改与重写中练出写作力。
-- [Ulysses 使用心得：一个作家为何告别工具焦虑，选择 Ulysses 回归简单写作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app)（2026）：放下工具焦虑，用简单环境专心动笔。
+- ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
+- ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
+- ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
+- ⭐ [动笔写作前，请先拟定内容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：动笔前先订内容策略，说清楚目的与读者。
+- ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小时写完一篇部落格文章。
+- ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
+- [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
+- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把读过的书写成可行动的输出笔记。
+- [灵感只能写五百字，纪律才能写十万字：AI 时代，写作为什么更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：灵感撑不起长篇，纪律才能累积十万字的产出。
+- [观念听过就忘？我把写作纪律，做成了两个你今天就能用的免费工具](https://www.vista.tw/blog/writing-discipline-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用两个免费工具，把写作纪律变成每天可做的练习。
+- [写得丑，反而珍贵：那些涂改的墨渍里，藏着写作的真相](https://www.vista.tw/blog/imperfect-writing-is-precious?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：接受粗糙的草稿，从涂改与重写中练出写作力。
+- [Ulysses 使用心得：一个作家为何告别工具焦虑，选择 Ulysses 回归简单写作](https://www.vista.tw/blog/why-i-choose-ulysses-writing-app?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：放下工具焦虑，用简单环境专心动笔。
 - [Vista电子报 No.102：告别工具焦虑，我选择了大道至简的写作方式](https://iamvista.substack.com/p/vista-no102)（2026）：选用让你忘记工具存在的写作方式。
-- [让 ChatGPT 当你的写作教练！五步骤启动创作灵感](https://www.vista.tw/blog/chatgpt-writing-coach)（2026）：用五步骤让 ChatGPT 担任写作教练并启动灵感。
-- [如何提升写作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills)（2025）：先求通顺表达，再逐步练习提升写作能力。
-- [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone)（2025）：用说故事强化认知，尝试更多元的写作型态。
-- [巧妙运用「杠杆」来写作](https://www.vista.tw/blog/use-leverage-skillfully-to-write)（2025）：借用杠杆概念，放大长年写作累积的成果。
-- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇于表达观点，文章才有分量。
-- [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and)（2024）：从日常生活取材，把想法与情感转成文字。
-- [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown)（2024）：从自由书写、认识读者到结构与观点，掌握下笔的四个起点。
-- [透过写作，增加你的运气面积](https://www.vista.tw/blog/increase-your-luck-area-through-writing)（2024）：用 Naval 的观点，看写作如何增加被机会找到的机率。
-- [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building)（2024）：建立输入与输出系统，稳定提升写作能力。
-- [掌握四个方法，帮助你有效率地写作](https://www.vista.tw/blog/master-four-methods-to-help-you)（2024）：用四个方法搭配 AI，提升写作效率。
-- [如何把握零碎时间从事写作](https://www.vista.tw/blog/how-to-seize-fragmented-time-for)（2024）：用五个方法把十分钟零碎时间变成稳定的写作时段。
-- [写在「七天闪电写作营」开营之前：让我们从建立正确的写作心态开始](https://www.vista.tw/blog/written-before-the-start-of-the)（2024）：写作前先建立正确心态，比技巧更重要。
-- [运用ABZ计划来精进写作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills)（2024）：用 A、B、Z 三套计划，替写作这条路留好进攻与后备方案。
-- [笔尖上的勇气：破解写作恐惧，找回创作初心](https://www.vista.tw/blog/courage-on-the-tip-of-the)（2024）：面对空白页的恐惧，用小步骤找回创作初心。
-- [奠定写作进步的基石，从自律与刻意练习开始](https://www.vista.tw/blog/lay-the-foundation-for-writing-progress)（2024）：以自律与刻意练习，奠定写作进步的基础。
-- [寻找生活重心，拥抱写作从建立仪式感开始](https://www.vista.tw/blog/finding-the-focus-of-life-and)（2023）：用写作仪式感建立生活重心，让动笔变稳定。
-- [如何营造个人的写作风格](https://www.vista.tw/blog/how-to-create-a-personal-writing)（2023）：透过多看、多听、多想，营造自己的写作风格。
-- [内容创作，从思考、观摩与大量练习开始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation)（2023）：内容创作从思考、观摩与大量练习开始。
-- [想学好写作？请小心避免这三个盲点](https://www.vista.tw/blog/want-to-learn-to-write-well-1)（2023）：避开三个常见盲点，写作学习才不走冤枉路。
-- [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing)（2023）：建立有效的写作流程，把感受与场景写给读者。
+- [让 ChatGPT 当你的写作教练！五步骤启动创作灵感](https://www.vista.tw/blog/chatgpt-writing-coach?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五步骤让 ChatGPT 担任写作教练并启动灵感。
+- [如何提升写作能力？](https://www.vista.tw/blog/how-to-improve-writing-skills?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：先求通顺表达，再逐步练习提升写作能力。
+- [踏出舒适圈，挑战更多元的写作型态与风格](https://www.vista.tw/blog/step-out-of-your-comfort-zone?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：用说故事强化认知，尝试更多元的写作型态。
+- [巧妙运用「杠杆」来写作](https://www.vista.tw/blog/use-leverage-skillfully-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：借用杠杆概念，放大长年写作累积的成果。
+- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：勇于表达观点，文章才有分量。
+- [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从日常生活取材，把想法与情感转成文字。
+- [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从自由书写、认识读者到结构与观点，掌握下笔的四个起点。
+- [透过写作，增加你的运气面积](https://www.vista.tw/blog/increase-your-luck-area-through-writing?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用 Naval 的观点，看写作如何增加被机会找到的机率。
+- [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：建立输入与输出系统，稳定提升写作能力。
+- [掌握四个方法，帮助你有效率地写作](https://www.vista.tw/blog/master-four-methods-to-help-you?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用四个方法搭配 AI，提升写作效率。
+- [如何把握零碎时间从事写作](https://www.vista.tw/blog/how-to-seize-fragmented-time-for?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用五个方法把十分钟零碎时间变成稳定的写作时段。
+- [写在「七天闪电写作营」开营之前：让我们从建立正确的写作心态开始](https://www.vista.tw/blog/written-before-the-start-of-the?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：写作前先建立正确心态，比技巧更重要。
+- [运用ABZ计划来精进写作技巧](https://www.vista.tw/blog/abz-plan-improve-writing-skills?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用 A、B、Z 三套计划，替写作这条路留好进攻与后备方案。
+- [笔尖上的勇气：破解写作恐惧，找回创作初心](https://www.vista.tw/blog/courage-on-the-tip-of-the?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：面对空白页的恐惧，用小步骤找回创作初心。
+- [奠定写作进步的基石，从自律与刻意练习开始](https://www.vista.tw/blog/lay-the-foundation-for-writing-progress?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：以自律与刻意练习，奠定写作进步的基础。
+- [寻找生活重心，拥抱写作从建立仪式感开始](https://www.vista.tw/blog/finding-the-focus-of-life-and?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用写作仪式感建立生活重心，让动笔变稳定。
+- [如何营造个人的写作风格](https://www.vista.tw/blog/how-to-create-a-personal-writing?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：透过多看、多听、多想，营造自己的写作风格。
+- [内容创作，从思考、观摩与大量练习开始](https://www.vista.tw/blog/content-creation-starts-with-thinking-observation?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：内容创作从思考、观摩与大量练习开始。
+- [想学好写作？请小心避免这三个盲点](https://www.vista.tw/blog/want-to-learn-to-write-well-1?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：避开三个常见盲点，写作学习才不走冤枉路。
+- [如何建立有效的写作流程](https://www.vista.tw/blog/how-to-create-an-effective-writing?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：建立有效的写作流程，把感受与场景写给读者。
 - [Vista电子报 No.9：现在是学习写作最好的时机](https://iamvista.substack.com/p/vista-no9)（2022）：现在就是学写作的好时机，练习不会骗人。
-- [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an)（2022）：大纲是为了确立方向，不必拘泥格式。
+- [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：大纲是为了确立方向，不必拘泥格式。
 - [Vista电子报 No.8：善用文字的力量，让梦想展翅高飞](https://iamvista.substack.com/p/vista-no8)（2022）：用文字连结各地读者，让梦想有出口。
 - [Vista电子报 No.7：写作，其实没有那么困难](https://iamvista.substack.com/p/vista-no7)（2022）：写作没那么难，从现在培养文案力开始。
 - [Vista电子报 No.6：踏上你的写作新旅程](https://iamvista.substack.com/p/vista-no6)（2022）：后疫情时代，用文字表达观点的写作起步提醒。
-- [上班族都应该具备的「写作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要写作力，这是职场沟通的核心能力。
-- [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help)（2022）：用回音法仿写学习对象，练出自己的文章。
-- [内容创作的第一堂课：先求有再求好，勇于输出与分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation)（2022）：先求有再求好，勇于输出与分享。
-- [《维斯塔茧居日记》：善用心智图规划写作架构](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use)（2021）：用心智图规划文章架构。
-- [「乔西咖啡沙龙」Podcast专访：Vista谈如何在日常中培养写作力？为何写作是各行各业必备能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista)（2021）：从日常培养写作力，理解为何各行各业都需要写作。
-- [教小学生写作文，让我体会三个写作的原则](https://www.vista.tw/blog/teaching-primary-school-students-to-write)（2019）：从教小学生写作文，体会三个写作原则。
+- [上班族都应该具备的「写作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：上班族需要写作力，这是职场沟通的核心能力。
+- [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：用回音法仿写学习对象，练出自己的文章。
+- [内容创作的第一堂课：先求有再求好，勇于输出与分享](https://www.vista.tw/blog/the-first-lesson-in-content-creation?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：先求有再求好，勇于输出与分享。
+- [《维斯塔茧居日记》：善用心智图规划写作架构](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：用心智图规划文章架构。
+- [「乔西咖啡沙龙」Podcast专访：Vista谈如何在日常中培养写作力？为何写作是各行各业必备能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：从日常培养写作力，理解为何各行各业都需要写作。
+- [教小学生写作文，让我体会三个写作的原则](https://www.vista.tw/blog/teaching-primary-school-students-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：从教小学生写作文，体会三个写作原则。
 
 ## 影片、访谈与讲座（12）
 

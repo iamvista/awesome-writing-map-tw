@@ -10,9 +10,9 @@
 
 維護者建議的順序，可以依自己的需要跳著看。
 
-1. [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)：用黃金三角搞定商務郵件與提案
-2. [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)：年終績效自評，寫成主管看得懂的成果
-3. [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)：採訪筆記與報導寫作的基本功
+1. [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：用黃金三角搞定商務郵件與提案
+2. [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：年終績效自評，寫成主管看得懂的成果
+3. [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：採訪筆記與報導寫作的基本功
 
 ## 15 分鐘練習：把結論搬到第一段
 
@@ -26,32 +26,32 @@
 
 ## 文章（26）
 
-- ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method)（2026）：養素材池塘、設定座標，練出精練短文。
-- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
-- [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
-- [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
-- [用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢](https://www.vista.tw/blog/ai-disclosure-ethics)（2026）：投稿論文時，照步驟寫出 AI 使用揭露聲明。
-- [別再叫 AI 幫你整理論文主題：用研究提問鷹架，把模糊念頭問成能寫的研究問題](https://www.vista.tw/blog/research-prompt-scaffold)（2026）：用提問鷹架，把模糊念頭問成可以動筆的研究問題。
-- [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports)（2026）：把報表數據講成商業故事，說服決策者。
-- [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/blog/social-science-research-writing-tsai)（2026）：跟著八個重點，把論文從選題、寫作走到投稿與回覆。
-- [週末完成論文初稿的秘密：從 Prof. David Stuckler 學到的「逆寫備料」五步流程](https://www.vista.tw/blog/weekend-paper-writing-five-step-method)（2026）：用逆寫備料五步流程，週末就完成論文初稿。
-- [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。
-- [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)（2025）：採訪時以終為始記錄，並把筆記轉成深度報導。
-- [如何寫好一篇專欄？](https://www.vista.tw/blog/how-to-write-a-good-column)（2025）：掌握專欄的三個基本要素，寫出有觀點的專欄。
-- [打造職場寫作力，從做筆記開始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with)（2025）：從做筆記練起，簡明記錄會議與講座重點。
-- [職場革命：運用ChatGPT打造無懈可擊的履歷](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume)（2024）：用 ChatGPT 協助釐清目標，寫出有競爭力的履歷。
-- [媒體人朱淑娟：從寫作到經營，如何成為專業型的記者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1)（2024）：了解記者如何從寫作走到經營，成為專業工作者。
-- [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity)（2024）：用求知心、好奇心與同理心，寫出吸睛的活動紀錄。
-- [掌握五個基本原則，幫你寫出一篇吸睛的新聞稿](https://www.vista.tw/blog/master-five-basic-principles-to-help)（2023）：掌握五個原則，寫出媒體願意採用的新聞稿。
-- [前《康健》雜誌總編輯黃惠如談長篇文章的寫作方法](https://www.vista.tw/blog/huang-huiru-long-form-writing-method)（2023）：拆解長篇文章的寫作方法與結構安排。
-- [上班族都應該具備的「寫作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker)（2022）：上班族需要寫作力，這是職場溝通的核心能力。
-- [真理大學台文系「報導文學」授課：如何練就採訪報導好本領？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department)（2021）：學習人物報導的規劃、採訪與寫作要領。
-- [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒體投稿並被採用。
-- [「喬西咖啡沙龍」Podcast專訪：Vista談如何在日常中培養寫作力？為何寫作是各行各業必備能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista)（2021）：從日常培養寫作力，理解為何各行各業都需要寫作。
-- [盤點發展沿革、理念願景與價值主張，輕鬆寫出吸睛的公司簡介](https://www.vista.tw/blog/take-stock-of-development-history-concepts)（2018）：盤點沿革、願景與價值主張，寫出吸睛的公司簡介。
-- [公關活動第一課：掌握媒體偏好，寫出更具吸引力的採訪通知](https://www.vista.tw/blog/lesson-1-of-pr-activities-master)（2018）：掌握媒體偏好，寫出更吸引人的採訪通知。
-- [職場寫作力，就是你的超能力](https://www.vista.tw/blog/writing-ability-in-the-workplace-is)（2018）：用對方想聽的角度寫作，別只說自己想說的。
-- [新聞下標的哲學：動筆之前，先想三秒鐘](https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before)（2017）：下標前先想三秒鐘，避免新聞標題讓人看不懂。
+- ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：養素材池塘、設定座標，練出精練短文。
+- ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
+- [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
+- [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
+- [用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢](https://www.vista.tw/blog/ai-disclosure-ethics?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：投稿論文時，照步驟寫出 AI 使用揭露聲明。
+- [別再叫 AI 幫你整理論文主題：用研究提問鷹架，把模糊念頭問成能寫的研究問題](https://www.vista.tw/blog/research-prompt-scaffold?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用提問鷹架，把模糊念頭問成可以動筆的研究問題。
+- [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把報表數據講成商業故事，說服決策者。
+- [我讀《社會科學研究與論文寫作》的八個醒腦瞬間：從認知校正到投稿系統化](https://www.vista.tw/blog/social-science-research-writing-tsai?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：跟著八個重點，把論文從選題、寫作走到投稿與回覆。
+- [週末完成論文初稿的秘密：從 Prof. David Stuckler 學到的「逆寫備料」五步流程](https://www.vista.tw/blog/weekend-paper-writing-five-step-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用逆寫備料五步流程，週末就完成論文初稿。
+- [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。
+- [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：採訪時以終為始記錄，並把筆記轉成深度報導。
+- [如何寫好一篇專欄？](https://www.vista.tw/blog/how-to-write-a-good-column?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：掌握專欄的三個基本要素，寫出有觀點的專欄。
+- [打造職場寫作力，從做筆記開始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：從做筆記練起，簡明記錄會議與講座重點。
+- [職場革命：運用ChatGPT打造無懈可擊的履歷](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用 ChatGPT 協助釐清目標，寫出有競爭力的履歷。
+- [媒體人朱淑娟：從寫作到經營，如何成為專業型的記者](https://www.vista.tw/blog/media-person-zhu-shujuan-from-writing-1?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：了解記者如何從寫作走到經營，成為專業工作者。
+- [善用求知心、好奇心與同理心，寫出吸睛的演講心得、活動紀錄](https://www.vista.tw/blog/make-good-use-of-curiosity-curiosity?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用求知心、好奇心與同理心，寫出吸睛的活動紀錄。
+- [掌握五個基本原則，幫你寫出一篇吸睛的新聞稿](https://www.vista.tw/blog/master-five-basic-principles-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：掌握五個原則，寫出媒體願意採用的新聞稿。
+- [前《康健》雜誌總編輯黃惠如談長篇文章的寫作方法](https://www.vista.tw/blog/huang-huiru-long-form-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：拆解長篇文章的寫作方法與結構安排。
+- [上班族都應該具備的「寫作力」](https://www.vista.tw/blog/writing-skills-that-every-office-worker?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：上班族需要寫作力，這是職場溝通的核心能力。
+- [真理大學台文系「報導文學」授課：如何練就採訪報導好本領？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：學習人物報導的規劃、採訪與寫作要領。
+- [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：了解如何向媒體投稿並被採用。
+- [「喬西咖啡沙龍」Podcast專訪：Vista談如何在日常中培養寫作力？為何寫作是各行各業必備能力？](https://www.vista.tw/blog/josie-coffee-salon-podcast-interview-vista?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：從日常培養寫作力，理解為何各行各業都需要寫作。
+- [盤點發展沿革、理念願景與價值主張，輕鬆寫出吸睛的公司簡介](https://www.vista.tw/blog/take-stock-of-development-history-concepts?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：盤點沿革、願景與價值主張，寫出吸睛的公司簡介。
+- [公關活動第一課：掌握媒體偏好，寫出更具吸引力的採訪通知](https://www.vista.tw/blog/lesson-1-of-pr-activities-master?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：掌握媒體偏好，寫出更吸引人的採訪通知。
+- [職場寫作力，就是你的超能力](https://www.vista.tw/blog/writing-ability-in-the-workplace-is?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：用對方想聽的角度寫作，別只說自己想說的。
+- [新聞下標的哲學：動筆之前，先想三秒鐘](https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2017）：下標前先想三秒鐘，避免新聞標題讓人看不懂。
 
 ## 影片、訪談與講座（7）
 
@@ -77,7 +77,7 @@
 
 ## 免費工具、手冊與課程（6）
 
-- [寫給指導教授的信：研究生師生溝通範本集](https://www.vista.tw/advisor-letter-templates)（免費手冊）：研究生寫給指導教授的 18 則信件範本。
+- [寫給指導教授的信：研究生師生溝通範本集](https://www.vista.tw/advisor-letter-templates?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（免費手冊）：研究生寫給指導教授的 18 則信件範本。
 - [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)（工具）：為還沒開始的計畫先寫一篇未來新聞稿。
 - [採訪企畫器](https://lab.vista.tw/m/interview-plan/)（工具）：替採訪設計提問，避免問出空泛的問題。
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)（工具）：發布前檢查報導的誹謗、個資與著作權風險。

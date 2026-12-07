@@ -73,17 +73,17 @@
 
 <!-- BEGIN:featured -->
 - [寫信給指導教授，老師只回「再說說看」？研究生寫信的三個原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)：寫信給指導教授的三個原則：一信一問、說明行動、主旨寫日期
-- [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide)：從選題、平臺到變現，一份寫電子報的完整做法。
-- [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book)：從選題、提案到上市，一步步走完出書流程。
+- [電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記](https://www.vista.tw/blog/newsletter-complete-guide?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：從選題、平臺到變現，一份寫電子報的完整做法。
+- [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：從選題、提案到上市，一步步走完出書流程。
 - [AI 寫的文章為什麼沒有你的味道？品味、判斷力與風格檔案｜AI 內容產製系統工作坊課堂實錄](https://www.youtube.com/watch?v=aFsBYV5ZsUU)：AI 文章缺乏個人味道，先建立風格檔案再讓 AI 先寫你再修
-- [AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣](https://www.vista.tw/blog/ai-copywriting-four-elements)：補上角色、任務、脈絡與格式，讓 AI 文案不再平庸。
-- [當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表](https://www.vista.tw/blog/de-ai-writing-checklist)：用檢查表把 AI 潤飾後冰冷的中文改回你的聲音。
-- [沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門](https://www.vista.tw/blog/writing-without-inspiration)：專業寫作者不等靈感，靠流程與習慣動筆。
-- [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator)：故事有結構，學會它就能把經驗說得動人。
-- [自由書寫：精進寫作技巧的最低門檻，飯後 5 分鐘也能練習](https://www.vista.tw/blog/freewriting-five-minute-start)：飯後五分鐘的自由書寫，是門檻最低的入門練習。
-- [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck)：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
-- [寫作的兩個地基：對象感與畫面感，讓你的文字穿過螢幕、住進讀者腦海](https://www.vista.tw/blog/writing-sense-of-audience-and-imagery)：用對象感與畫面感，讓文字真正打動讀者。
-- [AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼](https://www.vista.tw/blog/ai-copywriting-method)：用四步驟拆開文案結構，讓 AI 稿更有溫度。
+- [AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣](https://www.vista.tw/blog/ai-copywriting-four-elements?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：補上角色、任務、脈絡與格式，讓 AI 文案不再平庸。
+- [當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表](https://www.vista.tw/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：用檢查表把 AI 潤飾後冰冷的中文改回你的聲音。
+- [沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：專業寫作者不等靈感，靠流程與習慣動筆。
+- [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：故事有結構，學會它就能把經驗說得動人。
+- [自由書寫：精進寫作技巧的最低門檻，飯後 5 分鐘也能練習](https://www.vista.tw/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：飯後五分鐘的自由書寫，是門檻最低的入門練習。
+- [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
+- [寫作的兩個地基：對象感與畫面感，讓你的文字穿過螢幕、住進讀者腦海](https://www.vista.tw/blog/writing-sense-of-audience-and-imagery?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：用對象感與畫面感，讓文字真正打動讀者。
+- [AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼](https://www.vista.tw/blog/ai-copywriting-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：用四步驟拆開文案結構，讓 AI 稿更有溫度。
 <!-- END:featured -->
 
 ---

@@ -12,9 +12,9 @@
 
 メンテナーのおすすめの順番です。必要に応じて飛ばして読んでください。
 
-1. [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery)：直す前に二つの土台を確認する：対象への意識と画面への意識
-2. [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling)：漠然とした形容を、具体的な細部に置き換える
-3. [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1)：最後に句読点を見直し、文にリズムを持たせる
+1. [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：直す前に二つの土台を確認する：対象への意識と画面への意識
+2. [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：漠然とした形容を、具体的な細部に置き換える
+3. [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：最後に句読点を見直し、文にリズムを持たせる
 
 ## 15分間の練習：二割削る
 
@@ -28,25 +28,25 @@
 
 ## 記事（19）
 
-- ⭐ [読者があなたの記事は AI によって書かれたようだと言われたとき: 中国のライターが脱 AI を行うためのチェックリスト](https://www.vista.tw/ja/blog/de-ai-writing-checklist)（2026）：チェックリストで、AI 推敲後の冷たい中国語を自分の声に戻す。
-- ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
-- ⭐ [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery)（2026）：対象への意識と画面への意識で、文章を読み手の心に届ける。
-- ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
-- ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough)（2026）：頭の中の網目状の考えを、読者が読み通せる直線的な文章に変える。
-- ⭐ [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1)（2024）：句読点を使いこなし、コピーのリズムと説得力を高める。
-- ⭐ [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling)（2022）：文章が平凡でも、光る細部で読者を引きつける。
-- [AI に関する記事があちこちに飛び交うとき: それは、あなたが十分にうまく書けていないのではなく、あまりにも簡単に置き換えられてしまうのです。](https://www.vista.tw/ja/blog/ai-feeling-content-irreplaceable)（2026）：AI っぽい文章の原因を見極め、ワークフローで個性を出す。
-- [AI が私の編集者になったとき: クリエイターが AI を活用して何年も棚上げされていたコンテンツ計画を復活させた方法](https://www.vista.tw/ja/blog/ai-as-my-editor)（2026）：AI に編集者を任せ、何年も眠っていた旧稿を整理して蘇らせる。
-- [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。
-- [粘り強さから卓越性へ: ライティングの創造的な再発明](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative)（2024）：初稿を寝かせて思い切って削り、推敲で文章を引き締める。
-- [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading)（2024）：読書感想は本と対話し、自分の視点で書く。
-- [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting)（2024）：細部の粒立ちと層で、文章に立体感を持たせる。
-- [句読点を強調して、記事をより朗らかかつ力強く読めるようにします](https://www.vista.tw/ja/blog/enhance-punctuation-to-make-your-article)（2024）：句読点を変えて、文章を力強く読みやすくする。
-- [個人的な文章スタイルを作成する方法](https://www.vista.tw/ja/blog/how-to-create-a-personal-writing)（2023）：たくさん見て、聞いて、考えることで、自分の文体を育てる。
-- [「エコーメソッド」を使って素敵な記事を書いてみましょう](https://www.vista.tw/ja/blog/use-the-echo-method-to-help)（2022）：エコー法で手本を真似て学び、自分の文章を練る。
-- [SEO のヒント: タイトルの最適化とテキスト レイアウトの調整から始める](https://www.vista.tw/ja/blog/seo-tips-start-with-optimizing-titles)（2021）：タイトルの最適化とレイアウトの調整から SEO を始める。
-- [描写力の向上：よしもとばななに学び、読者の心に空間を与える](https://www.vista.tw/ja/blog/improving-description-skills-learn-from-banana)（2019）：読み手の頭の中に空間を作る描写の技術を学ぶ。
-- [比喩を使用し、詳細をマスターすることから始めて、文章に風味を加えます](https://www.vista.tw/ja/blog/add-flavor-to-your-writing-starting)（2019）：たとえ話と細部で、文章に味わいを加える。
+- ⭐ [読者があなたの記事は AI によって書かれたようだと言われたとき: 中国のライターが脱 AI を行うためのチェックリスト](https://www.vista.tw/ja/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：チェックリストで、AI 推敲後の冷たい中国語を自分の声に戻す。
+- ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
+- ⭐ [物の感覚と絵の感覚という文章の 2 つの基礎により、言葉が画面を通過して読者の心に生きます。](https://www.vista.tw/ja/blog/writing-sense-of-audience-and-imagery?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：対象への意識と画面への意識で、文章を読み手の心に届ける。
+- ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
+- ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：頭の中の網目状の考えを、読者が読み通せる直線的な文章に変える。
+- ⭐ [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：句読点を使いこなし、コピーのリズムと説得力を高める。
+- ⭐ [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：文章が平凡でも、光る細部で読者を引きつける。
+- [AI に関する記事があちこちに飛び交うとき: それは、あなたが十分にうまく書けていないのではなく、あまりにも簡単に置き換えられてしまうのです。](https://www.vista.tw/ja/blog/ai-feeling-content-irreplaceable?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI っぽい文章の原因を見極め、ワークフローで個性を出す。
+- [AI が私の編集者になったとき: クリエイターが AI を活用して何年も棚上げされていたコンテンツ計画を復活させた方法](https://www.vista.tw/ja/blog/ai-as-my-editor?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI に編集者を任せ、何年も眠っていた旧稿を整理して蘇らせる。
+- [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。
+- [粘り強さから卓越性へ: ライティングの創造的な再発明](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：初稿を寝かせて思い切って削り、推敲で文章を引き締める。
+- [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：読書感想は本と対話し、自分の視点で書く。
+- [木目感の彫り込みや重ねから始まる書き方をマスターする](https://www.vista.tw/ja/blog/master-the-details-of-writing-starting?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：細部の粒立ちと層で、文章に立体感を持たせる。
+- [句読点を強調して、記事をより朗らかかつ力強く読めるようにします](https://www.vista.tw/ja/blog/enhance-punctuation-to-make-your-article?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：句読点を変えて、文章を力強く読みやすくする。
+- [個人的な文章スタイルを作成する方法](https://www.vista.tw/ja/blog/how-to-create-a-personal-writing?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：たくさん見て、聞いて、考えることで、自分の文体を育てる。
+- [「エコーメソッド」を使って素敵な記事を書いてみましょう](https://www.vista.tw/ja/blog/use-the-echo-method-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：エコー法で手本を真似て学び、自分の文章を練る。
+- [SEO のヒント: タイトルの最適化とテキスト レイアウトの調整から始める](https://www.vista.tw/ja/blog/seo-tips-start-with-optimizing-titles?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2021）：タイトルの最適化とレイアウトの調整から SEO を始める。
+- [描写力の向上：よしもとばななに学び、読者の心に空間を与える](https://www.vista.tw/ja/blog/improving-description-skills-learn-from-banana?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2019）：読み手の頭の中に空間を作る描写の技術を学ぶ。
+- [比喩を使用し、詳細をマスターすることから始めて、文章に風味を加えます](https://www.vista.tw/ja/blog/add-flavor-to-your-writing-starting?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2019）：たとえ話と細部で、文章に味わいを加える。
 
 ## 動画・インタビュー・講演（2）
 

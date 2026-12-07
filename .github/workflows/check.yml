@@ -10,6 +10,9 @@ on:
 jobs:
   content:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,7 +24,20 @@ jobs:
       - name: 中文用字
         run: node scripts/lint-zh.mjs
       - name: 失效連結
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --exclude-path i18n --exclude-path node_modules --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "github\.com/iamvista/awesome-writing-map-tw" "./**/*.md"
-          fail: ${{ github.event_name != 'schedule' }}
+          fail: ${{ github.event_name == 'push' || github.event_name == 'pull_request' }}
+      - name: 排程掃到失效連結時開 issue 通知維護者
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create link-check --color d93f0b --description "每週連結檢查" --force
+          n=$(gh issue list --label link-check --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file lychee/out.md
+          else
+            gh issue create --title "每週連結檢查：發現失效連結" --label link-check --body-file lychee/out.md
+          fi

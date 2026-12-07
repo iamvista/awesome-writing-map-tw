@@ -12,9 +12,9 @@
 
 メンテナーのおすすめの順番です。必要に応じて飛ばして読んでください。
 
-1. [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use)：ゴールデントライアングルで、ビジネスメールと企画書を片づける
-2. [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write)：年末の業績自己評価を、上司に伝わる成果として書く
-3. [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)：取材メモと報道文の基本を押さえる
+1. [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：ゴールデントライアングルで、ビジネスメールと企画書を片づける
+2. [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：年末の業績自己評価を、上司に伝わる成果として書く
+3. [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=ja)：取材メモと報道文の基本を押さえる
 
 ## 15分間の練習：結論を第一段落に移す
 
@@ -28,32 +28,32 @@
 
 ## 記事（26）
 
-- ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
-- ⭐ [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：ゴールデントライアングルで、ビジネスメールと企画書を書く。
-- [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write)（2026）：五つの原則で一年の成果を棚卸しし、上司が代弁できる自己評価を書く。
-- [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools)（2026）：口頭試問の日から逆算して進め、先行研究が要約の羅列になるのを防ぐ。
-- [AI利用は恥ずかしいことではない、隠すだけがリスク：3分でわかるAI利用の公開と論文投稿の倫理的自己点検](https://www.vista.tw/ja/blog/ai-disclosure-ethics)（2026）：論文投稿時に、手順に沿って AI 利用の開示文を書く。
-- [AI に論文テーマの整理を手伝ってもらうのはやめましょう。調査質問足場を使用して、漠然としたアイデアを書き込み可能な調査質問に変えます。](https://www.vista.tw/ja/blog/research-prompt-scaffold)（2026）：問いの足場かけで、曖昧な思いつきを書き出せる研究課題に育てる。
-- [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
-- [『社会科学の研究と論文執筆』を読んで啓発された8つの瞬間: 認知矯正から体系的な提出まで](https://www.vista.tw/ja/blog/social-science-research-writing-tsai)（2026）：八つの要点に沿って、論文をテーマ選びと執筆から投稿・回答まで進める。
-- [週末に論文の初稿を完成させる秘訣：デービッド・スタックラー教授から学ぶ「逆に書いて資料を準備する」という5つのステップのプロセス](https://www.vista.tw/ja/blog/weekend-paper-writing-five-step-method)（2026）：逆算の準備五段階で、週末に論文の初稿を書き上げる。
-- [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy)（2026）：目標と適合度で学術誌を選び、再現できる投稿戦略を作る。
-- [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
-- [良いコラムを書くにはどうすればよいでしょうか？](https://www.vista.tw/ja/blog/how-to-write-a-good-column)（2025）：コラムの三つの基本要素を押さえ、視点のあるコラムを書く。
-- [職場でのライティングスキルの構築はメモをとることから始まります](https://www.vista.tw/ja/blog/building-workplace-writing-skills-starts-with)（2025）：メモを取ることから、会議や講座の要点を簡潔に記録する練習を始める。
-- [職場革命: ChatGPT で非の打ちどころのない履歴書を作成する](https://www.vista.tw/ja/blog/workplace-revolution-build-an-impeccable-resume)（2024）：ChatGPT で目標を整理し、強みの伝わる履歴書を書く。
-- [メディア関係者 朱樹娟: 執筆からマネジメントまで、プロのジャーナリストになるには](https://www.vista.tw/ja/blog/media-person-zhu-shujuan-from-writing-1)（2024）：記者が書く仕事から運営へ進む道のりと、プロとしての姿勢を知る。
-- [好奇心、好奇心、共感力を上手に活かして、目を引くスピーチ体験や出来事の記録を書きましょう](https://www.vista.tw/ja/blog/make-good-use-of-curiosity-curiosity)（2024）：探究心、好奇心、共感力で、目を引くイベントレポートを書く。
-- [目を引くプレスリリースを作成するために役立つ 5 つの基本原則をマスターする](https://www.vista.tw/ja/blog/master-five-basic-principles-to-help)（2023）：五つの原則を押さえ、メディアが使いたくなるプレスリリースを書く。
-- [雑誌『健康』元編集長黄輝琦氏が語る長文記事の書き方](https://www.vista.tw/ja/blog/huang-huiru-long-form-writing-method)（2023）：長文記事の書き方と構成の組み立て方を分解する。
-- [会社員なら必ず身につけておきたい「文章力」](https://www.vista.tw/ja/blog/writing-skills-that-every-office-worker)（2022）：会社員にとって文章力は、職場コミュニケーションの核になる力。
-- [晋理大学台湾語文学科が担当する「報道学」の授業：優れたインタビューとレポートのスキルを身に付けるにはどうすればよいですか？](https://www.vista.tw/ja/blog/reporteristics-class-taught-by-the-department)（2021）：人物取材の企画、取材、執筆の要点を学ぶ。
-- [ベスタ コクーン ダイアリー: 報道機関への投稿方法](https://www.vista.tw/ja/blog/vesta-cocoon-diaries-how-to-submit)（2021）：メディアへの寄稿の仕方と、採用されるコツを知る。
-- [「ジョシー コーヒー サロン」ポッドキャスト インタビュー: Vista が語る、日常生活でライティング スキルを養う方法とは？ なぜ書くことはあらゆる分野で不可欠なスキルなのでしょうか?](https://www.vista.tw/ja/blog/josie-coffee-salon-podcast-interview-vista)（2021）：日々の積み重ねで書く力を養い、あらゆる仕事に書く力が必要な理由を知る。
-- [開発の歴史、コンセプト、ビジョン、価値提案を棚卸しし、目を引く会社概要を簡単に作成します](https://www.vista.tw/ja/blog/take-stock-of-development-history-concepts)（2018）：沿革・ビジョン・価値提案を棚卸しし、目を引く会社紹介を書く。
-- [PR活動の教訓1：媒体の好みをマスターして、より魅力的な取材案内文を作成する](https://www.vista.tw/ja/blog/lesson-1-of-pr-activities-master)（2018）：メディアの好みを押さえ、より魅力的な取材案内を書く。
-- [職場での文章力はあなたのスーパーパワーです](https://www.vista.tw/ja/blog/writing-ability-in-the-workplace-is)（2018）：相手が聞きたい角度で書く。自分が言いたいことだけを書かない。
-- [ニュース購読の哲学: 書く前に 3 秒間考えてください](https://www.vista.tw/ja/blog/the-philosophy-of-news-subscripting-before)（2017）：見出しをつける前に三秒考え、ニュースの見出しが分かりにくくなるのを防ぐ。
+- ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
+- ⭐ [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：ゴールデントライアングルで、ビジネスメールと企画書を書く。
+- [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：五つの原則で一年の成果を棚卸しし、上司が代弁できる自己評価を書く。
+- [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：口頭試問の日から逆算して進め、先行研究が要約の羅列になるのを防ぐ。
+- [AI利用は恥ずかしいことではない、隠すだけがリスク：3分でわかるAI利用の公開と論文投稿の倫理的自己点検](https://www.vista.tw/ja/blog/ai-disclosure-ethics?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：論文投稿時に、手順に沿って AI 利用の開示文を書く。
+- [AI に論文テーマの整理を手伝ってもらうのはやめましょう。調査質問足場を使用して、漠然としたアイデアを書き込み可能な調査質問に変えます。](https://www.vista.tw/ja/blog/research-prompt-scaffold?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：問いの足場かけで、曖昧な思いつきを書き出せる研究課題に育てる。
+- [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
+- [『社会科学の研究と論文執筆』を読んで啓発された8つの瞬間: 認知矯正から体系的な提出まで](https://www.vista.tw/ja/blog/social-science-research-writing-tsai?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：八つの要点に沿って、論文をテーマ選びと執筆から投稿・回答まで進める。
+- [週末に論文の初稿を完成させる秘訣：デービッド・スタックラー教授から学ぶ「逆に書いて資料を準備する」という5つのステップのプロセス](https://www.vista.tw/ja/blog/weekend-paper-writing-five-step-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：逆算の準備五段階で、週末に論文の初稿を書き上げる。
+- [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：目標と適合度で学術誌を選び、再現できる投稿戦略を作る。
+- [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
+- [良いコラムを書くにはどうすればよいでしょうか？](https://www.vista.tw/ja/blog/how-to-write-a-good-column?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：コラムの三つの基本要素を押さえ、視点のあるコラムを書く。
+- [職場でのライティングスキルの構築はメモをとることから始まります](https://www.vista.tw/ja/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：メモを取ることから、会議や講座の要点を簡潔に記録する練習を始める。
+- [職場革命: ChatGPT で非の打ちどころのない履歴書を作成する](https://www.vista.tw/ja/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：ChatGPT で目標を整理し、強みの伝わる履歴書を書く。
+- [メディア関係者 朱樹娟: 執筆からマネジメントまで、プロのジャーナリストになるには](https://www.vista.tw/ja/blog/media-person-zhu-shujuan-from-writing-1?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：記者が書く仕事から運営へ進む道のりと、プロとしての姿勢を知る。
+- [好奇心、好奇心、共感力を上手に活かして、目を引くスピーチ体験や出来事の記録を書きましょう](https://www.vista.tw/ja/blog/make-good-use-of-curiosity-curiosity?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：探究心、好奇心、共感力で、目を引くイベントレポートを書く。
+- [目を引くプレスリリースを作成するために役立つ 5 つの基本原則をマスターする](https://www.vista.tw/ja/blog/master-five-basic-principles-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：五つの原則を押さえ、メディアが使いたくなるプレスリリースを書く。
+- [雑誌『健康』元編集長黄輝琦氏が語る長文記事の書き方](https://www.vista.tw/ja/blog/huang-huiru-long-form-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：長文記事の書き方と構成の組み立て方を分解する。
+- [会社員なら必ず身につけておきたい「文章力」](https://www.vista.tw/ja/blog/writing-skills-that-every-office-worker?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：会社員にとって文章力は、職場コミュニケーションの核になる力。
+- [晋理大学台湾語文学科が担当する「報道学」の授業：優れたインタビューとレポートのスキルを身に付けるにはどうすればよいですか？](https://www.vista.tw/ja/blog/reporteristics-class-taught-by-the-department?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2021）：人物取材の企画、取材、執筆の要点を学ぶ。
+- [ベスタ コクーン ダイアリー: 報道機関への投稿方法](https://www.vista.tw/ja/blog/vesta-cocoon-diaries-how-to-submit?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2021）：メディアへの寄稿の仕方と、採用されるコツを知る。
+- [「ジョシー コーヒー サロン」ポッドキャスト インタビュー: Vista が語る、日常生活でライティング スキルを養う方法とは？ なぜ書くことはあらゆる分野で不可欠なスキルなのでしょうか?](https://www.vista.tw/ja/blog/josie-coffee-salon-podcast-interview-vista?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2021）：日々の積み重ねで書く力を養い、あらゆる仕事に書く力が必要な理由を知る。
+- [開発の歴史、コンセプト、ビジョン、価値提案を棚卸しし、目を引く会社概要を簡単に作成します](https://www.vista.tw/ja/blog/take-stock-of-development-history-concepts?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2018）：沿革・ビジョン・価値提案を棚卸しし、目を引く会社紹介を書く。
+- [PR活動の教訓1：媒体の好みをマスターして、より魅力的な取材案内文を作成する](https://www.vista.tw/ja/blog/lesson-1-of-pr-activities-master?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2018）：メディアの好みを押さえ、より魅力的な取材案内を書く。
+- [職場での文章力はあなたのスーパーパワーです](https://www.vista.tw/ja/blog/writing-ability-in-the-workplace-is?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2018）：相手が聞きたい角度で書く。自分が言いたいことだけを書かない。
+- [ニュース購読の哲学: 書く前に 3 秒間考えてください](https://www.vista.tw/ja/blog/the-philosophy-of-news-subscripting-before?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2017）：見出しをつける前に三秒考え、ニュースの見出しが分かりにくくなるのを防ぐ。
 
 ## 動画・インタビュー・講演（7）
 
@@ -79,7 +79,7 @@
 
 ## 無料ツール・ガイド・講座（6）
 
-- [指導教員への手紙：大学院生のためのコミュニケーション文例集](https://www.vista.tw/advisor-letter-templates)（無料ガイド）：大学院生が指導教員に送る手紙の、18 の文例集。
+- [指導教員への手紙：大学院生のためのコミュニケーション文例集](https://www.vista.tw/advisor-letter-templates?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（無料ガイド）：大学院生が指導教員に送る手紙の、18 の文例集。
 - [未来のプレスリリース生成ツール](https://lab.vista.tw/m/future-press/)（ツール）：まだ始まっていない計画のために、未来のプレスリリースを先に書く。
 - [取材企画ツール](https://lab.vista.tw/m/interview-plan/)（ツール）：取材の質問を設計し、中身のない質問を避ける。
 - [報道公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)（ツール）：公開前に、記事の名誉毀損、個人情報、著作権のリスクを点検する。

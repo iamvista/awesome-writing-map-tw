@@ -10,9 +10,9 @@
 
 維護者建議的順序，可以依自己的需要跳著看。
 
-1. [想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream)：先想清楚讀者、試寫內容和賣相
-2. [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)：寫好出版企畫，向出版社提案
-3. [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book)：從選題到上市，看完整的出書流程
+1. [想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：先想清楚讀者、試寫內容和賣相
+2. [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：寫好出版企畫，向出版社提案
+3. [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：從選題到上市，看完整的出書流程
 
 ## 15 分鐘練習：一頁出書企劃
 
@@ -26,16 +26,16 @@
 
 ## 文章（10）
 
-- ⭐ [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book)（2026）：從選題、提案到上市，一步步走完出書流程。
-- ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to)（2022）：了解編輯想看什麼，向出版社提案才容易成功。
-- [看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain)（2026）：看書稿如何用卡片盒加 AI 語意搜尋整理成書。
-- [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/blog/publishing-industry-crisis)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
-- [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。
-- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
-- [文字創富：出書有什麼魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the)（2024）：認識出版對作者的價值，再決定要不要出書。
-- [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use)（2021）：用出版自己的書當名片，建立對外的專業身分。
-- [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit)（2021）：了解如何向媒體投稿並被採用。
-- [想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream)（2019）：出書前先理解潛在讀者、試寫內容並評估賣相。
+- ⭐ [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：從選題、提案到上市，一步步走完出書流程。
+- ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：了解編輯想看什麼，向出版社提案才容易成功。
+- [看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看書稿如何用卡片盒加 AI 語意搜尋整理成書。
+- [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
+- [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。
+- [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
+- [文字創富：出書有什麼魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：認識出版對作者的價值，再決定要不要出書。
+- [出版自己的書，當名片對外自我介紹](https://www.vista.tw/blog/publish-your-own-book-and-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：用出版自己的書當名片，建立對外的專業身分。
+- [《維斯塔繭居日記》：如何投稿給媒體](https://www.vista.tw/blog/vesta-cocoon-diaries-how-to-submit?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：了解如何向媒體投稿並被採用。
+- [想要一圓出版夢？請先理解潛在讀者、試寫內容和評估賣相](https://www.vista.tw/blog/want-to-fulfill-your-publishing-dream?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：出書前先理解潛在讀者、試寫內容並評估賣相。
 
 ## 影片、訪談與講座（4）
 

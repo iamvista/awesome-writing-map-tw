@@ -10,9 +10,9 @@
 
 维护者建议的顺序，可以依自己的需要跳着看。
 
-1. [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing)：第一课：用 FAB 把特性翻成读者在乎的利益
-2. [写出好文案，从理解目标受众开始](https://www.vista.tw/blog/writing-good-copy-starts-with-understanding)：下笔前先想清楚写给谁
-3. [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability)：把文案力放回 AI 时代，先让自己变强
+1. [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：第一课：用 FAB 把特性翻成读者在乎的利益
+2. [写出好文案，从理解目标受众开始](https://www.vista.tw/blog/writing-good-copy-starts-with-understanding?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：下笔前先想清楚写给谁
+3. [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：把文案力放回 AI 时代，先让自己变强
 
 ## 15 分钟练习：用 FABE 改写一段产品介绍
 
@@ -26,52 +26,52 @@
 
 ## 文章（46）
 
-- ⭐ [AI 写的文案为什么总像小编？补上角色、任务、脉络、格式这四项就不一样](https://www.vista.tw/blog/ai-copywriting-four-elements)（2026）：补上角色、任务、脉络与格式，让 AI 文案不再平庸。
-- ⭐ [AI 文案写作的四步骤方法论：从写得正确但没温度，到让人想多看两眼](https://www.vista.tw/blog/ai-copywriting-method)（2026）：用四步骤拆开文案结构，让 AI 稿更有温度。
-- ⭐ [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability)（2026）：先练好文案力，再让 ChatGPT 成为你的助手。
-- ⭐ [善用标点符号，强化销售宣传](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1)（2024）：善用标点符号，强化文案的节奏与说服力。
-- ⭐ [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing)（2023）：用 FAB 销售法则，写出第一份像样的商品文案。
-- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use)（2023）：用黄金三角法则，写好商务邮件与提案企画。
-- ⭐ [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story)（2022）：用四原则与五步骤，写出真实动人的品牌故事。
-- [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself)（2026）：学会说好故事，比雕琢文笔更能让人买单。
-- [四步骤玩转文案魔法](https://www.vista.tw/blog/four-steps-copywriting-magic)（2026）：用可复制的四步骤写文案，而不是靠作文式发挥。
-- [欢迎使用「Vista 文案健检工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release)（2026）：用文案健检工具找出盲点，校准成能成交的文案。
-- [汉声广播电台《FB 新鲜事》节目专访：写作教练 Vista 教你用 ChatGPT 写出引人入胜的销售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news)（2025）：跟着写作教练，用 ChatGPT 写出引人入胜的销售文案。
+- ⭐ [AI 写的文案为什么总像小编？补上角色、任务、脉络、格式这四项就不一样](https://www.vista.tw/blog/ai-copywriting-four-elements?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：补上角色、任务、脉络与格式，让 AI 文案不再平庸。
+- ⭐ [AI 文案写作的四步骤方法论：从写得正确但没温度，到让人想多看两眼](https://www.vista.tw/blog/ai-copywriting-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用四步骤拆开文案结构，让 AI 稿更有温度。
+- ⭐ [文案力就是你的「钞能力」：在把 ChatGPT 变神队友之前，你得先让自己变强](https://www.vista.tw/blog/copywriting-is-your-cashability?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：先练好文案力，再让 ChatGPT 成为你的助手。
+- ⭐ [善用标点符号，强化销售宣传](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：善用标点符号，强化文案的节奏与说服力。
+- ⭐ [文案写作的第一课：活用FAB销售法则](https://www.vista.tw/blog/the-first-lesson-in-copywriting-utilizing?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用 FAB 销售法则，写出第一份像样的商品文案。
+- ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黄金三角法则，写好商务邮件与提案企画。
+- ⭐ [品牌故事怎么写？4 大原则、5 个步骤与感人范例](https://www.vista.tw/blog/how-to-write-a-brand-story?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：用四原则与五步骤，写出真实动人的品牌故事。
+- [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：学会说好故事，比雕琢文笔更能让人买单。
+- [四步骤玩转文案魔法](https://www.vista.tw/blog/four-steps-copywriting-magic?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用可复制的四步骤写文案，而不是靠作文式发挥。
+- [欢迎使用「Vista 文案健检工具」](https://www.vista.tw/blog/vista-copywriting-check-tool-release?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用文案健检工具找出盲点，校准成能成交的文案。
+- [汉声广播电台《FB 新鲜事》节目专访：写作教练 Vista 教你用 ChatGPT 写出引人入胜的销售文案](https://www.vista.tw/blog/exclusive-interview-with-hansheng-radios-fb-news?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：跟着写作教练，用 ChatGPT 写出引人入胜的销售文案。
 - [Vista电子报 No.85：用 AI 打造直击人心的文案](https://iamvista.substack.com/p/vista-no85-ai)（2025）：让 AI 成为创意伙伴，写出直击人心的文案。
 - [Vista电子报 No.83：你的行销文案为何无法吸引眼球？](https://iamvista.substack.com/p/vista-no83)（2025）：行销文案为何吸不到眼球，附百年模型搭配 AI 的用法。
-- [把握五个方向，写出吸引人的商品文案](https://www.vista.tw/blog/grasp-the-five-directions-and-write)（2025）：从五个方向写出让人想买的商品文案。
-- [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：从文案天后的访谈，学习如何写出独特观点。
-- [认识文案：从形式、属性与使用时机谈起](https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes)（2025）：认识文案的形式、属性与适合的使用时机。
-- [写出好文案，从理解目标受众开始](https://www.vista.tw/blog/writing-good-copy-starts-with-understanding)（2025）：写商品文案先理解受众困扰，而不是堆砌规格。
-- [畅销书作家教你成为AI文案写作高手](https://www.vista.tw/blog/best-selling-author-teaches-you-to-become)（2024）：学会与 AI 有效沟通，写出更好的文案。
-- [房地产广告传单的文案该怎么写](https://www.vista.tw/blog/how-to-write-copy-for-real)（2024）：掌握房地产传单的文案写法，两秒内抓住路人。
-- [开幕文案该如何写？打造无法抗拒的庆典诱惑](https://www.vista.tw/blog/how-to-write-opening-copy-create)（2024）：用细节与诱因，写出让人想到场的开幕贴文。
-- [撰写社群贴文，别忘了情感连结与品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget)（2024）：社群贴文要加入情感连结，并自然融入品牌。
+- [把握五个方向，写出吸引人的商品文案](https://www.vista.tw/blog/grasp-the-five-directions-and-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从五个方向写出让人想买的商品文案。
+- [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从文案天后的访谈，学习如何写出独特观点。
+- [认识文案：从形式、属性与使用时机谈起](https://www.vista.tw/blog/understanding-copywriting-starting-from-form-attributes?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：认识文案的形式、属性与适合的使用时机。
+- [写出好文案，从理解目标受众开始](https://www.vista.tw/blog/writing-good-copy-starts-with-understanding?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：写商品文案先理解受众困扰，而不是堆砌规格。
+- [畅销书作家教你成为AI文案写作高手](https://www.vista.tw/blog/best-selling-author-teaches-you-to-become?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：学会与 AI 有效沟通，写出更好的文案。
+- [房地产广告传单的文案该怎么写](https://www.vista.tw/blog/how-to-write-copy-for-real?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：掌握房地产传单的文案写法，两秒内抓住路人。
+- [开幕文案该如何写？打造无法抗拒的庆典诱惑](https://www.vista.tw/blog/how-to-write-opening-copy-create?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用细节与诱因，写出让人想到场的开幕贴文。
+- [撰写社群贴文，别忘了情感连结与品牌融入](https://www.vista.tw/blog/when-writing-social-posts-dont-forget?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：社群贴文要加入情感连结，并自然融入品牌。
 - [Vista电子报 No.44：掌握慢读秒懂的原则，协助您写出爆红文章](https://iamvista.substack.com/p/vista-no44)（2023）：慢读秒懂原则：文案力等于表达、说服与感动。
 - [Vista电子报 No.40：感动人心的品牌故事该如何写？](https://iamvista.substack.com/p/vista-no40)（2023）：品牌故事如何写，连结人并加深印象。
 - [Vista电子报 No.30：打造吸睛文案的内容策略](https://iamvista.substack.com/p/vista-no30)（2023）：文案设计与数位行销讲座，谈吸睛文案的内容策略。
 - [Vista电子报 No.29：AI写作炼金术](https://iamvista.substack.com/p/vista-no29ai)（2023）：益品书屋讲座精华：AI 写作的做法。
 - [Vista电子报 No.7：写作，其实没有那么困难](https://iamvista.substack.com/p/vista-no7)（2022）：写作没那么难，从现在培养文案力开始。
-- [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening)（2022）：把开场白当成邀请函，用它抓住读者。
-- [告别「起承转合」，善用四个逻辑写出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference)（2022）：告别起承转合，用四种逻辑写商品文案。
-- [写出有感标题，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch)（2022）：写出有感标题，抓住读者眼球。
-- [活用标题元素，写出让人过目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements)（2022）：活用标题元素，写出让人过目不忘的标题。
-- [掌握五个步骤，写出超好卖的文案](https://www.vista.tw/blog/master-the-five-steps-to-write)（2022）：从顾客需求出发，用五个步骤写出好卖的文案。
-- [《维斯塔茧居日记》：写好文案的五个诀窍](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for)（2021）：用五个诀窍，让文案更吸睛。
-- [「关于我们」该怎么写？从好好说个品牌故事开始](https://www.vista.tw/blog/how-to-write-about-us-start)（2020）：用品牌故事写好关于我们页面。
-- [行销靠故事，卖什么都狂销](https://www.vista.tw/blog/marketing-with-stories-sells-anything)（2019）：用故事行销，让消费者因共鸣而购买。
-- [撰写吸睛的LINE@讯息，从淬炼独特价值主张开始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with)（2019）：先淬炼独特价值主张，再写 LINE 官方帐号讯息。
-- [从文案中抓住读者的目光，创造文字的价值](https://www.vista.tw/blog/capture-readers-attention-from-copywriting-and)（2019）：从抓住读者目光开始，创造文字价值。
-- [线上课程的宣传文案，该怎么写才吸睛？](https://www.vista.tw/blog/how-to-write-promotional-copy-for)（2019）：用具体利益与痛点，写出线上课程宣传文案。
-- [吸睛文案下标术：从设定议题主轴，营造画面感开始](https://www.vista.tw/blog/the-art-of-subscripting-eye-catching-copywriting)（2019）：设定议题主轴并营造画面感，写出吸睛标题。
-- [写作必须注意的重点，从展现具体利益、勾引读者产生兴趣开始](https://www.vista.tw/blog/the-key-points-that-must-be)（2019）：展现具体利益并勾起兴趣，让读者想继续读。
-- [避踩三大地雷，让您的美食文章标题更吸睛](https://www.vista.tw/blog/avoid-these-three-landmines-to-make)（2019）：避开三个地雷，让美食文章标题更吸睛。
-- [盘点发展沿革、理念愿景与价值主张，轻松写出吸睛的公司简介](https://www.vista.tw/blog/take-stock-of-development-history-concepts)（2018）：盘点沿革、愿景与价值主张，写出吸睛的公司简介。
-- [如何写出既吸睛又有高转换率的粉丝专页贴文？](https://www.vista.tw/blog/how-to-write-a-fan-page)（2018）：写出吸睛又有高转换率的粉专贴文。
-- [告示该怎么写？从一张便利商店的告示谈起](https://www.vista.tw/blog/how-to-write-a-notice-lets)（2018）：从一张告示谈起，学习用简短文字清楚传达。
-- [吸睛标题的五种写法，迅速增加阅读量](https://www.vista.tw/blog/five-ways-to-write-eye-catching-titles)（2018）：用五种吸睛标题写法，快速增加阅读量。
-- [销售页的文案该如何撰写？以《内容力：打造品牌的超能力》线上课程为例](https://www.vista.tw/blog/how-to-write-copy-for-a)（2018）：以线上课程为例，拆解销售页文案写法。
-- [新闻下标的哲学：动笔之前，先想三秒钟](https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before)（2017）：下标前先想三秒钟，避免新闻标题让人看不懂。
+- [如何写出一个精彩的开场白？](https://www.vista.tw/blog/how-to-write-a-great-opening?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：把开场白当成邀请函，用它抓住读者。
+- [告别「起承转合」，善用四个逻辑写出吸睛的商品文案](https://www.vista.tw/blog/say-goodbye-to-original-inheritance-transference?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：告别起承转合，用四种逻辑写商品文案。
+- [写出有感标题，巧妙抓住眼球](https://www.vista.tw/blog/write-a-touching-title-to-catch?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：写出有感标题，抓住读者眼球。
+- [活用标题元素，写出让人过目不忘的好文章](https://www.vista.tw/blog/make-full-use-of-title-elements?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：活用标题元素，写出让人过目不忘的标题。
+- [掌握五个步骤，写出超好卖的文案](https://www.vista.tw/blog/master-the-five-steps-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：从顾客需求出发，用五个步骤写出好卖的文案。
+- [《维斯塔茧居日记》：写好文案的五个诀窍](https://www.vista.tw/blog/vista-cocoon-diary-five-tips-for?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：用五个诀窍，让文案更吸睛。
+- [「关于我们」该怎么写？从好好说个品牌故事开始](https://www.vista.tw/blog/how-to-write-about-us-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2020）：用品牌故事写好关于我们页面。
+- [行销靠故事，卖什么都狂销](https://www.vista.tw/blog/marketing-with-stories-sells-anything?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：用故事行销，让消费者因共鸣而购买。
+- [撰写吸睛的LINE@讯息，从淬炼独特价值主张开始](https://www.vista.tw/blog/writing-eye-catching-line-messages-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：先淬炼独特价值主张，再写 LINE 官方帐号讯息。
+- [从文案中抓住读者的目光，创造文字的价值](https://www.vista.tw/blog/capture-readers-attention-from-copywriting-and?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：从抓住读者目光开始，创造文字价值。
+- [线上课程的宣传文案，该怎么写才吸睛？](https://www.vista.tw/blog/how-to-write-promotional-copy-for?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：用具体利益与痛点，写出线上课程宣传文案。
+- [吸睛文案下标术：从设定议题主轴，营造画面感开始](https://www.vista.tw/blog/the-art-of-subscripting-eye-catching-copywriting?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：设定议题主轴并营造画面感，写出吸睛标题。
+- [写作必须注意的重点，从展现具体利益、勾引读者产生兴趣开始](https://www.vista.tw/blog/the-key-points-that-must-be?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：展现具体利益并勾起兴趣，让读者想继续读。
+- [避踩三大地雷，让您的美食文章标题更吸睛](https://www.vista.tw/blog/avoid-these-three-landmines-to-make?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2019）：避开三个地雷，让美食文章标题更吸睛。
+- [盘点发展沿革、理念愿景与价值主张，轻松写出吸睛的公司简介](https://www.vista.tw/blog/take-stock-of-development-history-concepts?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：盘点沿革、愿景与价值主张，写出吸睛的公司简介。
+- [如何写出既吸睛又有高转换率的粉丝专页贴文？](https://www.vista.tw/blog/how-to-write-a-fan-page?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：写出吸睛又有高转换率的粉专贴文。
+- [告示该怎么写？从一张便利商店的告示谈起](https://www.vista.tw/blog/how-to-write-a-notice-lets?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：从一张告示谈起，学习用简短文字清楚传达。
+- [吸睛标题的五种写法，迅速增加阅读量](https://www.vista.tw/blog/five-ways-to-write-eye-catching-titles?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：用五种吸睛标题写法，快速增加阅读量。
+- [销售页的文案该如何撰写？以《内容力：打造品牌的超能力》线上课程为例](https://www.vista.tw/blog/how-to-write-copy-for-a?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：以线上课程为例，拆解销售页文案写法。
+- [新闻下标的哲学：动笔之前，先想三秒钟](https://www.vista.tw/blog/the-philosophy-of-news-subscripting-before?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2017）：下标前先想三秒钟，避免新闻标题让人看不懂。
 
 ## 影片、访谈与讲座（17）
 

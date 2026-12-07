@@ -10,9 +10,9 @@
 
 维护者建议的顺序，可以依自己的需要跳着看。
 
-1. [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration)：先建立收集灵感的九个场域，题材就不会断
-2. [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)：从素材走到观点，写出只有你能说的话
-3. [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note)：把读过的书转成自己的话，累积写作的原料
+1. [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：先建立收集灵感的九个场域，题材就不会断
+2. [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：从素材走到观点，写出只有你能说的话
+3. [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=zh)：把读过的书转成自己的话，累积写作的原料
 
 ## 15 分钟练习：一个题材，三个角度
 
@@ -26,30 +26,30 @@
 
 ## 文章（24）
 
-- ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
-- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note)（2026）：把读过的书写成可行动的输出笔记。
-- [与其逼自己想点子，不如先写一篇来自未来的新闻稿](https://www.vista.tw/blog/future-press-release-tool)（2026）：先写一篇来自未来的新闻稿，逼自己想清楚目标。
-- [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration)（2026）：用九个场域与四个观察重点，建立长期可用的灵感库。
-- [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation)（2026）：分辨搬运与原创，用深度与真实站稳个人内容。
-- [搜集灵感，从善用 ChatGPT 开始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making)（2025）：用 ChatGPT 协助搜集与延伸写作灵感。
+- ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
+- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把读过的书写成可行动的输出笔记。
+- [与其逼自己想点子，不如先写一篇来自未来的新闻稿](https://www.vista.tw/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：先写一篇来自未来的新闻稿，逼自己想清楚目标。
+- [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用九个场域与四个观察重点，建立长期可用的灵感库。
+- [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：分辨搬运与原创，用深度与真实站稳个人内容。
+- [搜集灵感，从善用 ChatGPT 开始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：用 ChatGPT 协助搜集与延伸写作灵感。
 - [Vista电子报 No.93：打开你的好奇心，灵感就会靠过来](https://iamvista.substack.com/p/vista-no93)（2025）：打开好奇心，练出可复制的创作工作流。
-- [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters)（2025）：采访时以终为始记录，并把笔记转成深度报导。
-- [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write)（2025）：从文案天后的访谈，学习如何写出独特观点。
-- [打造职场写作力，从做笔记开始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with)（2025）：从做笔记练起，简明记录会议与讲座重点。
-- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your)（2025）：勇于表达观点，文章才有分量。
-- [从笔记工具到思维架构：打造真正属于你的笔记系统](https://www.vista.tw/blog/from-note-taking-tools-to-thinking-framework)（2024）：从工具转到思维，建立属于自己的笔记系统。
-- [运用卡片盒笔记法来创造知识复利](https://www.vista.tw/blog/use-the-card-box-note-taking-method)（2024）：用卡片盒笔记法累积知识，转成写作素材。
-- [善用反思备忘录，写出精采的听讲笔记](https://www.vista.tw/blog/make-good-use-of-reflection-memos)（2024）：用反思备忘录，把听讲笔记写成精采的心得。
-- [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and)（2024）：从日常生活取材，把想法与情感转成文字。
-- [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building)（2024）：建立输入与输出系统，稳定提升写作能力。
-- [透过水平思考精进写作：来一场思维的冒险](https://www.vista.tw/blog/improving-writing-through-lateral-thinking-a)（2024）：用水平思考打破惯性，找到新的写作角度。
-- [解锁灵感：找到你的写作主题和方向](https://www.vista.tw/blog/unlock-inspiration-find-your-writing-theme)（2024）：从兴趣与经验中，找到写作主题与方向。
+- [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：采访时以终为始记录，并把笔记转成深度报导。
+- [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从文案天后的访谈，学习如何写出独特观点。
+- [打造职场写作力，从做笔记开始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从做笔记练起，简明记录会议与讲座重点。
+- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：勇于表达观点，文章才有分量。
+- [从笔记工具到思维架构：打造真正属于你的笔记系统](https://www.vista.tw/blog/from-note-taking-tools-to-thinking-framework?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从工具转到思维，建立属于自己的笔记系统。
+- [运用卡片盒笔记法来创造知识复利](https://www.vista.tw/blog/use-the-card-box-note-taking-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用卡片盒笔记法累积知识，转成写作素材。
+- [善用反思备忘录，写出精采的听讲笔记](https://www.vista.tw/blog/make-good-use-of-reflection-memos?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用反思备忘录，把听讲笔记写成精采的心得。
+- [从日常生活中取材，享受写作带来的乐趣](https://www.vista.tw/blog/draw-materials-from-daily-life-and?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从日常生活取材，把想法与情感转成文字。
+- [提升写作能力，从打造输入与输出系统开始](https://www.vista.tw/blog/improving-writing-skills-starts-with-building?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：建立输入与输出系统，稳定提升写作能力。
+- [透过水平思考精进写作：来一场思维的冒险](https://www.vista.tw/blog/improving-writing-through-lateral-thinking-a?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用水平思考打破惯性，找到新的写作角度。
+- [解锁灵感：找到你的写作主题和方向](https://www.vista.tw/blog/unlock-inspiration-find-your-writing-theme?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从兴趣与经验中，找到写作主题与方向。
 - [Vista电子报 No.39：建立灵感资料库，让神奇的点子信手拈来](https://iamvista.substack.com/p/vista-no39)（2023）：学习观察与整理资讯，突破创作瓶颈。
-- [《吃史》Podcast节目主持人詹皓宇谈如何运用「九宫格思考法」构思故事](https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu)（2023）：用九宫格思考法构思故事与内容。
+- [《吃史》Podcast节目主持人詹皓宇谈如何运用「九宫格思考法」构思故事](https://www.vista.tw/blog/eating-history-podcast-host-zhan-haoyu?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用九宫格思考法构思故事与内容。
 - [Vista电子报 No.22：揭秘！搜集灵感的好方法](https://iamvista.substack.com/p/vista-no22)（2023）：介绍搜集写作灵感的好方法。
 - [Vista电子报 No.16：寻找写作的灵感，从这里开始做起](https://iamvista.substack.com/p/vista-no16)（2022）：建立灵感资料库，让写作点子信手拈来。
-- [你会组织灵感吗？Vista教你打造灵感资料库](https://www.vista.tw/blog/can-you-organize-inspiration-vista-teaches)（2022）：建立灵感资料库，让素材随时可取用。
-- [如何让文章更有内涵？以利他为核心，透过书写传递价值](https://www.vista.tw/blog/how-to-make-the-article-more)（2018）：以利他为核心，透过书写传递价值。
+- [你会组织灵感吗？Vista教你打造灵感资料库](https://www.vista.tw/blog/can-you-organize-inspiration-vista-teaches?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：建立灵感资料库，让素材随时可取用。
+- [如何让文章更有内涵？以利他为核心，透过书写传递价值](https://www.vista.tw/blog/how-to-make-the-article-more?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2018）：以利他为核心，透过书写传递价值。
 
 ## 影片、访谈与讲座（4）
 
