@@ -6,7 +6,7 @@
 
 **What this station answers**: You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
 
-28 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+29 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (19)
+## Articles (20)
 
 - ⭐ [When readers say your article looks like it was written by AI: A checklist for Chinese writers to de-AI](https://www.vista.tw/en/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Use a checklist to turn cold, AI-polished Chinese back into your own voice.
 - ⭐ [The three most common bottlenecks in writing: mediocrity, blandness, and flatness, and the way I’ve overcome them over the years](https://www.vista.tw/en/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Breaks down three bottlenecks (mediocre, bland, flat) and offers a five-step fix.
@@ -35,6 +35,7 @@ The maintainer's suggested order. Skip around as you need.
 - ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Turn the web of ideas in your head into a linear article readers can follow to the end.
 - ⭐ [Make good use of punctuation marks to strengthen sales promotion](https://www.vista.tw/en/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Use punctuation to strengthen copy's rhythm and persuasiveness.
 - ⭐ [Poor writing? Try to create sparkling details that will catch your readers’ eyes](https://www.vista.tw/en/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): When your prose is ordinary, hook readers with details that sparkle.
+- [Why Are AI-Written Sentences Getting Harder to Read? What a Linguistics Study Says About AI Style in Academic Writing](https://researcher.tw/articles/ai-flavor-academic-writing) (2026): Spot AI sentence patterns like inanimate subjects and stacked nouns, and rewrite your thesis prose for human readers.
 - [When articles about AI are flying everywhere: It’s not that you don’t write well enough, but that you are too easily replaced.](https://www.vista.tw/en/blog/ai-feeling-content-irreplaceable?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Spot why articles feel AI-made, and build a workflow that gives your writing a recognizable voice.
 - [When AI Became My Editor: How a Creator Used AI to Revive Content Plans That had Been Shelved for Years](https://www.vista.tw/en/blog/ai-as-my-editor?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Have AI act as editor to organize and revive drafts shelved for years.
 - [Create a vivid writing scene, starting with carefully laying out the details](https://www.vista.tw/en/blog/create-a-vivid-writing-scene-starting?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Lay out scenes and details so your writing has pictures.

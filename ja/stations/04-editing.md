@@ -6,7 +6,7 @@
 
 **このステップで答えること**：下書きを書いたあと、どう直せばいいかわからない人へ。削り方、磨き方、中国語の用字を学び、すっきり読みやすい文章にします。
 
-無料リソース 28 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 29 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（19）
+## 記事（20）
 
 - ⭐ [読者があなたの記事は AI によって書かれたようだと言われたとき: 中国のライターが脱 AI を行うためのチェックリスト](https://www.vista.tw/ja/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：チェックリストで、AI 推敲後の冷たい中国語を自分の声に戻す。
 - ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
@@ -35,6 +35,7 @@
 - ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：頭の中の網目状の考えを、読者が読み通せる直線的な文章に変える。
 - ⭐ [句読点を上手に活用して販売促進を強化する](https://www.vista.tw/ja/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：句読点を使いこなし、コピーのリズムと説得力を高める。
 - ⭐ [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：文章が平凡でも、光る細部で読者を引きつける。
+- [AI が書く文はなぜ読みにくくなっているのか：言語学の研究から見る学術文章の「AI っぽさ」](https://researcher.tw/articles/ai-flavor-academic-writing)（2026）：無生物主語や名詞の積み重ねといった AI 特有の文型を見分け、論文の文を人が読める形に書き直す。
 - [AI に関する記事があちこちに飛び交うとき: それは、あなたが十分にうまく書けていないのではなく、あまりにも簡単に置き換えられてしまうのです。](https://www.vista.tw/ja/blog/ai-feeling-content-irreplaceable?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI っぽい文章の原因を見極め、ワークフローで個性を出す。
 - [AI が私の編集者になったとき: クリエイターが AI を活用して何年も棚上げされていたコンテンツ計画を復活させた方法](https://www.vista.tw/ja/blog/ai-as-my-editor?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI に編集者を任せ、何年も眠っていた旧稿を整理して蘇らせる。
 - [細部を注意深くレイアウトすることから始めて、生き生きとした執筆シーンを作成します](https://www.vista.tw/ja/blog/create-a-vivid-writing-scene-starting?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：場面と細部を丁寧に描き、文章に絵を持たせる。

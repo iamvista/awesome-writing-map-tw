@@ -22,9 +22,9 @@ Writer, instructor and maintainer of this map. First book published in 1995. Aut
 | [Station 01 · Finding Topics and Viewpoints](../stations/01-ideas.md) | 32 | 2 |
 | [Station 02 · Structure and Storytelling](../stations/02-structure.md) | 43 | 3 |
 | [Station 03 · Copywriting and Headlines](../stations/03-copywriting.md) | 65 | 4 |
-| [Station 04 · Editing and Word Choice](../stations/04-editing.md) | 28 | 0 |
+| [Station 04 · Editing and Word Choice](../stations/04-editing.md) | 29 | 0 |
 | [Station 05 · Content and Social Writing](../stations/05-content.md) | 91 | 4 |
-| [Station 06 · Writing with AI](../stations/06-ai.md) | 67 | 3 |
+| [Station 06 · Writing with AI](../stations/06-ai.md) | 68 | 3 |
 | [Station 07 · Publishing a Book and Author Career](../stations/07-book.md) | 14 | 0 |
 | [Station 08 · Professional and Academic Writing](../stations/08-professional.md) | 48 | 3 |
 | [Station 09 · Writing as a Career](../stations/09-career.md) | 22 | 0 |

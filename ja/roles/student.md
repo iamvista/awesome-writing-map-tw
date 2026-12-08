@@ -44,6 +44,7 @@
 
 - ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
 - ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：頭の中の網目状の考えを、読者が読み通せる直線的な文章に変える。
+- [AI が書く文はなぜ読みにくくなっているのか：言語学の研究から見る学術文章の「AI っぽさ」](https://researcher.tw/articles/ai-flavor-academic-writing)（2026）：無生物主語や名詞の積み重ねといった AI 特有の文型を見分け、論文の文を人が読める形に書き直す。
 - [論文の要旨には何を書くのか？ 論文を書き始めたあなたへ](https://deck.researcher.tw/decks/abstract-writing-guide/)（スライド、2026）：七つのステップとチェックリストで、読者が読み進めたくなる要旨に仕上げる。
 - [粘り強さから卓越性へ: ライティングの創造的な再発明](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：初稿を寝かせて思い切って削り、推敲で文章を引き締める。
 - [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：読書感想は本と対話し、自分の視点で書く。

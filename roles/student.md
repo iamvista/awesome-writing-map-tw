@@ -42,6 +42,7 @@
 
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
+- [為什麼 AI 寫的句子愈來愈難讀？從一篇語言學研究看學術寫作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing)（2026）：認出無生命主詞、名詞堆疊這些 AI 句型，把論文句子寫回給人讀。
 - [論文摘要到底要寫什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（簡報，2026）：用七個步驟與檢核表，把摘要寫成讀者願意讀下去的樣子。
 - [從執著到卓越：寫作的創意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：學會冷卻初稿、大膽刪改，讓文字在修改中變精練。
 - [如何寫一篇讓人有感的讀書心得](https://www.vista.tw/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：寫讀書心得時，與書對話並寫出個人觀點。

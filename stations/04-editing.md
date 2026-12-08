@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：初稿寫完不知道怎麼改，學會刪減、精煉與中文用字，讓文字乾淨好讀。
 
-共 28 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 29 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（19）
+## 文章（20）
 
 - ⭐ [當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表](https://www.vista.tw/blog/de-ai-writing-checklist?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用檢查表把 AI 潤飾後冰冷的中文改回你的聲音。
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
@@ -33,6 +33,7 @@
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [善用標點符號，強化銷售宣傳](https://www.vista.tw/blog/make-good-use-of-punctuation-marks-1?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：善用標點符號，強化文案的節奏與說服力。
 - ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
+- [為什麼 AI 寫的句子愈來愈難讀？從一篇語言學研究看學術寫作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing)（2026）：認出無生命主詞、名詞堆疊這些 AI 句型，把論文句子寫回給人讀。
 - [當 AI 感文章滿天飛：你不是寫得不夠好，而是太容易被替代](https://www.vista.tw/blog/ai-feeling-content-irreplaceable?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：認出 AI 感文章的成因，用工作流寫出辨識度。
 - [當 AI 成為我的編輯：一位創作者如何用 AI 找回被擱置多年的內容計畫](https://www.vista.tw/blog/ai-as-my-editor?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：請 AI 擔任編輯，整理並復活擱置多年的舊稿。
 - [營造生動的寫作場景，從精心鋪陳細節開始](https://www.vista.tw/blog/create-a-vivid-writing-scene-starting?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：鋪陳場景與細節，讓文字有畫面。

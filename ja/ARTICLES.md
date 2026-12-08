@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-217 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
+218 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（59）
+## 2026（60）
 
 | 記事 | ステップ |
 |---|---|
+| [AI が書く文はなぜ読みにくくなっているのか：言語学の研究から見る学術文章の「AI っぽさ」](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [08](stations/08-professional.md) |
 | [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [08](stations/08-professional.md) |
 | ⭐ [ニュースレター運営の完全ガイド：テーマ選び、プラットフォーム、読者獲得からマネタイズまで、149 号を書いてわかった実践ノート](https://www.vista.tw/ja/blog/newsletter-complete-guide?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [05](stations/05-content.md)、[09](stations/09-career.md) |

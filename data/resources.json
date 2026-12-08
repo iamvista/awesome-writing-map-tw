@@ -5969,5 +5969,23 @@
     "takeaway": "拿流傳的論文提示詞當反例，看清 AI 寫論文的結構性風險。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "researcher-ai-flavor-academic-writing",
+    "kind": "article",
+    "title": "為什麼 AI 寫的句子愈來愈難讀？從一篇語言學研究看學術寫作的 AI 味",
+    "url": "https://researcher.tw/articles/ai-flavor-academic-writing",
+    "date": "2026-11-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "editing"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "認出無生命主詞、名詞堆疊這些 AI 句型，把論文句子寫回給人讀。",
+    "featured": false,
+    "paid": false
   }
 ]

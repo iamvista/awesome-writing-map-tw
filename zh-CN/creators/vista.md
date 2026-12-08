@@ -20,9 +20,9 @@
 | [第 01 站｜找题材与观点](../stations/01-ideas.md) | 32 | 2 |
 | [第 02 站｜结构与说故事](../stations/02-structure.md) | 43 | 3 |
 | [第 03 站｜文案与标题](../stations/03-copywriting.md) | 65 | 4 |
-| [第 04 站｜修改与用字](../stations/04-editing.md) | 28 | 0 |
+| [第 04 站｜修改与用字](../stations/04-editing.md) | 29 | 0 |
 | [第 05 站｜内容与社群写作](../stations/05-content.md) | 91 | 4 |
-| [第 06 站｜与 AI 一起写](../stations/06-ai.md) | 67 | 3 |
+| [第 06 站｜与 AI 一起写](../stations/06-ai.md) | 68 | 3 |
 | [第 07 站｜出书与作者经营](../stations/07-book.md) | 14 | 0 |
 | [第 08 站｜专业与学术写作](../stations/08-professional.md) | 48 | 3 |
 | [第 09 站｜以写作为业](../stations/09-career.md) | 22 | 0 |

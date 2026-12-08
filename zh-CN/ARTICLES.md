@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 217 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
+共 218 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
 
-## 2026（59）
+## 2026（60）
 
 | 文章 | 站别 |
 |---|---|
+| [为什么 AI 写的句子愈来愈难读？从一篇语言学研究看学术写作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | [你的年终绩效自评，到底该怎么写](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [08](stations/08-professional.md) |
 | [我设计两个免费小工具，送给正在写论文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [08](stations/08-professional.md) |
 | ⭐ [电子报经营完全指南：从选题、平台、成长到变现，写了 149 期之后的实战笔记](https://www.vista.tw/blog/newsletter-complete-guide?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [05](stations/05-content.md)、[09](stations/09-career.md) |

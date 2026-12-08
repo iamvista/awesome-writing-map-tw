@@ -22,9 +22,9 @@
 | [ステップ 01｜題材と視点を見つける](../stations/01-ideas.md) | 32 | 2 |
 | [ステップ 02｜構成と物語](../stations/02-structure.md) | 43 | 3 |
 | [ステップ 03｜コピーとタイトル](../stations/03-copywriting.md) | 65 | 4 |
-| [ステップ 04｜推敲と言葉選び](../stations/04-editing.md) | 28 | 0 |
+| [ステップ 04｜推敲と言葉選び](../stations/04-editing.md) | 29 | 0 |
 | [ステップ 05｜コンテンツと SNS の執筆](../stations/05-content.md) | 91 | 4 |
-| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 67 | 3 |
+| [ステップ 06｜AI と一緒に書く](../stations/06-ai.md) | 68 | 3 |
 | [ステップ 07｜本を出す・著者としての活動](../stations/07-book.md) | 14 | 0 |
 | [ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md) | 48 | 3 |
 | [ステップ 09｜書くことを仕事にする](../stations/09-career.md) | 22 | 0 |

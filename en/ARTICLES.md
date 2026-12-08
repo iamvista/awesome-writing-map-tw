@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-217 articles by year, newest first. Links point to the English translations on vista.tw. To browse by writing problem, pick a station from the [overview](README.md).
+218 articles by year, newest first. Links point to the English translations on vista.tw. To browse by writing problem, pick a station from the [overview](README.md).
 
-## 2026 (59)
+## 2026 (60)
 
 | Article | Station |
 |---|---|
+| [Why Are AI-Written Sentences Getting Harder to Read? What a Linguistics Study Says About AI Style in Academic Writing](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md), [04](stations/04-editing.md) |
 | [How to write your year-end performance self-evaluation?](https://www.vista.tw/en/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [08](stations/08-professional.md) |
 | [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [08](stations/08-professional.md) |
 | ⭐ [The Complete Newsletter Guide: Positioning, Platforms, Growth, and Monetization, Lessons from 149 Issues](https://www.vista.tw/en/blog/newsletter-complete-guide?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [05](stations/05-content.md), [09](stations/09-career.md) |

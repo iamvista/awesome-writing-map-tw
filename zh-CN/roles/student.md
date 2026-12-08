@@ -42,6 +42,7 @@
 
 - ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把脑中网状想法转成读者走得完的线性文章。
+- [为什么 AI 写的句子愈来愈难读？从一篇语言学研究看学术写作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing)（2026）：认出无生命主词、名词堆叠这些 AI 句型，把论文句子写回给人读。
 - [论文摘要到底要写什么？给刚开始写论文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（简报，2026）：用七个步骤与检核表，把摘要写成读者愿意读下去的样子。
 - [从执着到卓越：写作的创意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：学会冷却初稿、大胆删改，让文字在修改中变精练。
 - [如何写一篇让人有感的读书心得](https://www.vista.tw/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：写读书心得时，与书对话并写出个人观点。
