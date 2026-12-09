@@ -13,7 +13,7 @@
 
 > **写作老师可以直接带进课堂**：每一站都附一个 15 分钟的写作练习，有步骤、有完成的样子，授权 CC BY 4.0，注明出处就能用。先看[第 00 站的范例](stations/00-start.md#15-分钟练习十分钟不停笔)，更多说明见[给老师的说明](FOR-TEACHERS.md)。
 
-> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地图的网页版，可以依身分、类型筛选，也能搜寻。另外四张姊妹地图的总览在 [vista.tw/maps](https://www.vista.tw/maps)。
+> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地图的网页版，可以依身分、类型筛选，也能搜寻。另外五张姊妹地图的总览在 [vista.tw/maps](https://www.vista.tw/maps)。
 
 <!-- BEGIN:stats -->
 10 站写作路线｜218 篇文章｜36 支影片｜24 集 Podcast｜9 份简报｜24 项免费工具与课程｜9 项书与付费课程｜1 位作者
@@ -122,11 +122,12 @@
 
 ## 姊妹地图
 
-同一位维护者整理的另外四张开源地图：
+同一位维护者整理的另外五张开源地图：
 
 - [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
 - [台湾学术研究资源地图](https://github.com/iamvista/awesome-academic-map-tw)：给研究生、博士后与大学教师的十站研究流程路线，从定题、找文献、写作到投稿，每站整理可用的 AI 工具与使用界线。
 - [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
 - [台湾创业资源地图](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知识变现与中小企业的十站创业路线，从想清楚再出发到长期经营。
+- [台湾职场资源地图](https://github.com/iamvista/awesome-career-map-tw)：十站职场路线，从看懂职场文化、时间管理、向上管理与年终考核，到求职、谈薪与 AI 时代的职场力。
 
-五张地图的网页版总览在 [vista.tw/maps](https://www.vista.tw/maps)。
+六张地图的网页版总览在 [vista.tw/maps](https://www.vista.tw/maps)。

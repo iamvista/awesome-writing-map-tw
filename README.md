@@ -13,7 +13,7 @@
 
 > **寫作老師可以直接帶進課堂**：每一站都附一個 15 分鐘的寫作練習，有步驟、有完成的樣子，授權 CC BY 4.0，註明出處就能用。先看[第 00 站的範例](stations/00-start.md#15-分鐘練習十分鐘不停筆)，更多說明見[給老師的說明](FOR-TEACHERS.md)。
 
-> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外四張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+> 不熟 GitHub？[writers.tw/map](https://writers.tw/map/) 有同一份地圖的網頁版，可以依身分、類型篩選，也能搜尋。另外五張姊妹地圖的總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
 
 <!-- BEGIN:stats -->
 10 站寫作路線｜218 篇文章｜36 支影片｜24 集 Podcast｜9 份簡報｜24 項免費工具與課程｜9 項書與付費課程｜1 位作者
@@ -122,11 +122,12 @@
 
 ## 姊妹地圖
 
-同一位維護者整理的另外四張開源地圖：
+同一位維護者整理的另外五張開源地圖：
 
 - [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
 - [臺灣學術研究資源地圖](https://github.com/iamvista/awesome-academic-map-tw)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿，每站整理可用的 AI 工具與使用界線。
 - [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
 - [臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知識變現與中小企業的十站創業路線，從想清楚再出發到長期經營。
+- [臺灣職場資源地圖](https://github.com/iamvista/awesome-career-map-tw)：十站職場路線，從看懂職場文化、時間管理、向上管理與年終考核，到求職、談薪與 AI 時代的職場力。
 
-五張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+六張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
