@@ -122,12 +122,13 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 
 ## 姉妹マップ
 
-同じ管理者がまとめた、ほかの五つのオープンソースマップです。
+同じ管理者がまとめた、ほかの六つのオープンソースマップです。
 
 - [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
 - [台湾学術研究リソースマップ](https://github.com/iamvista/awesome-academic-map-tw/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿まで、各ステージで使える AI ツールと利用の線引きを整理。
 - [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
 - [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。始める前の整理から長期経営まで。
 - [台湾キャリア・リソースマップ](https://github.com/iamvista/awesome-career-map-tw/blob/main/ja/README.md)：職場文化の読み解き、時間管理、上司との付き合い方、人事評価から、転職活動、給与交渉、AI 時代の仕事力までの十ステップのキャリアルート。
+- [台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw/blob/main/ja/README.md)：Meta のパーソナル AI エージェント Muse の十ステップ学習ルート。設定、権限と安全、指示の出し方から、メール、買い物、SNS、小さなツールづくりまで。そのまま試せる指示文付きで、リンク一つで投稿できます。
 
-6 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。
+7 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。このマップの検索できるウェブ版（中国語）は [writers.tw/map](https://writers.tw/map/) にあります。

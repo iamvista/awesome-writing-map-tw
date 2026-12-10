@@ -82,12 +82,13 @@ This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a 
 
 ## Sister Maps
 
-Five more open-source maps from the same maintainer:
+Six more open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
 - [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing and submission, with the AI tools and limits for each stage.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
 - [Taiwan Startup Resource Map](https://github.com/iamvista/awesome-startup-map-tw/blob/main/en/README.md): a ten-station route for one-person companies, freelancers, expertise businesses and small firms, from thinking it through before you start to running it for the long term.
 - [Taiwan Career Resource Map](https://github.com/iamvista/awesome-career-map-tw/blob/main/en/README.md): a ten-station route through working life, from reading workplace culture, managing your time and managing up to performance reviews, job hunting, salary negotiation and work skills for the AI era.
+- [Taiwan Muse Learning Map](https://github.com/iamvista/awesome-muse-map-tw/blob/main/en/README.md): a ten-station route for Meta's personal AI agent Muse, from setup, permissions and writing good requests to email, shopping, social media and building small tools, with prompts you can copy and a one-link submission form.
 
-All six maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps). A searchable web version of this map (in Chinese) is at [writers.tw/map](https://writers.tw/map/).
+All seven maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps). A searchable web version of this map (in Chinese) is at [writers.tw/map](https://writers.tw/map/).

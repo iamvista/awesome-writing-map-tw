@@ -122,12 +122,13 @@
 
 ## 姊妹地圖
 
-同一位維護者整理的另外五張開源地圖：
+同一位維護者整理的另外六張開源地圖：
 
 - [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
 - [臺灣學術研究資源地圖](https://github.com/iamvista/awesome-academic-map-tw)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿，每站整理可用的 AI 工具與使用界線。
 - [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
 - [臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知識變現與中小企業的十站創業路線，從想清楚再出發到長期經營。
 - [臺灣職場資源地圖](https://github.com/iamvista/awesome-career-map-tw)：十站職場路線，從看懂職場文化、時間管理、向上管理與年終考核，到求職、談薪與 AI 時代的職場力。
+- [臺灣 Muse 學習資源地圖](https://github.com/iamvista/awesome-muse-map-tw)：Meta 個人 AI 代理 Muse 的十站學習路線，從認識、權限安全、下指令到信件、比價、社群與做小工具，每站附可以照抄的說法，貼網址就能投稿。
 
-六張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+七張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
