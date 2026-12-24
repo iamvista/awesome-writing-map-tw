@@ -1294,5 +1294,9 @@
   "researcher-ai-flavor-academic-writing": {
     "title": "Why Are AI-Written Sentences Getting Harder to Read? What a Linguistics Study Says About AI Style in Academic Writing",
     "takeaway": "Spot AI sentence patterns like inanimate subjects and stacked nouns, and rewrite your thesis prose for human readers."
+  },
+  "bbs-first-novel-30-years": {
+    "title": "Thirty Years Ago, I Wrote My First Internet Novel on a BBS",
+    "takeaway": "See how a novel serialized on a BBS found its readers and made its way into print."
   }
 }

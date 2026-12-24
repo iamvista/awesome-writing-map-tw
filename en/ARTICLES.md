@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-218 articles by year, newest first. Links point to the English translations on vista.tw. To browse by writing problem, pick a station from the [overview](README.md).
+219 articles by year, newest first. Links point to the English translations on vista.tw. To browse by writing problem, pick a station from the [overview](README.md).
 
-## 2026 (60)
+## 2026 (61)
 
 | Article | Station |
 |---|---|
+| [Thirty Years Ago, I Wrote My First Internet Novel on a BBS](https://www.vista.tw/en/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [07](stations/07-book.md) |
 | [Why Are AI-Written Sentences Getting Harder to Read? What a Linguistics Study Says About AI Style in Academic Writing](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md), [04](stations/04-editing.md) |
 | [How to write your year-end performance self-evaluation?](https://www.vista.tw/en/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [08](stations/08-professional.md) |
 | [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [08](stations/08-professional.md) |

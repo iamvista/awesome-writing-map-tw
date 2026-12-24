@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：想出一本書，從企劃、投稿出版社到上市後的作者經營。
 
-共 14 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 15 項免費資源。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,10 +24,11 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（10）
+## 文章（11）
 
 - ⭐ [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：從選題、提案到上市，一步步走完出書流程。
 - ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：了解編輯想看什麼，向出版社提案才容易成功。
+- [三十年前，我在 BBS 寫下第一篇網路小說](https://www.vista.tw/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看一部 BBS 連載小說，如何遇見讀者並走向紙本出版。
 - [看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看書稿如何用卡片盒加 AI 語意搜尋整理成書。
 - [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
 - [從選擇期刊到掌控學術命運：一套可複製的投稿策略](https://www.vista.tw/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：依目標與適配度選期刊，建立可複製的投稿策略。

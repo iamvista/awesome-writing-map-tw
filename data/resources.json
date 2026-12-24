@@ -5987,5 +5987,23 @@
     "takeaway": "認出無生命主詞、名詞堆疊這些 AI 句型，把論文句子寫回給人讀。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "bbs-first-novel-30-years",
+    "kind": "article",
+    "title": "三十年前，我在 BBS 寫下第一篇網路小說",
+    "url": "https://www.vista.tw/blog/bbs-first-novel-30-years",
+    "date": "2026-12-23",
+    "creator": "vista",
+    "stations": [
+      "book"
+    ],
+    "roles": [
+      "author",
+      "creator"
+    ],
+    "takeaway": "看一部 BBS 連載小說，如何遇見讀者並走向紙本出版。",
+    "featured": false,
+    "paid": false
   }
 ]

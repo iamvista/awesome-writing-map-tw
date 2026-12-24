@@ -42,12 +42,12 @@
 
 - ⭐ [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：テーマ選びから発売まで、本を出す流れを順を追ってたどる。
 - ⭐ [初めて出版社に企画書をうまく提出するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：編集者が見たいものを知り、出版社への企画提案を通りやすくする。
+- [三十年前、私はBBSで初めてのネット小説を書いた](https://www.vista.tw/ja/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：BBS で連載した小説が、読者と出会い、紙の本になるまでの歩みを知る。
 - [私の友人の Yong Xi が AI を使って本を書くのを見てください: カード ボックスが 3 番目の手を育てるとき](https://www.vista.tw/ja/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：カードボックスと AI のセマンティック検索で、原稿を本にまとめる様子を紹介。
 - [出版業界に本当に欠けているのは露出ではなく人間関係だ](https://www.vista.tw/ja/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：出版マーケティングが短命な理由を理解し、読者との関係づくりで新刊の寿命を延ばす。
 - [本のプロモーションから忠実なファンのエコシステム構築まで: パット・フリンのオールラウンドファネルマーケティング](https://www.vista.tw/ja/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：出版前の仕込みから発売後の継続的な販促まで、著者が熱心なファンの輪を築く方法を学ぶ。
 - [言葉で豊かさを創る：本出版の魅力とは？](https://www.vista.tw/ja/blog/creating-wealth-with-words-whats-the?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：出版が著者にもたらす価値を知ったうえで、本を出すか決める。
 - [『Vistaの小さな声』 EP.141 読書で収入を得る方法 feat. 『讀書變現的創作法則』著者 Hong Dan](https://open.firstory.me/story/clrppbav701x601033n36hgol)（ポッドキャスト・Vista的小聲音、2024）：Hong Dan が、読書を収入につなげ、質の高い発信を続ける方法を語る。
-- [『Vistaの小さな声』 EP.137 宋怡慧先生と創作の旅へ feat. 『一筆入魂：怡慧老師的創作人生課』著者 Song Yi-hui](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（ポッドキャスト・Vista的小聲音、2023）：Song Yi-hui が、創作のひらめきと書く人生の学びを語る。
 
 このステップのすべてのリソース：[ステップ 07｜本を出す・著者としての活動](../stations/07-book.md)
 
