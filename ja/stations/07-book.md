@@ -6,7 +6,7 @@
 
 **このステップで答えること**：本を出したい人へ。企画、出版社への投稿から、発売後の著者としての活動までを扱います。
 
-無料リソース 14 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 15 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,10 +26,11 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（10）
+## 記事（11）
 
 - ⭐ [本を出したいと考えている方へ: テーマ選びから発売まで、「Vibe コーディングのゼロの基礎」で私がたどった本づくりの全プロセス](https://www.vista.tw/ja/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：テーマ選びから発売まで、本を出す流れを順を追ってたどる。
 - ⭐ [初めて出版社に企画書をうまく提出するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：編集者が見たいものを知り、出版社への企画提案を通りやすくする。
+- [三十年前、私はBBSで初めてのネット小説を書いた](https://www.vista.tw/ja/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：BBS で連載した小説が、読者と出会い、紙の本になるまでの歩みを知る。
 - [私の友人の Yong Xi が AI を使って本を書くのを見てください: カード ボックスが 3 番目の手を育てるとき](https://www.vista.tw/ja/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：カードボックスと AI のセマンティック検索で、原稿を本にまとめる様子を紹介。
 - [出版業界に本当に欠けているのは露出ではなく人間関係だ](https://www.vista.tw/ja/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：出版マーケティングが短命な理由を理解し、読者との関係づくりで新刊の寿命を延ばす。
 - [ジャーナルの選択から学術上の運命のコントロールまで: 再現可能な投稿戦略](https://www.vista.tw/ja/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：目標と適合度で学術誌を選び、再現できる投稿戦略を作る。

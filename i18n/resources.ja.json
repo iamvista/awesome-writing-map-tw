@@ -1294,5 +1294,9 @@
   "researcher-ai-flavor-academic-writing": {
     "title": "AI が書く文はなぜ読みにくくなっているのか：言語学の研究から見る学術文章の「AI っぽさ」",
     "takeaway": "無生物主語や名詞の積み重ねといった AI 特有の文型を見分け、論文の文を人が読める形に書き直す。"
+  },
+  "bbs-first-novel-30-years": {
+    "title": "三十年前、私はBBSで初めてのネット小説を書いた",
+    "takeaway": "BBS で連載した小説が、読者と出会い、紙の本になるまでの歩みを知る。"
   }
 }

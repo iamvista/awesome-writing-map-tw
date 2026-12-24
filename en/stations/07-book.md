@@ -6,7 +6,7 @@
 
 **What this station answers**: You want to write a book: from the proposal and pitching publishers to building an author career after launch.
 
-14 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+15 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,10 +26,11 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (10)
+## Articles (11)
 
 - ⭐ [For friends thinking about publishing a book: From topic selection to launch, the complete book publishing process I went through with "Zero Basics of Vibe Coding"](https://www.vista.tw/en/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Walk through the whole publishing process, from topic and proposal to launch.
 - ⭐ [How to submit a proposal to a publishing house successfully the first time?](https://www.vista.tw/en/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): Know what editors want, and your proposal to a publisher is more likely to succeed.
+- [Thirty Years Ago, I Wrote My First Internet Novel on a BBS](https://www.vista.tw/en/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): See how a novel serialized on a BBS found its readers and made its way into print.
 - [Watch my friend Yong Xi use AI to write a book: When the card box grows a third hand](https://www.vista.tw/en/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): See how a manuscript was organized into a book with a card-box system and AI semantic search.
 - [What the publishing industry really lacks is not exposure, but relationships](https://www.vista.tw/en/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Why book marketing fades fast, and how nurturing reader relationships extends a new book's life.
 - [From choosing a journal to controlling your academic destiny: a replicable submission strategy](https://www.vista.tw/en/blog/journal-selection-strategy?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Choose journals by goals and fit, and build a repeatable submission strategy.

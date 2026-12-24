@@ -40,12 +40,12 @@
 
 - ⭐ [寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程](https://www.vista.tw/blog/how-to-publish-your-first-book?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：從選題、提案到上市，一步步走完出書流程。
 - ⭐ [如何向出版社提案一次就成功？](https://www.vista.tw/blog/how-to-submit-a-proposal-to?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：了解編輯想看什麼，向出版社提案才容易成功。
+- [三十年前，我在 BBS 寫下第一篇網路小說](https://www.vista.tw/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看一部 BBS 連載小說，如何遇見讀者並走向紙本出版。
 - [看好友永錫用 AI 寫一本書：當卡片盒長出了第三隻手](https://www.vista.tw/blog/yung-hsi-ai-book-thebrain?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看書稿如何用卡片盒加 AI 語意搜尋整理成書。
 - [出版業真正缺的不是曝光，而是關係](https://www.vista.tw/blog/publishing-industry-crisis?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：看懂出版行銷為何短命，改從經營讀者關係延長新書壽命。
 - [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：從出書前布局到上市後持續行銷，學作者如何建立鐵粉生態圈。
 - [文字創富：出書有什麼魅力？](https://www.vista.tw/blog/creating-wealth-with-words-whats-the?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：認識出版對作者的價值，再決定要不要出書。
 - [《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹](https://open.firstory.me/story/clrppbav701x601033n36hgol)（Podcast・Vista的小聲音，2024）：弘丹分享讀書變現與維持高品質內容產出。
-- [《Vista的小聲音》 EP.137 跟著宋怡慧老師踏上創作之旅 feat. 《一筆入魂：怡慧老師的創作人生課》作者宋怡慧](https://open.firstory.me/story/clp0i0dda02f801vdfo9qfjzb)（Podcast・Vista的小聲音，2023）：宋怡慧談創作靈感與寫作人生課。
 
 看這一站的全部資源：[第 07 站｜出書與作者經營](../stations/07-book.md)
 
