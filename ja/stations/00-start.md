@@ -6,7 +6,7 @@
 
 **このステップで答えること**：書きたいのに書けない、数本で止まってしまう人へ。まず書くことを毎日できる小さな習慣にします。
 
-無料リソース 59 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 60 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（44）
+## 記事（45）
 
 - ⭐ [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：プロの書き手はひらめきを待たず、手順と習慣で書き始める。
 - ⭐ [フリーライティング：ライティングスキルを向上させるための最も低い敷居、食後5分で練習できる](https://www.vista.tw/ja/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：食後の五分間フリーライティングは、最もハードルの低い入門練習。
@@ -34,6 +34,7 @@
 - ⭐ [執筆を開始する前に、コンテンツ戦略を策定します](https://www.vista.tw/ja/blog/before-you-start-writing-develop-a?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：書き始める前にコンテンツ戦略を立て、目的と読者をはっきりさせる。
 - ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：決まった手順で、三十分でブログ記事を一本書き上げる。
 - ⭐ [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：毎日書く習慣を身につけるための、具体的なやり方。
+- [まず第一回を書く。物語の続きは、そこから育っていく](https://www.vista.tw/ja/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：連載の方法で、まず第一回を書き上げ、次の回につながる手がかりを残す。
 - [AI は文章を書くことができるのに、なぜ文章を学ぶ必要があるのでしょうか? 「ゆっくり読んで秒で理解するデジタルコピーライティング」第3版が再び始まります](https://www.vista.tw/ja/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI が代筆できる時代でも、書くことを学べば視点と判断力が鍛えられる。
 - [読んだあと忘れるのは記憶力が悪いからではない：すべての本を行動のための「アウトプットノート」に変える](https://www.vista.tw/ja/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：読んだ本を、行動につながるアウトプットノートに書き換える。
 - [インスピレーションは500ワードしか書けないが、規律は10万ワードも書ける：AI時代、なぜ書くことがより重要なのか](https://www.vista.tw/ja/blog/discipline-beats-inspiration-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：ひらめきは長文を支えられない。規律こそが十万字を積み上げる。

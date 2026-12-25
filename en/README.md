@@ -16,7 +16,7 @@ The map starts from the articles, books, courses and interviews that Vista Cheng
 > **Writing teachers can take it straight into class**: every station comes with a 15-minute writing exercise, with steps and a clear finish line, licensed CC BY 4.0 (just credit the source). See the [sample exercise at Station 00](stations/00-start.md#15-minute-exercise-ten-minutes-without-stopping), and the [teacher guide](../FOR-TEACHERS.md) for details.
 
 <!-- BEGIN:stats -->
-10 stations | 219 articles | 36 videos | 24 podcast episodes | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
+10 stations | 220 articles | 36 videos | 24 podcast episodes | 9 slide decks | 24 free tools and courses | 9 books and paid courses | 1 author
 <!-- END:stats -->
 
 ---
@@ -63,7 +63,7 @@ The map starts from the articles, books, courses and interviews that Vista Cheng
 **The ten stations:**
 
 <!-- BEGIN:stations -->
-- **[Station 00 · Start Writing](stations/00-start.md)** (59 items + 1 paid): You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
+- **[Station 00 · Start Writing](stations/00-start.md)** (60 items + 1 paid): You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
 - **[Station 01 · Finding Topics and Viewpoints](stations/01-ideas.md)** (32 items + 2 paid): You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
 - **[Station 02 · Structure and Storytelling](stations/02-structure.md)** (43 items + 3 paid): You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
 - **[Station 03 · Copywriting and Headlines](stations/03-copywriting.md)** (65 items + 4 paid): Nobody clicks, or they click and don't act. Use headlines and copy to persuade the right people.

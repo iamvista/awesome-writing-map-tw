@@ -19,7 +19,7 @@ You want to write but can't, or you quit after a few pieces. Start by making wri
 - ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): A fixed routine for finishing a blog post in half an hour.
 - ⭐ [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Concrete practices for building a daily writing habit.
 - ⭐ [Vista's Little Voice EP.75: How Writers Gather Material, Draft and Refine, feat. B-Bian, Who Runs the Facebook Page "編笑邊哭。"](https://www.youtube.com/watch?v=JfwGayBTTGA) (Podcast · Vista Cheng, 2022): A writer's full process, from gathering material to drafting and refining.
-- [AI can write, why do you still need to learn writing? The third edition of "Slow Reading and Understanding in Seconds" starts again](https://www.vista.tw/en/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Even when AI can ghostwrite, learning to write still builds your viewpoint and judgment.
+- [Write the First Chapter, and the Rest of the Story Will Grow](https://www.vista.tw/en/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Borrow the serial method: write the first installment, then leave yourself a thread to pick up in the next one.
 
 Everything at this station: [Station 00 · Start Writing](../stations/00-start.md)
 

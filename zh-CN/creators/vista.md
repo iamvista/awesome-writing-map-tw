@@ -16,7 +16,7 @@
 
 | 站别 | 免费 | 付费 |
 |---|---|---|
-| [第 00 站｜开始写](../stations/00-start.md) | 59 | 1 |
+| [第 00 站｜开始写](../stations/00-start.md) | 60 | 1 |
 | [第 01 站｜找题材与观点](../stations/01-ideas.md) | 32 | 2 |
 | [第 02 站｜结构与说故事](../stations/02-structure.md) | 43 | 3 |
 | [第 03 站｜文案与标题](../stations/03-copywriting.md) | 65 | 4 |

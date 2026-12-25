@@ -4,7 +4,7 @@
 
 **这一站回答什么**：想写却写不出来，或写了几篇就停，先把写作变成每天做得到的小事。
 
-共 59 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 60 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章（44）
+## 文章（45）
 
 - ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
 - ⭐ [自由书写：精进写作技巧的最低门槛，饭后 5 分钟也能练习](https://www.vista.tw/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：饭后五分钟的自由书写，是门槛最低的入门练习。
@@ -32,6 +32,7 @@
 - ⭐ [动笔写作前，请先拟定内容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：动笔前先订内容策略，说清楚目的与读者。
 - ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小时写完一篇部落格文章。
 - ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
+- [先写第一回，后面的故事才会长出来](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用连载的方法，先写出第一回，再替下一回留线索。
 - [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
 - [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把读过的书写成可行动的输出笔记。
 - [灵感只能写五百字，纪律才能写十万字：AI 时代，写作为什么更重要](https://www.vista.tw/blog/discipline-beats-inspiration-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：灵感撑不起长篇，纪律才能累积十万字的产出。

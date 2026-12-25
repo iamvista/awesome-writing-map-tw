@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 219 篇，依發表年份排列，新的在前。想照寫作問題找，請回[總覽](README.md)挑一站。
+共 220 篇，依發表年份排列，新的在前。想照寫作問題找，請回[總覽](README.md)挑一站。
 
-## 2026（61）
+## 2026（62）
 
 | 文章 | 站別 |
 |---|---|
+| [先寫第一回，後面的故事才會長出來](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [00](stations/00-start.md) |
 | [三十年前，我在 BBS 寫下第一篇網路小說](https://www.vista.tw/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [07](stations/07-book.md) |
 | [為什麼 AI 寫的句子愈來愈難讀？從一篇語言學研究看學術寫作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [08](stations/08-professional.md) |

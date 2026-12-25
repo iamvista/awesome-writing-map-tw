@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-219 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
+220 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（61）
+## 2026（62）
 
 | 記事 | ステップ |
 |---|---|
+| [まず第一回を書く。物語の続きは、そこから育っていく](https://www.vista.tw/ja/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [00](stations/00-start.md) |
 | [三十年前、私はBBSで初めてのネット小説を書いた](https://www.vista.tw/ja/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [07](stations/07-book.md) |
 | [AI が書く文はなぜ読みにくくなっているのか：言語学の研究から見る学術文章の「AI っぽさ」](https://researcher.tw/articles/ai-flavor-academic-writing) | [06](stations/06-ai.md)、[04](stations/04-editing.md) |
 | [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [08](stations/08-professional.md) |
