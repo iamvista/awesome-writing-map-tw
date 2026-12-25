@@ -19,7 +19,7 @@
 - ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：決まった手順で、三十分でブログ記事を一本書き上げる。
 - ⭐ [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：毎日書く習慣を身につけるための、具体的なやり方。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.75 書き手の題材選び、執筆、推敲 feat. 「編笑邊哭。」ファンページ運営者 B 編](https://www.youtube.com/watch?v=JfwGayBTTGA)（ポッドキャスト・Vista Cheng、2022）：題材選びから執筆、推敲まで、書き手の一連の流れを語る。
-- [AI は文章を書くことができるのに、なぜ文章を学ぶ必要があるのでしょうか? 「ゆっくり読んで秒で理解するデジタルコピーライティング」第3版が再び始まります](https://www.vista.tw/ja/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI が代筆できる時代でも、書くことを学べば視点と判断力が鍛えられる。
+- [まず第一回を書く。物語の続きは、そこから育っていく](https://www.vista.tw/ja/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：連載の方法で、まず第一回を書き上げ、次の回につながる手がかりを残す。
 
 このステップのすべてのリソース：[ステップ 00｜書き始める](../stations/00-start.md)
 

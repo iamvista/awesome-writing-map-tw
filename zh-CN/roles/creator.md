@@ -17,7 +17,7 @@
 - ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小时写完一篇部落格文章。
 - ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
 - ⭐ [《Vista的小声音》 EP.75 写作者如何取材、执笔和推敲 feat. 「编笑边哭。」粉丝专页经营者B编](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：从取材、执笔到推敲，谈写作者的完整写作流程
-- [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
+- [先写第一回，后面的故事才会长出来](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用连载的方法，先写出第一回，再替下一回留线索。
 
 看这一站的全部资源：[第 00 站｜开始写](../stations/00-start.md)
 

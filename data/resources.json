@@ -6005,5 +6005,23 @@
     "takeaway": "看一部 BBS 連載小說，如何遇見讀者並走向紙本出版。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "write-the-first-chapter",
+    "kind": "article",
+    "title": "先寫第一回，後面的故事才會長出來",
+    "url": "https://www.vista.tw/blog/write-the-first-chapter",
+    "date": "2026-12-25",
+    "creator": "vista",
+    "stations": [
+      "start"
+    ],
+    "roles": [
+      "creator",
+      "author"
+    ],
+    "takeaway": "用連載的方法，先寫出第一回，再替下一回留線索。",
+    "featured": false,
+    "paid": false
   }
 ]
