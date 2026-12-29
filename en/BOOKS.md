@@ -2,7 +2,7 @@
 
 # How to Read the Two Copywriting Books
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 Vista's two copywriting books, chapter by chapter, matched to the stations of this map. Read the chapter for the station where you are stuck; you do not have to read cover to cover. Both books are in Traditional Chinese; English titles are translations for reference.
 

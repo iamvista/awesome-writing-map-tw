@@ -2,7 +2,7 @@
 
 # Station 04 · Editing and Word Choice
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 **What this station answers**: You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
 

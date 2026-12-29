@@ -9,7 +9,7 @@
 
 Writing lessons scattered across blogs, books, courses and interview videos, arranged into a ten-station route by **where you are stuck right now**. Every item comes with a one-line takeaway, so before you open it you know **which writing problem it can help you solve**.
 
-> **About this English edition**: most of the resources on this map are in Traditional Chinese. Article links point to English translations on vista.tw; videos and tools are in Chinese. Titles and takeaways are translated here so you can decide what to open, and browser translation works well on most of the linked pages. English book titles are translations for reference.
+> **About this English edition**: most of the resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese. Titles and takeaways are translated here so you can decide what to open, and browser translation works well on most of the linked pages. English book titles are translations for reference.
 
 The map starts from the articles, books, courses and interviews that Vista Cheng (鄭緯筌) has produced over thirty years, and other writing teachers and creators are welcome to [join the map](JOIN.md) or [recommend a writing resource you find useful](CONTRIBUTING.md).
 

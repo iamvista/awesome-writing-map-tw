@@ -2,7 +2,7 @@
 
 # Station 01 · Finding Topics and Viewpoints
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 **What this station answers**: You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
 

@@ -2,9 +2,9 @@
 
 # All Articles
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
-221 articles by year, newest first. Links point to the English translations on vista.tw. To browse by writing problem, pick a station from the [overview](README.md).
+221 articles by year, newest first. Articles on vista.tw link to their English translations; the rest link to the originals. To browse by writing problem, pick a station from the [overview](README.md).
 
 ## 2026 (63)
 

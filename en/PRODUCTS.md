@@ -2,7 +2,7 @@
 
 # Paid Extras: Books and Courses
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 Books and courses that cost money. The map is built around free resources; paid items appear only here and at the end of each station, under the same rule for every author, including the maintainer. Prices are not listed. Some purchase links carry affiliate parameters: buying through them gives the maintainer a small commission at no extra cost to you. For which chapter of the two copywriting books matches which station, see [How to read the two copywriting books](BOOKS.md).
 
