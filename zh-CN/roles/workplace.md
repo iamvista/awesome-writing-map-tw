@@ -43,11 +43,11 @@
 - ⭐ [黄惠如谈写作心法：养一座池塘，让精练短文信手拈来](https://www.vista.tw/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：养素材池塘、设定座标，练出精练短文。
 - ⭐ [写出职场竞争力：巧妙运用黄金三角法则，帮你搞定商务邮件与提案企画](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黄金三角法则，写好商务邮件与提案企画。
 - [年终绩效自评怎么写？写成主管念得出口的那一句](https://www.youtube.com/watch?v=l8TDP1Sudhk)（自制节目・Vista Cheng，2026）：年终绩效自评写成主管念得出口的句子，先盘点全年纪录
+- [Received、Noted 差在哪？英文回信怎么说「收到」与「已留意」](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚](https://sentencegather.khonsu.chatgpt.site/)，2026）：用英文回信时，说清楚收到什么、还缺什么。
 - [你的年终绩效自评，到底该怎么写](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五个原则盘点全年成果，写出主管能替你说明的自评。
 - [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把报表数据讲成商业故事，说服决策者。
 - [给新手记者的采访笔记心法：如何高效捕捉关键资讯，写出深度报导](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：采访时以终为始记录，并把笔记转成深度报导。
 - [打造职场写作力，从做笔记开始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从做笔记练起，简明记录会议与讲座重点。
-- [职场革命：运用ChatGPT打造无懈可击的履历](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用 ChatGPT 协助厘清目标，写出有竞争力的履历。
 
 看这一站的全部资源：[第 08 站｜专业与学术写作](../stations/08-professional.md)
 

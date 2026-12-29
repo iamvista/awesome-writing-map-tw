@@ -6023,5 +6023,25 @@
     "takeaway": "用連載的方法，先寫出第一回，再替下一回留線索。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "received-noted-email-replies",
+    "kind": "article",
+    "title": "Received、Noted 差在哪？英文回信怎麼說「收到」與「已留意」",
+    "url": "https://sentencegather.khonsu.chatgpt.site/columns/received-noted/",
+    "date": "2026-11-08",
+    "source": {
+      "name": "句子小聚",
+      "url": "https://sentencegather.khonsu.chatgpt.site/"
+    },
+    "stations": [
+      "professional"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "takeaway": "用英文回信時，說清楚收到什麼、還缺什麼。",
+    "featured": false,
+    "paid": false
   }
 ]

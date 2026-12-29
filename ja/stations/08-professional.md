@@ -6,7 +6,7 @@
 
 **このステップで答えること**：報告書、プレスリリース、論文、ビジネス文書を、明確に、根拠をもって、説得力のある形で書きます。
 
-無料リソース 48 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 49 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,10 +26,11 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（26）
+## 記事（27）
 
 - ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
 - ⭐ [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：ゴールデントライアングルで、ビジネスメールと企画書を書く。
+- [Received と Noted はどう違う？英語の返信で「受け取りました」「承知しました」を伝えるには](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚（SentenceGather）](https://sentencegather.khonsu.chatgpt.site/)、2026）：英語で返信するとき、何を受け取り、何がまだ足りないのかをはっきり伝える。
 - [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：五つの原則で一年の成果を棚卸しし、上司が代弁できる自己評価を書く。
 - [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：口頭試問の日から逆算して進め、先行研究が要約の羅列になるのを防ぐ。
 - [AI利用は恥ずかしいことではない、隠すだけがリスク：3分でわかるAI利用の公開と論文投稿の倫理的自己点検](https://www.vista.tw/ja/blog/ai-disclosure-ethics?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：論文投稿時に、手順に沿って AI 利用の開示文を書く。

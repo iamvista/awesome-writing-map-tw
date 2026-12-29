@@ -48,6 +48,7 @@ node scripts/lint-zh.mjs
 ```
 
 - `kind`：`article`（記事）、`video`（動画。`videoKind` に `interview`／`talk`／`podcast`／`own` を、`channel` も追加）、`tool`（ツール）、`handbook`（無料ハンドブック）、`course`（講座）、`book`（本。`publisher` を追加し、必ず `paid: true`）。
+- `source`：掲載著者ではない作者のリソースを一件だけ載せる場合は、`creator` の代わりに `"source": { "name": "出典名", "url": "https://出典サイト" }` を書きます。リソースの横に出典を表示しますが、掲載著者には加わりません。
 - `stations`：`start`、`ideas`、`structure`、`copywriting`、`editing`、`content`、`ai`、`book`、`professional`、`career`。先頭が主ステップです。
 - `roles`：`student`、`workplace`、`marketer`、`creator`、`author`。
 
@@ -58,7 +59,7 @@ node scripts/lint-zh.mjs
 ## 多言語版
 
 - **簡体字中国語**は、繁体字中国語から OpenCC で自動変換しています。
-- **英語と日本語**の訳文は `i18n/curated.<lang>.json`（ステップ、読者タイプ、著者、書籍）と `i18n/resources.<lang>.json`（リソースの id ごとに `title` と `takeaway`）にあり、README のテンプレートは `i18n/README.<lang>.md` です。訳文がない項目はビルド時に警告が出て、中国語のまま表示されます。vista.tw の記事タイトルは公式サイトの英語版・日本語版の訳を使い、リンクも `/en/blog/`、`/ja/blog/` に自動で切り替わります。
+- **英語と日本語**の訳文は `i18n/curated.<lang>.json`（ステップ、読者タイプ、著者、書籍）と `i18n/resources.<lang>.json`（リソースの id ごとに `title` と `takeaway`、`source` がある場合は出典名）にあり、README のテンプレートは `i18n/README.<lang>.md` です。訳文がない項目はビルド時に警告が出て、中国語のまま表示されます。vista.tw の記事タイトルは公式サイトの英語版・日本語版の訳を使い、リンクも `/en/blog/`、`/ja/blog/` に自動で切り替わります。
 
 ## 用字
 

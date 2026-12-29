@@ -48,6 +48,7 @@ node scripts/lint-zh.mjs
 ```
 
 - `kind`: `article`, `video` (also add `videoKind`: `interview`, `talk`, `podcast` or `own`, plus `channel`), `tool`, `handbook` (free handbook), `course`, `book` (also add `publisher`; always `paid: true`).
+- `source`: for a single resource whose author is not a listed author, leave out `creator` and use `"source": { "name": "source name", "url": "https://source-site" }`. The source is credited next to the resource but is not added to the listed authors.
 - `stations`: `start`, `ideas`, `structure`, `copywriting`, `editing`, `content`, `ai`, `book`, `professional`, `career`; the first one is the main station.
 - `roles`: `student`, `workplace`, `marketer`, `creator`, `author`.
 
@@ -56,7 +57,7 @@ node scripts/lint-zh.mjs
 ## Translations
 
 - **Simplified Chinese** is converted automatically from Traditional Chinese with OpenCC.
-- **English and Japanese** translations live in `i18n/curated.<lang>.json` (stations, roles, authors, books) and `i18n/resources.<lang>.json` (keyed by resource id, with `title` and `takeaway`). The README templates are `i18n/README.<lang>.md`. When a translation is missing, the build only warns and shows the Chinese text. Titles of vista.tw articles reuse the site's own English and Japanese translations, and links switch to `/en/blog/` and `/ja/blog/` automatically.
+- **English and Japanese** translations live in `i18n/curated.<lang>.json` (stations, roles, authors, books) and `i18n/resources.<lang>.json` (keyed by resource id, with `title` and `takeaway`, plus the `source` name if the resource has one). The README templates are `i18n/README.<lang>.md`. When a translation is missing, the build only warns and shows the Chinese text. Titles of vista.tw articles reuse the site's own English and Japanese translations, and links switch to `/en/blog/` and `/ja/blog/` automatically.
 
 ## Wording
 
