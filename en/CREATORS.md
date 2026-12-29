@@ -2,9 +2,9 @@
 
 # Listed Authors
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
-Every resource on the map names its author. Writing teachers and creators who want to join: see [Join as a listed author](JOIN.md).
+Every resource on the map names its author or source. Writing teachers and creators who want to join: see [Join as a listed author](JOIN.md).
 
 | Author | About | Free resources |
 |---|---|---|

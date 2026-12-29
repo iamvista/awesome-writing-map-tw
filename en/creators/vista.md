@@ -2,7 +2,7 @@
 
 # Vista Cheng
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 Writer, instructor and maintainer of this map. First book published in 1995. Author of books including Slow Reading, Instant Understanding: Digital Copywriting (慢讀秒懂數位好文案) and Content Marketing That Moves People (內容感動行銷). Running the Vista Writing Companion Program since 2019.
 

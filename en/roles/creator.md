@@ -2,7 +2,7 @@
 
 # A writing route for creators and self-media
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 Running a blog, Vocus (方格子), a newsletter or a personal brand, and wanting steady output and a growing readership.
 

@@ -2,7 +2,7 @@
 
 # A writing route for aspiring authors
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 Wanting to write your own book: from building up your work and writing a proposal to working with a publisher.
 

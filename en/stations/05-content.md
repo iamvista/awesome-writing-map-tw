@@ -2,7 +2,7 @@
 
 # Station 05 · Content and Social Writing
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 **What this station answers**: Run a blog, social channels, a newsletter and SEO so your writing gets found, shared and remembered.
 

@@ -2,7 +2,7 @@
 
 # Station 02 · Structure and Storytelling
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 **What this station answers**: You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
 

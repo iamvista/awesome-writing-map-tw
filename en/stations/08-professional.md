@@ -2,7 +2,7 @@
 
 # Station 08 · Professional and Academic Writing
 
-> Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
+> Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
 **What this station answers**: Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
 
