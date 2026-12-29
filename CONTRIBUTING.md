@@ -46,6 +46,7 @@ node scripts/lint-zh.mjs
 ```
 
 - `kind`：`article`（文章）、`video`（影片，另加 `videoKind`：`interview`／`talk`／`podcast`／`own`，以及 `channel`）、`tool`（工具）、`handbook`（免費手冊）、`course`（課程）、`book`（書，另加 `publisher`，一律 `paid: true`）。
+- `source`：作者還不是收錄作者的單篇資源，不寫 `creator`，改寫 `"source": { "name": "來源名稱", "url": "https://來源網站" }`。資源旁會標示來源，但不會列入收錄作者。
 - `stations`：`start`、`ideas`、`structure`、`copywriting`、`editing`、`content`、`ai`、`book`、`professional`、`career`，第一個是主站。
 - `roles`：`student`、`workplace`、`marketer`、`creator`、`author`。
 
@@ -54,7 +55,7 @@ node scripts/lint-zh.mjs
 ## 多語版本
 
 - **简体中文**：由繁中以 OpenCC 自動轉換，不必另外翻譯。
-- **English、日本語**：譯文在 `i18n/curated.<lang>.json`（站、身分、作者、書）與 `i18n/resources.<lang>.json`（以資源 id 對應，含 title 與 takeaway），README 範本在 `i18n/README.<lang>.md`。新增資源後補上英日譯文；缺譯文時 build 只警告，先以中文代替。vista.tw 文章的英日標題沿用官網譯文，連結自動改成 `/en/blog/`、`/ja/blog/`。
+- **English、日本語**：譯文在 `i18n/curated.<lang>.json`（站、身分、作者、書）與 `i18n/resources.<lang>.json`（以資源 id 對應，含 title 與 takeaway，有 `source` 的另加來源名稱），README 範本在 `i18n/README.<lang>.md`。新增資源後補上英日譯文；缺譯文時 build 只警告，先以中文代替。vista.tw 文章的英日標題沿用官網譯文，連結自動改成 `/en/blog/`、`/ja/blog/`。
 
 ## 維護者：定期補新文章
 

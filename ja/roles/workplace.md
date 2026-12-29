@@ -45,11 +45,11 @@
 - ⭐ [Huang Huiru 氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：素材を貯める池を育て、座標を決めて、無駄のない短文を書く。
 - ⭐ [職場の競争力について書く: ゴールデン トライアングル ルールを賢く使用して、ビジネス メールや提案の計画を処理するのに役立ちます。](https://www.vista.tw/ja/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2023）：ゴールデントライアングルで、ビジネスメールと企画書を書く。
 - [年末の自己評価の書き方は？上司が口に出せる一文に仕上げる](https://www.youtube.com/watch?v=l8TDP1Sudhk)（自主制作・Vista Cheng、2026）：年末の自己評価は、上司が口に出せる一文にまとめる。まず一年の記録を棚卸しする。
+- [Received と Noted はどう違う？英語の返信で「受け取りました」「承知しました」を伝えるには](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚（SentenceGather）](https://sentencegather.khonsu.chatgpt.site/)、2026）：英語で返信するとき、何を受け取り、何がまだ足りないのかをはっきり伝える。
 - [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：五つの原則で一年の成果を棚卸しし、上司が代弁できる自己評価を書く。
 - [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：レポートの数字をビジネスの物語に変え、意思決定者を説得する。
 - [初心者記者のためのインタビューメモ取りのヒント: 重要な情報を効率的に収集し、詳細なレポートを作成する方法](https://www.vista.tw/ja/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：取材では結論から逆算してメモを取り、ノートを深い記事に仕上げる。
 - [職場でのライティングスキルの構築はメモをとることから始まります](https://www.vista.tw/ja/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：メモを取ることから、会議や講座の要点を簡潔に記録する練習を始める。
-- [職場革命: ChatGPT で非の打ちどころのない履歴書を作成する](https://www.vista.tw/ja/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：ChatGPT で目標を整理し、強みの伝わる履歴書を書く。
 
 このステップのすべてのリソース：[ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md)
 

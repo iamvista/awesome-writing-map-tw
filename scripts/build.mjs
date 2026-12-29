@@ -176,7 +176,11 @@ for (const r of RES) {
   if (!/^https:\/\//.test(r.url || "")) errors.push(`${where}：url 期望 https 網址，實際 ${r.url}`);
   if (urls.has(r.url)) errors.push(`${where}：url 重複 ${r.url}`);
   urls.add(r.url);
-  if (!cid.has(r.creator)) errors.push(`${where}：creator 期望 creators.json 的 slug，實際 ${r.creator}`);
+  // 單篇外部資源用 source 標示來源，不進收錄作者名單；其餘資源一律用 creator
+  if (r.source) {
+    if (r.creator) errors.push(`${where}：creator 與 source 期望二擇一，實際兩個都有`);
+    if (!r.source.name || !/^https:\/\//.test(r.source.url || "")) errors.push(`${where}：source 期望有 name 與 https 的 url，實際 ${JSON.stringify(r.source)}`);
+  } else if (!cid.has(r.creator)) errors.push(`${where}：creator 期望 creators.json 的 slug，實際 ${r.creator}`);
   if (!r.stations?.length) errors.push(`${where}：stations 不可為空`);
   for (const s of r.stations || []) if (!sid.has(s)) errors.push(`${where}：未知站別 ${s}`);
   for (const x of r.roles || []) if (!rid.has(x)) errors.push(`${where}：未知身分 ${x}`);
@@ -228,6 +232,10 @@ function localize(lang) {
     if (!t?.takeaway) miss(`資源 ${r.id}`);
     if (!t?.title) miss(`資源標題 ${r.id}`);
     const x = { ...r, takeaway: t?.takeaway || r.takeaway };
+    if (r.source) {
+      if (!t?.source) miss(`資源來源 ${r.id}`);
+      x.source = { ...r.source, name: t?.source || r.source.name };
+    }
     if (r.kind === "book") {
       x.tTitle = cur.books?.[r.id]?.title;
       x.title = r.title;
@@ -260,11 +268,13 @@ function render(lang) {
   const isPaid = (r) => r.paid === true;
   const file = (s) => `${s.no}-${s.id}.md`;
   const year = (r) => (r.date ? r.date.slice(0, 4) : r.year ? String(r.year) : "");
-  const creatorName = (slug) => CRE.find((c) => c.slug === slug).name;
+  const sourceLink = (r) => `[${r.source.name}](${r.source.url})`;
+  const creatorName = (r) => (r.source ? sourceLink(r) : CRE.find((c) => c.slug === r.creator).name);
   const title = (r) => (r.kind === "book" ? U.bookTitle(r) : r.title);
   const chaptersFor = (resId, station) => (G.books.find((b) => b.resource === resId)?.chapters || []).filter((c) => c.stations.includes(station));
   const meta = (r) => {
     const bits = [];
+    if (r.source && !isPaid(r)) bits.push(sourceLink(r));
     if (r.kind === "video") bits.push(`${U.vkind[r.videoKind] || U.kind.video}${r.channel ? `${U.dot}${r.channel}` : ""}`);
     else if (r.kind !== "article") bits.push(U.kind[r.kind]);
     if (r.kind === "book" && r.publisher) bits.push(r.publisher);
@@ -313,7 +323,7 @@ function render(lang) {
       L.push(U.paidH(paid.length), "", U.paidNote, "");
       for (const r of paid.sort(byDate)) {
         const ch = chaptersFor(r.id, s.id);
-        L.push(`- ${link(r)}${meta(r)}｜${creatorName(r.creator)}${U.sep}${ch.length ? trimEnd(r.takeaway) : r.takeaway}${ch.length ? U.chap(ch.map(U.chapItem).join(U.list)) : ""}`);
+        L.push(`- ${link(r)}${meta(r)}｜${creatorName(r)}${U.sep}${ch.length ? trimEnd(r.takeaway) : r.takeaway}${ch.length ? U.chap(ch.map(U.chapItem).join(U.list)) : ""}`);
       }
       L.push("");
     }
@@ -341,7 +351,7 @@ function render(lang) {
     for (const y of [...new Set(arts.map(year))]) {
       const list = arts.filter((r) => year(r) === y);
       L.push(`## ${U.n(y || U.noYear, list.length)}`, "", U.artCols, "|---|---|");
-      for (const r of list) L.push(`| ${r.featured ? "⭐ " : ""}${link(r)} | ${stNums(r, "")} |`);
+      for (const r of list) L.push(`| ${r.featured ? "⭐ " : ""}${link(r)}${r.source ? U.paren(sourceLink(r)) : ""} | ${stNums(r, "")} |`);
       L.push("");
     }
     out["ARTICLES.md"] = L.join("\n");
@@ -364,7 +374,7 @@ function render(lang) {
       const list = paid.filter((r) => r.kind === k).sort(byDate);
       if (!list.length) continue;
       L.push(`## ${U.n(U.prodKinds[k], list.length)}`, "", U.prodCols, "|---|---|---|---|");
-      for (const r of list) L.push(`| ${link(r)}${meta(r)} | ${creatorName(r.creator)} | ${stNums(r, "")} | ${r.takeaway} |`);
+      for (const r of list) L.push(`| ${link(r)}${meta(r)} | ${creatorName(r)} | ${stNums(r, "")} | ${r.takeaway} |`);
       L.push("");
     }
     out["PRODUCTS.md"] = L.join("\n");

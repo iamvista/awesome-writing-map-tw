@@ -43,11 +43,11 @@
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：養素材池塘、設定座標，練出精練短文。
 - ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
 - [年終績效自評怎麼寫？寫成主管念得出口的那一句](https://www.youtube.com/watch?v=l8TDP1Sudhk)（自製節目・Vista Cheng，2026）：年終績效自評寫成主管念得出口的句子，先盤點全年紀錄
+- [Received、Noted 差在哪？英文回信怎麼說「收到」與「已留意」](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚](https://sentencegather.khonsu.chatgpt.site/)，2026）：用英文回信時，說清楚收到什麼、還缺什麼。
 - [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
 - [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把報表數據講成商業故事，說服決策者。
 - [給新手記者的採訪筆記心法：如何高效捕捉關鍵資訊，寫出深度報導](https://www.vista.tw/blog/interview-note-taking-tips-for-novice-reporters?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：採訪時以終為始記錄，並把筆記轉成深度報導。
 - [打造職場寫作力，從做筆記開始](https://www.vista.tw/blog/building-workplace-writing-skills-starts-with?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：從做筆記練起，簡明記錄會議與講座重點。
-- [職場革命：運用ChatGPT打造無懈可擊的履歷](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用 ChatGPT 協助釐清目標，寫出有競爭力的履歷。
 
 看這一站的全部資源：[第 08 站｜專業與學術寫作](../stations/08-professional.md)
 

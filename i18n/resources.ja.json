@@ -1302,5 +1302,10 @@
   "write-the-first-chapter": {
     "title": "まず第一回を書く。物語の続きは、そこから育っていく",
     "takeaway": "連載の方法で、まず第一回を書き上げ、次の回につながる手がかりを残す。"
+  },
+  "received-noted-email-replies": {
+    "title": "Received と Noted はどう違う？英語の返信で「受け取りました」「承知しました」を伝えるには",
+    "takeaway": "英語で返信するとき、何を受け取り、何がまだ足りないのかをはっきり伝える。",
+    "source": "句子小聚（SentenceGather）"
   }
 }

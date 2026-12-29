@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。
 
-共 48 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 49 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,10 +24,11 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（26）
+## 文章（27）
 
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：養素材池塘、設定座標，練出精練短文。
 - ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
+- [Received、Noted 差在哪？英文回信怎麼說「收到」與「已留意」](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚](https://sentencegather.khonsu.chatgpt.site/)，2026）：用英文回信時，說清楚收到什麼、還缺什麼。
 - [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
 - [用了 AI 不可恥，藏起來才有風險：3 分鐘做好論文投稿的 AI 使用揭露與倫理自檢](https://www.vista.tw/blog/ai-disclosure-ethics?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：投稿論文時，照步驟寫出 AI 使用揭露聲明。
