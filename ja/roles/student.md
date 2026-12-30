@@ -49,6 +49,7 @@
 - [粘り強さから卓越性へ: ライティングの創造的な再発明](https://www.vista.tw/ja/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：初稿を寝かせて思い切って削り、推敲で文章を引き締める。
 - [感動的な読書体験を書く方法](https://www.vista.tw/ja/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：読書感想は本と対話し、自分の視点で書く。
 - [「エコーメソッド」を使って素敵な記事を書いてみましょう](https://www.vista.tw/ja/blog/use-the-echo-method-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：エコー法で手本を真似て学び、自分の文章を練る。
+- [「緊張している」を一つの場面として書く](https://yaywheel.com/zh-hant/write-a-scene/)（[YayWheel](https://yaywheel.com/zh-hant/)、ツール）：お題を一つ引き、「緊張している」を読者の目に浮かぶ場面に書き換える。
 
 このステップのすべてのリソース：[ステップ 04｜推敲と言葉選び](../stations/04-editing.md)
 

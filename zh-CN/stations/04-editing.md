@@ -4,7 +4,7 @@
 
 **这一站回答什么**：初稿写完不知道怎么改，学会删减、精炼与中文用字，让文字干净好读。
 
-共 29 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 30 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -56,7 +56,7 @@
 
 - [论文摘要到底要写什么？给刚开始写论文的你](https://deck.researcher.tw/decks/abstract-writing-guide/)（简报，2026）：用七个步骤与检核表，把摘要写成读者愿意读下去的样子。
 
-## 免费工具、手册与课程（6）
+## 免费工具、手册与课程（7）
 
 - [中文写作去 AI 味检查表](https://writers.tw/#checklist)（免费手册）：辨识并修掉文章里 AI 腔的中文检查表。
 - [开场白改造器](https://writers.tw/tools/opening-remix/)（工具）：贴上开场白，揪出公式化起手式并给改法。
@@ -64,6 +64,7 @@
 - [AI 味自检器](https://writers.tw/tools/ai-taste-check/)（工具）：贴上草稿，抓出台湾用字与 AI 腔问题。
 - [读者时间三关](https://lab.vista.tw/m/readertime/)（工具）：贴上草稿，过读者时间三关自我审查。
 - [Vista 文案健检工具](https://copywriting.vista.tw/)（工具）：贴上文案，依六大维度给评分与改善建议。
+- [把「我很紧张」写成一个画面](https://yaywheel.com/zh-hant/write-a-scene/)（[YayWheel](https://yaywheel.com/zh-hant/)，工具）：抽一个提示，把「我很紧张」改写成读者看得见的画面。
 
 ---
 

@@ -47,6 +47,7 @@
 - [从执着到卓越：写作的创意重塑之道](https://www.vista.tw/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：学会冷却初稿、大胆删改，让文字在修改中变精练。
 - [如何写一篇让人有感的读书心得](https://www.vista.tw/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：写读书心得时，与书对话并写出个人观点。
 - [活用「回音法」，帮助您写出精彩的文章](https://www.vista.tw/blog/use-the-echo-method-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：用回音法仿写学习对象，练出自己的文章。
+- [把「我很紧张」写成一个画面](https://yaywheel.com/zh-hant/write-a-scene/)（[YayWheel](https://yaywheel.com/zh-hant/)，工具）：抽一个提示，把「我很紧张」改写成读者看得见的画面。
 
 看这一站的全部资源：[第 04 站｜修改与用字](../stations/04-editing.md)
 

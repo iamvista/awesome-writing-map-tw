@@ -6043,5 +6043,26 @@
     "takeaway": "用英文回信時，說清楚收到什麼、還缺什麼。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "yaywheel-write-a-scene",
+    "kind": "tool",
+    "title": "把「我很緊張」寫成一個畫面",
+    "url": "https://yaywheel.com/zh-hant/write-a-scene/",
+    "date": "",
+    "source": {
+      "name": "YayWheel",
+      "url": "https://yaywheel.com/zh-hant/"
+    },
+    "stations": [
+      "editing"
+    ],
+    "roles": [
+      "student",
+      "creator"
+    ],
+    "takeaway": "抽一個提示，把「我很緊張」改寫成讀者看得見的畫面。",
+    "featured": false,
+    "paid": false
   }
 ]

@@ -6,7 +6,7 @@
 
 **What this station answers**: You finished a draft but don't know how to improve it. Learn to cut, refine and choose Chinese words so the text is clean and easy to read.
 
-29 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+30 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -58,7 +58,7 @@ The maintainer's suggested order. Skip around as you need.
 
 - [What should a thesis abstract actually say? A guide for first-time thesis writers](https://deck.researcher.tw/decks/abstract-writing-guide/) (Slides, 2026): Seven steps and a checklist for an abstract readers will want to keep reading.
 
-## Free tools, guides and courses (6)
+## Free tools, guides and courses (7)
 
 - [Checklist for Removing the AI Tone from Chinese Writing](https://writers.tw/#checklist) (Free guide): A checklist for spotting and fixing AI-sounding Chinese in your writing.
 - [Opening Remixer](https://writers.tw/tools/opening-remix/) (Tool): Paste an opening to spot formulaic starts and get ways to fix them.
@@ -66,6 +66,7 @@ The maintainer's suggested order. Skip around as you need.
 - [AI Taste Checker](https://writers.tw/tools/ai-taste-check/) (Tool): Paste a draft to catch Taiwan word-usage and AI-tone problems.
 - [Reader Time Three Gates](https://lab.vista.tw/m/readertime/) (Tool): Paste a draft and self-review it through three reader-time checks.
 - [Vista Copy Health Check](https://copywriting.vista.tw/) (Tool): Paste copy to get scores across six dimensions and suggestions for improvement.
+- [Turn “I'm Nervous” into a Scene](https://yaywheel.com/zh-hant/write-a-scene/) ([YayWheel](https://yaywheel.com/zh-hant/), Tool): Draw a prompt and rewrite “I'm nervous” as a scene readers can see.
 
 ---
 

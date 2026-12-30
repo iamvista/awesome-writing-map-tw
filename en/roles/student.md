@@ -49,6 +49,7 @@ You finished a draft but don't know how to improve it. Learn to cut, refine and 
 - [From persistence to excellence: the creative reinvention of writing](https://www.vista.tw/en/blog/from-persistence-to-excellence-the-creative?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Let the first draft cool, cut boldly, and tighten your prose through revision.
 - [How to write a touching reading experience](https://www.vista.tw/en/blog/how-to-write-a-touching-reading?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): In a reading response, talk with the book and state your own view.
 - [Use the "echo method" to help you write wonderful articles](https://www.vista.tw/en/blog/use-the-echo-method-to-help?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): Use the "echo method" to imitate a model and develop your own articles.
+- [Turn “I'm Nervous” into a Scene](https://yaywheel.com/zh-hant/write-a-scene/) ([YayWheel](https://yaywheel.com/zh-hant/), Tool): Draw a prompt and rewrite “I'm nervous” as a scene readers can see.
 
 Everything at this station: [Station 04 · Editing and Word Choice](../stations/04-editing.md)
 
