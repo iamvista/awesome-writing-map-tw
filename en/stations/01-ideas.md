@@ -6,7 +6,7 @@
 
 **What this station answers**: You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
 
-32 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+33 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -60,8 +60,9 @@ The maintainer's suggested order. Skip around as you need.
 - [Six Ways to Gather Inspiration](https://www.youtube.com/watch?v=S0IbShZwBmo) (Own channel · Vista Cheng, 2022): Six methods, such as studying slogan copy and browsing everyday consumer spaces.
 - [Vista's Little Voice EP.14: How to Build an Inspiration Database](https://www.youtube.com/watch?v=ATCecQuS-Ys) (Podcast · Vista Cheng, 2022): Build an inspiration database so you can create steadily without leaning on inspiration.
 
-## Free tools, guides and courses (4)
+## Free tools, guides and courses (5)
 
+- [Two Sentences from One Photo: 30 Everyday Writing Prompts](https://homoment.com/zh-hant/guides/photo-writing-prompts/) ([HoMoment](https://homoment.com/), Tool, 2026): Find something to write about in a single photo, and practice turning its details into a sentence or two.
 - [Topic Scaffold](https://writers.tw/tools/topic-scaffold/) (Tool): Fill in four fields to narrow an idea into a topic you can finish writing.
 - [Viewpoint First](https://lab.vista.tw/m/viewpoint/) (Tool): Draw out the view only you can state, then bring in AI to collaborate.
 - [Inspiration Passbook](https://lab.vista.tw/m/vault/) (Tool): Deposit ideas as they come; withdraw them by type when you write.

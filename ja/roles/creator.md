@@ -19,7 +19,7 @@
 - ⭐ [Vista の高速かつ効率的な執筆テクニック: 30 分で素晴らしいブログ投稿を書く方法](https://www.vista.tw/ja/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：決まった手順で、三十分でブログ記事を一本書き上げる。
 - ⭐ [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：毎日書く習慣を身につけるための、具体的なやり方。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.75 書き手の題材選び、執筆、推敲 feat. 「編笑邊哭。」ファンページ運営者 B 編](https://www.youtube.com/watch?v=JfwGayBTTGA)（ポッドキャスト・Vista Cheng、2022）：題材選びから執筆、推敲まで、書き手の一連の流れを語る。
-- [まず第一回を書く。物語の続きは、そこから育っていく](https://www.vista.tw/ja/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：連載の方法で、まず第一回を書き上げ、次の回につながる手がかりを残す。
+- [一枚の写真から二つの文を書く：日常の文章練習 30 題](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)、ツール、2026）：一枚の写真から題材を見つけ、細部を一、二文で書く練習をする。
 
 このステップのすべてのリソース：[ステップ 00｜書き始める](../stations/00-start.md)
 
@@ -28,13 +28,13 @@
 何を書けばいいかわからない、書いても他の人と同じになる人へ。観察とメモから自分の視点を見つけます。
 
 - ⭐ [インスピレーションがない場合はどうすればよいですか？ プロの作家はインスピレーションが降りかかるのを決して待ちません](https://www.vista.tw/ja/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：プロの書き手はひらめきを待たず、手順と習慣で書き始める。
+- [一枚の写真から二つの文を書く：日常の文章練習 30 題](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)、ツール、2026）：一枚の写真から題材を見つけ、細部を一、二文で書く練習をする。
 - [無理にアイデアを考えるのではなく、未来からプレスリリースを書くことから始めましょう](https://www.vista.tw/ja/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：未来から届くプレスリリースを先に書き、目標を明確にする。
 - [インスピレーションはボーナスですが、能力はあなたの義務です: ライティング コーチが創造的なインスピレーションを積極的に収集する 9 つのフィールドと一連のワークフロー](https://www.vista.tw/ja/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：九つの場と四つの観察ポイントで、長く使えるアイデア帳を作る。
 - [AI の時代、トレンドに従って知識を継承するべきでしょうか、それとも独自性をさらに掘り下げるべきでしょうか?コンテンツクリエイターのためのサバイバルガイド](https://www.vista.tw/ja/blog/ai-original-vs-curation?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：転載と独自性を見分け、深さと本物らしさで個人の発信を立てる。
 - [インスピレーションを集めて、ChatGPT を上手に活用して始めましょう](https://www.vista.tw/ja/blog/gather-inspiration-and-start-by-making?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：ChatGPT を使って、執筆のひらめきを集め、広げる。
 - [Vistaニュースレター No.93：好奇心を開けば、ひらめきは近づいてくる](https://iamvista.substack.com/p/vista-no93)（2025）：好奇心を開き、繰り返し使える創作ワークフローを身につける。
 - [「コピーライティングの女王」リー・シンピン：誰もが目の前の美しさを理解できるように、独自の視点を書いてください](https://www.vista.tw/ja/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：コピーの女王へのインタビューから、独自の視点の書き方を学ぶ。
-- [自分の意見を表明し、記事をはっきりと伝える勇気を持ってください](https://www.vista.tw/ja/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2025）：意見を表明する勇気を持てば、文章に重みが出る。
 
 このステップのすべてのリソース：[ステップ 01｜題材と視点を見つける](../stations/01-ideas.md)
 

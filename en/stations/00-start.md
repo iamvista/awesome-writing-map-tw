@@ -6,7 +6,7 @@
 
 **What this station answers**: You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
 
-60 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+61 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -93,8 +93,9 @@ The maintainer's suggested order. Skip around as you need.
 
 - [Understanding writing resistance: a recovery handbook for thesis procrastinators](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): Break "I don't want to write" into six causes, each with a two-week plan you can actually follow.
 
-## Free tools, guides and courses (2)
+## Free tools, guides and courses (3)
 
+- [Two Sentences from One Photo: 30 Everyday Writing Prompts](https://homoment.com/zh-hant/guides/photo-writing-prompts/) ([HoMoment](https://homoment.com/), Tool, 2026): Find something to write about in a single photo, and practice turning its details into a sentence or two.
 - [Writing Tools Directory](https://writers.tw/resources/) (Free guide): A directory of 36 tools organized by six stages of writing.
 - [Writing Discipline System Designer](https://lab.vista.tw/m/discipline/) (Tool): Design a writing discipline system that doesn't rely on willpower.
 
