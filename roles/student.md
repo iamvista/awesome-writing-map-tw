@@ -15,9 +15,9 @@
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
 - ⭐ [筆尖下的舞蹈：養成寫作習慣的實用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具體做法養成每天寫作的習慣。
+- [從一張照片寫出兩句話：30 題日常寫作練習](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一張照片找題材，練習把細節寫成一兩句話。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
 - [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（簡報，2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
-- [AI 都會寫了，為什麼你還要學寫作？《慢讀秒懂數位好文案》第三版重新出發](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代筆的時代，學寫作仍能練出觀點與判斷力。
 
 看這一站的全部資源：[第 00 站｜開始寫](../stations/00-start.md)
 

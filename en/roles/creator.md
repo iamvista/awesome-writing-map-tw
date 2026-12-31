@@ -19,7 +19,7 @@ You want to write but can't, or you quit after a few pieces. Start by making wri
 - ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): A fixed routine for finishing a blog post in half an hour.
 - ⭐ [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Concrete practices for building a daily writing habit.
 - ⭐ [Vista's Little Voice EP.75: How Writers Gather Material, Draft and Refine, feat. B-Bian, Who Runs the Facebook Page "編笑邊哭。"](https://www.youtube.com/watch?v=JfwGayBTTGA) (Podcast · Vista Cheng, 2022): A writer's full process, from gathering material to drafting and refining.
-- [Write the First Chapter, and the Rest of the Story Will Grow](https://www.vista.tw/en/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Borrow the serial method: write the first installment, then leave yourself a thread to pick up in the next one.
+- [Two Sentences from One Photo: 30 Everyday Writing Prompts](https://homoment.com/zh-hant/guides/photo-writing-prompts/) ([HoMoment](https://homoment.com/), Tool, 2026): Find something to write about in a single photo, and practice turning its details into a sentence or two.
 
 Everything at this station: [Station 00 · Start Writing](../stations/00-start.md)
 
@@ -28,13 +28,13 @@ Everything at this station: [Station 00 · Start Writing](../stations/00-start.m
 You don't know what to write, or what you write sounds like everyone else. Go from observation and notes to your own viewpoint.
 
 - ⭐ [What to do if you have no inspiration? Professional writers never wait for inspiration to come to them](https://www.vista.tw/en/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Professional writers don't wait for inspiration; they start from process and habit.
+- [Two Sentences from One Photo: 30 Everyday Writing Prompts](https://homoment.com/zh-hant/guides/photo-writing-prompts/) ([HoMoment](https://homoment.com/), Tool, 2026): Find something to write about in a single photo, and practice turning its details into a sentence or two.
 - [Instead of forcing yourself to come up with ideas, start by writing a press release from the future](https://www.vista.tw/en/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Write a press release from the future first, to force yourself to clarify the goal.
 - [Inspiration is a bonus, but ability is your duty: nine fields and a set of workflows where writing coaches proactively collect creative inspiration](https://www.vista.tw/en/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Build a lasting inspiration bank from nine places to look and four things to observe.
 - [In the age of AI, should you follow the trend and transfer knowledge, or delve deeper into originality? A survival guide for content creators](https://www.vista.tw/en/blog/ai-original-vs-curation?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Tell reposting from original work, and stand out with depth and authenticity.
 - [Gather inspiration and start by making good use of ChatGPT](https://www.vista.tw/en/blog/gather-inspiration-and-start-by-making?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2025): Use ChatGPT to gather and extend writing ideas.
 - [Vista Newsletter No.93: Open Your Curiosity and Inspiration Will Come to You](https://iamvista.substack.com/p/vista-no93) (2025): Open your curiosity and build a repeatable creative workflow.
 - ["Queen of Copywriting" Li Xinpin: Write a unique point of view so that everyone can see the beauty in front of us](https://www.vista.tw/en/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2025): Learn from an interview with a leading copywriter how to develop a distinct viewpoint.
-- [Have the courage to express your opinions and make your articles loud and clear](https://www.vista.tw/en/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2025): Dare to state your view; that gives an article weight.
 
 Everything at this station: [Station 01 · Finding Topics and Viewpoints](../stations/01-ideas.md)
 

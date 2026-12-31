@@ -4,7 +4,7 @@
 
 **这一站回答什么**：不知道要写什么，或写出来跟别人都一样，从观察、笔记到找出自己的观点。
 
-共 32 项免费资源，另有 2 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 33 项免费资源，另有 2 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -58,8 +58,9 @@
 - [搜集灵感的六个方法](https://www.youtube.com/watch?v=S0IbShZwBmo)（自制节目・Vista Cheng，2022）：用六个方法搜集灵感，例如观摩标语文案、逛生活消费场域
 - [《Vista的小声音》 EP.14 如何建立灵感资料库](https://www.youtube.com/watch?v=ATCecQuS-Ys)（Podcast・Vista Cheng，2022）：建立灵感资料库，不必过度依赖灵感也能稳定创作
 
-## 免费工具、手册与课程（4）
+## 免费工具、手册与课程（5）
 
+- [从一张照片写出两句话：30 题日常写作练习](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一张照片找题材，练习把细节写成一两句话。
 - [选题鹰架](https://writers.tw/tools/topic-scaffold/)（工具）：填四个栏位，把念头收敛成写得完的题目。
 - [观点先决器](https://lab.vista.tw/m/viewpoint/)（工具）：先逼出只有你能说的观点，再让 AI 协作。
 - [灵感存折](https://lab.vista.tw/m/vault/)（工具）：随手存灵感，要写时再依类型提领。

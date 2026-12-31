@@ -17,7 +17,7 @@
 - ⭐ [Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小時寫完一篇部落格文章。
 - ⭐ [筆尖下的舞蹈：養成寫作習慣的實用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具體做法養成每天寫作的習慣。
 - ⭐ [《Vista的小聲音》 EP.75 寫作者如何取材、執筆和推敲 feat. 「編笑邊哭。」粉絲專頁經營者B編](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：從取材、執筆到推敲，談寫作者的完整寫作流程
-- [先寫第一回，後面的故事才會長出來](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用連載的方法，先寫出第一回，再替下一回留線索。
+- [從一張照片寫出兩句話：30 題日常寫作練習](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一張照片找題材，練習把細節寫成一兩句話。
 
 看這一站的全部資源：[第 00 站｜開始寫](../stations/00-start.md)
 
@@ -26,13 +26,13 @@
 不知道要寫什麼，或寫出來跟別人都一樣，從觀察、筆記到找出自己的觀點。
 
 - ⭐ [沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：專業寫作者不等靈感，靠流程與習慣動筆。
+- [從一張照片寫出兩句話：30 題日常寫作練習](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一張照片找題材，練習把細節寫成一兩句話。
 - [與其逼自己想點子，不如先寫一篇來自未來的新聞稿](https://www.vista.tw/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：先寫一篇來自未來的新聞稿，逼自己想清楚目標。
 - [靈感是加分，能力才是本分：寫作教練主動收集創作靈感的九個場域與一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用九個場域與四個觀察重點，建立長期可用的靈感庫。
 - [AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：分辨搬運與原創，用深度與真實站穩個人內容。
 - [搜集靈感，從善用 ChatGPT 開始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：用 ChatGPT 協助搜集與延伸寫作靈感。
 - [Vista電子報 No.93：打開你的好奇心，靈感就會靠過來](https://iamvista.substack.com/p/vista-no93)（2025）：打開好奇心，練出可複製的創作工作流。
 - [「文案天后」李欣頻：寫出獨特的觀點，讓大家看到我們眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：從文案天后的訪談，學習如何寫出獨特觀點。
-- [勇於表達觀點，讓文章擲地有聲](https://www.vista.tw/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：勇於表達觀點，文章才有分量。
 
 看這一站的全部資源：[第 01 站｜找題材與觀點](../stations/01-ideas.md)
 

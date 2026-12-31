@@ -17,9 +17,9 @@
 - ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.162 作文ゼロ点から執筆の王者へ feat.『人生の幸運は、すべて書くことから起きた』著者 郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（ポッドキャスト・Vista Cheng、2025）：作文ゼロ点から執筆の王者へ。主題文と加点論法の一つの書き方を学ぶ。
 - ⭐ [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：毎日書く習慣を身につけるための、具体的なやり方。
+- [一枚の写真から二つの文を書く：日常の文章練習 30 題](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)、ツール、2026）：一枚の写真から題材を見つけ、細部を一、二文で書く練習をする。
 - [テーマが決まる前に論文を書き始められる？読む・記す・考える・書くの四段階の循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自主制作・Vista Cheng、2026）：テーマが決まる前でも、読む・記す・考える・書くの四段階の循環で論文を進められる。
 - [書く抵抗を読み解く：論文先延ばし症のための回復ハンドブック](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：「書きたくない」を六つの原因に分け、二週間で実行できる対処プランを添える。
-- [AI は文章を書くことができるのに、なぜ文章を学ぶ必要があるのでしょうか? 「ゆっくり読んで秒で理解するデジタルコピーライティング」第3版が再び始まります](https://www.vista.tw/ja/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：AI が代筆できる時代でも、書くことを学べば視点と判断力が鍛えられる。
 
 このステップのすべてのリソース：[ステップ 00｜書き始める](../stations/00-start.md)
 

@@ -6064,5 +6064,27 @@
     "takeaway": "抽一個提示，把「我很緊張」改寫成讀者看得見的畫面。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "homoment-photo-writing-prompts",
+    "kind": "tool",
+    "title": "從一張照片寫出兩句話：30 題日常寫作練習",
+    "url": "https://homoment.com/zh-hant/guides/photo-writing-prompts/",
+    "date": "2026-12-30",
+    "source": {
+      "name": "HoMoment",
+      "url": "https://homoment.com/"
+    },
+    "stations": [
+      "ideas",
+      "start"
+    ],
+    "roles": [
+      "student",
+      "creator"
+    ],
+    "takeaway": "用一張照片找題材，練習把細節寫成一兩句話。",
+    "featured": false,
+    "paid": false
   }
 ]

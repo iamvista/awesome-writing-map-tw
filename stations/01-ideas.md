@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：不知道要寫什麼，或寫出來跟別人都一樣，從觀察、筆記到找出自己的觀點。
 
-共 32 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 33 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -58,8 +58,9 @@
 - [搜集靈感的六個方法](https://www.youtube.com/watch?v=S0IbShZwBmo)（自製節目・Vista Cheng，2022）：用六個方法搜集靈感，例如觀摩標語文案、逛生活消費場域
 - [《Vista的小聲音》 EP.14 如何建立靈感資料庫](https://www.youtube.com/watch?v=ATCecQuS-Ys)（Podcast・Vista Cheng，2022）：建立靈感資料庫，不必過度依賴靈感也能穩定創作
 
-## 免費工具、手冊與課程（4）
+## 免費工具、手冊與課程（5）
 
+- [從一張照片寫出兩句話：30 題日常寫作練習](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一張照片找題材，練習把細節寫成一兩句話。
 - [選題鷹架](https://writers.tw/tools/topic-scaffold/)（工具）：填四個欄位，把念頭收斂成寫得完的題目。
 - [觀點先決器](https://lab.vista.tw/m/viewpoint/)（工具）：先逼出只有你能說的觀點，再讓 AI 協作。
 - [靈感存摺](https://lab.vista.tw/m/vault/)（工具）：隨手存靈感，要寫時再依類型提領。

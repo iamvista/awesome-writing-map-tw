@@ -17,7 +17,7 @@
 - ⭐ [Vista的快速高效写作术：如何在半小时内写出令人惊艳的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小时写完一篇部落格文章。
 - ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
 - ⭐ [《Vista的小声音》 EP.75 写作者如何取材、执笔和推敲 feat. 「编笑边哭。」粉丝专页经营者B编](https://www.youtube.com/watch?v=JfwGayBTTGA)（Podcast・Vista Cheng，2022）：从取材、执笔到推敲，谈写作者的完整写作流程
-- [先写第一回，后面的故事才会长出来](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用连载的方法，先写出第一回，再替下一回留线索。
+- [从一张照片写出两句话：30 题日常写作练习](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一张照片找题材，练习把细节写成一两句话。
 
 看这一站的全部资源：[第 00 站｜开始写](../stations/00-start.md)
 
@@ -26,13 +26,13 @@
 不知道要写什么，或写出来跟别人都一样，从观察、笔记到找出自己的观点。
 
 - ⭐ [没有灵感怎么办？专业的写作者，从来不等灵感上门](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：专业写作者不等灵感，靠流程与习惯动笔。
+- [从一张照片写出两句话：30 题日常写作练习](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一张照片找题材，练习把细节写成一两句话。
 - [与其逼自己想点子，不如先写一篇来自未来的新闻稿](https://www.vista.tw/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：先写一篇来自未来的新闻稿，逼自己想清楚目标。
 - [灵感是加分，能力才是本分：写作教练主动收集创作灵感的九个场域与一套工作流](https://www.vista.tw/blog/how-to-collect-creative-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用九个场域与四个观察重点，建立长期可用的灵感库。
 - [AI 时代，你该跟风搬运知识，还是深耕原创？一篇写给内容创作者的生存指南](https://www.vista.tw/blog/ai-original-vs-curation?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：分辨搬运与原创，用深度与真实站稳个人内容。
 - [搜集灵感，从善用 ChatGPT 开始](https://www.vista.tw/blog/gather-inspiration-and-start-by-making?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：用 ChatGPT 协助搜集与延伸写作灵感。
 - [Vista电子报 No.93：打开你的好奇心，灵感就会靠过来](https://iamvista.substack.com/p/vista-no93)（2025）：打开好奇心，练出可复制的创作工作流。
 - [「文案天后」李欣频：写出独特的观点，让大家看到我们眼前的美好](https://www.vista.tw/blog/queen-of-copywriting-li-xinpin-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：从文案天后的访谈，学习如何写出独特观点。
-- [勇于表达观点，让文章掷地有声](https://www.vista.tw/blog/have-the-courage-to-express-your?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：勇于表达观点，文章才有分量。
 
 看这一站的全部资源：[第 01 站｜找题材与观点](../stations/01-ideas.md)
 

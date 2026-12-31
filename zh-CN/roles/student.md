@@ -15,9 +15,9 @@
 - ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
 - ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
 - ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
+- [从一张照片写出两句话：30 题日常写作练习](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一张照片找题材，练习把细节写成一两句话。
 - [题目还没定，就能开始写论文？读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)（自制节目・Vista Cheng，2026）：题目未定也能开始：用读、记、想、写四步循环累积论文
 - [洞察写作抗拒：论文写作拖延症患者的疗愈手册](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（简报，2026）：把不想写论文拆成六种病因，配上两周可执行的疗程表。
-- [AI 都会写了，为什么你还要学写作？《慢读秒懂数位好文案》第三版重新出发](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代笔的时代，学写作仍能练出观点与判断力。
 
 看这一站的全部资源：[第 00 站｜开始写](../stations/00-start.md)
 
