@@ -15,9 +15,9 @@
 - ⭐ [寫作最常見的三個瓶頸：平庸、平淡、平面，與我這些年跨過去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三個瓶頸，並給出五步驟改善。
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
 - ⭐ [筆尖下的舞蹈：養成寫作習慣的實用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具體做法養成每天寫作的習慣。
+- [《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。
 - [從一張照片寫出兩句話：30 題日常寫作練習](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一張照片找題材，練習把細節寫成一兩句話。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
-- [洞察寫作抗拒：論文寫作拖延症患者的療癒手冊](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（簡報，2026）：把不想寫論文拆成六種病因，配上兩週可執行的療程表。
 
 看這一站的全部資源：[第 00 站｜開始寫](../stations/00-start.md)
 
@@ -56,13 +56,13 @@
 報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。
 
 - ⭐ [寫信給指導教授，老師只回「再說說看」？研究生寫信的三個原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自製節目・Vista Cheng，2026）：寫信給指導教授的三個原則：一信一問、說明行動、主旨寫日期
+- [《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。
 - [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/)（簡報，2026）：八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
 - [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/)（簡報，2026）：分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
 - [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（簡報，2026）：分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
 - [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
-- [AI 能幫你寫論文嗎？60 秒看懂研究生怎麼讓 AI 當副駕駛](https://www.youtube.com/watch?v=3sqr97mc9Dg)（自製節目・Vista Cheng，2026）：讓 AI 當研究副駕駛而非代筆，提問與判斷仍歸自己
 
 看這一站的全部資源：[第 08 站｜專業與學術寫作](../stations/08-professional.md)
 

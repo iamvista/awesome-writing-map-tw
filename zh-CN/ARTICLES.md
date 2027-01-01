@@ -2,7 +2,13 @@
 
 # 全部文章
 
-共 221 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
+共 222 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
+
+## 2027（1）
+
+| 文章 | 站别 |
+|---|---|
+| [《论文远征队》完整攻略：研究生怎么打倒 13 只论文魔王，学会面对卡关](https://researcher.tw/articles/thesis-quest-guide) | [08](stations/08-professional.md)、[00](stations/00-start.md) |
 
 ## 2026（63）
 

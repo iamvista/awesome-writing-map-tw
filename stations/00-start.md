@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：想寫卻寫不出來，或寫了幾篇就停，先把寫作變成每天做得到的小事。
 
-共 61 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 62 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（45）
+## 文章（46）
 
 - ⭐ [沒有靈感怎麼辦？專業的寫作者，從來不等靈感上門](https://www.vista.tw/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：專業寫作者不等靈感，靠流程與習慣動筆。
 - ⭐ [自由書寫：精進寫作技巧的最低門檻，飯後 5 分鐘也能練習](https://www.vista.tw/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：飯後五分鐘的自由書寫，是門檻最低的入門練習。
@@ -32,6 +32,7 @@
 - ⭐ [動筆寫作前，請先擬定內容策略](https://www.vista.tw/blog/before-you-start-writing-develop-a?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2025）：動筆前先訂內容策略，說清楚目的與讀者。
 - ⭐ [Vista的快速高效寫作術：如何在半小時內寫出令人驚艷的部落格文章](https://www.vista.tw/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用固定流程，半小時寫完一篇部落格文章。
 - ⭐ [筆尖下的舞蹈：養成寫作習慣的實用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具體做法養成每天寫作的習慣。
+- [《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。
 - [先寫第一回，後面的故事才會長出來](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用連載的方法，先寫出第一回，再替下一回留線索。
 - [AI 都會寫了，為什麼你還要學寫作？《慢讀秒懂數位好文案》第三版重新出發](https://www.vista.tw/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：AI 能代筆的時代，學寫作仍能練出觀點與判斷力。
 - [讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把讀過的書寫成可行動的輸出筆記。

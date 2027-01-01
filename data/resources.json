@@ -6086,5 +6086,23 @@
     "takeaway": "用一張照片找題材，練習把細節寫成一兩句話。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "thesis-quest-guide",
+    "kind": "article",
+    "title": "《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關",
+    "url": "https://researcher.tw/articles/thesis-quest-guide",
+    "date": "2027-01-01",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "start"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。",
+    "featured": false,
+    "paid": false
   }
 ]

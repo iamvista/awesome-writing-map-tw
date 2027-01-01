@@ -6,7 +6,7 @@
 
 **What this station answers**: You want to write but can't, or you quit after a few pieces. Start by making writing a small thing you can do every day.
 
-61 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+62 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (45)
+## Articles (46)
 
 - ⭐ [What to do if you have no inspiration? Professional writers never wait for inspiration to come to them](https://www.vista.tw/en/blog/writing-without-inspiration?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Professional writers don't wait for inspiration; they start from process and habit.
 - ⭐ [Free writing: the lowest threshold for improving your writing skills, you can practice it in 5 minutes after a meal](https://www.vista.tw/en/blog/freewriting-five-minute-start?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Five minutes of freewriting after a meal is the lowest-barrier way to start.
@@ -34,6 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - ⭐ [Before you start writing, develop a content strategy](https://www.vista.tw/en/blog/before-you-start-writing-develop-a?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2025): Set a content strategy before you write: purpose and reader.
 - ⭐ [Vista's fast and efficient writing technique: how to write an amazing blog post in half an hour](https://www.vista.tw/en/blog/vistas-fast-and-efficient-writing-technique?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): A fixed routine for finishing a blog post in half an hour.
 - ⭐ [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Concrete practices for building a daily writing habit.
+- [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) (2027): Practice thesis-writing judgment with a free thinking game, and learn to handle getting stuck and getting feedback.
 - [Write the First Chapter, and the Rest of the Story Will Grow](https://www.vista.tw/en/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Borrow the serial method: write the first installment, then leave yourself a thread to pick up in the next one.
 - [AI can write, why do you still need to learn writing? The third edition of "Slow Reading and Understanding in Seconds" starts again](https://www.vista.tw/en/blog/writing-still-matters-ai-era?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Even when AI can ghostwrite, learning to write still builds your viewpoint and judgment.
 - [Forgetting after reading is not because of your poor memory: turn every book into an "output note" for action](https://www.vista.tw/en/blog/output-note?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Turn the books you read into output notes you can act on.

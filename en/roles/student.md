@@ -17,9 +17,9 @@ You want to write but can't, or you quit after a few pieces. Start by making wri
 - ⭐ [The three most common bottlenecks in writing: mediocrity, blandness, and flatness, and the way I’ve overcome them over the years](https://www.vista.tw/en/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Breaks down three bottlenecks (mediocre, bland, flat) and offers a five-step fix.
 - ⭐ [Vista's Little Voice EP.162: From a Zero on an Essay to Writing Champion, feat. Guo Suiqi, Author of "All the Good Luck in My Life Happened Because of Writing"](https://www.youtube.com/watch?v=afVsUfRkV8Q) (Podcast · Vista Cheng, 2025): From a failing essay to a writing champion: a one-move method built on topic sentences and supporting arguments.
 - ⭐ [Dancing Under the Pen: A Practical Guide to Developing a Writing Habit](https://www.vista.tw/en/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2024): Concrete practices for building a daily writing habit.
+- [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) (2027): Practice thesis-writing judgment with a free thinking game, and learn to handle getting stuck and getting feedback.
 - [Two Sentences from One Photo: 30 Everyday Writing Prompts](https://homoment.com/zh-hant/guides/photo-writing-prompts/) ([HoMoment](https://homoment.com/), Tool, 2026): Find something to write about in a single photo, and practice turning its details into a sentence or two.
 - [No Topic Yet? You Can Still Start Writing Your Thesis: A Four-Step Cycle of Read, Note, Think, Write](https://www.youtube.com/watch?v=VIih6kkd8_4) (Own channel · Vista Cheng, 2026): Even without a set topic, build up your thesis with a four-step read-note-think-write cycle.
-- [Understanding writing resistance: a recovery handbook for thesis procrastinators](https://deck.researcher.tw/decks/thesis-procrastination-treatment/) (Slides, 2026): Break "I don't want to write" into six causes, each with a two-week plan you can actually follow.
 
 Everything at this station: [Station 00 · Start Writing](../stations/00-start.md)
 
@@ -58,13 +58,13 @@ Everything at this station: [Station 04 · Editing and Word Choice](../stations/
 Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
 
 - ⭐ [Your Advisor Only Replies "Tell Me More"? Three Principles for Graduate Students Writing Emails](https://www.youtube.com/watch?v=VNKLajqEM1Y) (Own channel · Vista Cheng, 2026): Three principles for emailing your advisor: one question per email, state the action, put the date in the subject line.
+- [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) (2027): Practice thesis-writing judgment with a free thinking game, and learn to handle getting stuck and getting feedback.
 - [2029: will you still be the one writing your thesis? Eight handbooks for researchers](https://deck.researcher.tw/decks/research-handbooks/) (Slides, 2026): Eight stages map to eight handbooks: AI asks and checks, while judgment and writing stay with you.
 - [No Topic Yet? You Can Still Start Writing Your Thesis: A Four-Step Cycle of Read, Note, Think, Write](https://www.youtube.com/watch?v=VIih6kkd8_4) (Own channel · Vista Cheng, 2026): Even without a set topic, build up your thesis with a four-step read-note-think-write cycle.
 - [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Plan backward from your defense date and keep the literature review from turning into a pile of summaries.
 - [Let an AI agent be your research copilot: AI-powered academic research and writing](https://deck.researcher.tw/decks/research-copilot/) (Slides, 2026): Draw the line between an AI copilot and a ghostwriter, and use an agent to read the literature.
 - [How do you say "literature review" in Chinese? Telling 文獻探討, 文獻回顧 and 文獻綜述 apart](https://deck.researcher.tw/decks/literature-review-chinese-terms/) (Slides, 2026): Tell the Chinese terms for literature review apart, so you know which one to search with.
 - [Writing a graduate term paper: don't just hand something in, treat it as a stepping stone to your thesis](https://deck.researcher.tw/decks/grad-school-term-paper-guide/) (Slides, 2026): Treat the term paper as a thesis foundation: topic, outline and a six-week schedule, all in one place.
-- [Can AI Write Your Thesis? A 60-Second Look at How Grad Students Use AI as a Co-pilot](https://www.youtube.com/watch?v=3sqr97mc9Dg) (Own channel · Vista Cheng, 2026): Let AI be a research co-pilot, not a ghostwriter; questions and judgment stay with you.
 
 Everything at this station: [Station 08 · Professional and Academic Writing](../stations/08-professional.md)
 

@@ -18,7 +18,7 @@ Writer, instructor and maintainer of this map. First book published in 1995. Aut
 
 | Station | Free | Paid |
 |---|---|---|
-| [Station 00 · Start Writing](../stations/00-start.md) | 60 | 1 |
+| [Station 00 · Start Writing](../stations/00-start.md) | 61 | 1 |
 | [Station 01 · Finding Topics and Viewpoints](../stations/01-ideas.md) | 32 | 2 |
 | [Station 02 · Structure and Storytelling](../stations/02-structure.md) | 43 | 3 |
 | [Station 03 · Copywriting and Headlines](../stations/03-copywriting.md) | 65 | 4 |
@@ -26,7 +26,7 @@ Writer, instructor and maintainer of this map. First book published in 1995. Aut
 | [Station 05 · Content and Social Writing](../stations/05-content.md) | 91 | 4 |
 | [Station 06 · Writing with AI](../stations/06-ai.md) | 68 | 3 |
 | [Station 07 · Publishing a Book and Author Career](../stations/07-book.md) | 15 | 0 |
-| [Station 08 · Professional and Academic Writing](../stations/08-professional.md) | 48 | 3 |
+| [Station 08 · Professional and Academic Writing](../stations/08-professional.md) | 49 | 3 |
 | [Station 09 · Writing as a Career](../stations/09-career.md) | 22 | 0 |
 
 ---
