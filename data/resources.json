@@ -6104,5 +6104,23 @@
     "takeaway": "用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "researcher-first-class-paper-nature-editor",
+    "kind": "article",
+    "title": "好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課",
+    "url": "https://researcher.tw/articles/first-class-paper-nature-editor",
+    "date": "2026-12-26",
+    "creator": "vista",
+    "stations": [
+      "professional",
+      "structure"
+    ],
+    "roles": [
+      "student"
+    ],
+    "takeaway": "坐到期刊編輯的位子上看稿，學會把標題、摘要與段落寫到讓人看得懂。",
+    "featured": false,
+    "paid": false
   }
 ]

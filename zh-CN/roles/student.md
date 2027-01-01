@@ -27,12 +27,12 @@
 
 - ⭐ [从网状思考到线性表达：写作最难的不是动笔，而是把想法变成读者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把脑中网状想法转成读者走得完的线性文章。
 - ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
+- [好论文在动笔之前就开始了：Nature 编辑给研究生的一堂写作课](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊编辑的位子上看稿，学会把标题、摘要与段落写到让人看得懂。
 - [研究所的期末报告怎么写：别只想交差，把它当成论文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（简报，2026）：把期末报告当论文基石：选题、题纲、六周时程一次备齐。
 - [文献探讨到底在做什么？给刚开始写论文的你](https://deck.researcher.tw/decks/literature-review-guide/)（简报，2026）：从文献矩阵到以概念为中心的论证，七步写好文献探讨。
 - [用写作带领读者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：从自由书写、认识读者到结构与观点，掌握下笔的四个起点。
 - [写作前是否要先拟定大纲？](https://www.vista.tw/blog/do-you-need-to-make-an?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：大纲是为了确立方向，不必拘泥格式。
 - [真理大学台文系「报导文学」授课：如何练就采访报导好本领？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：学习人物报导的规划、采访与写作要领。
-- [《维斯塔茧居日记》：善用心智图规划写作架构](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：用心智图规划文章架构。
 
 看这一站的全部资源：[第 02 站｜结构与说故事](../stations/02-structure.md)
 
@@ -57,12 +57,12 @@
 
 - ⭐ [写信给指导教授，老师只回「再说说看」？研究生写信的三个原则](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自制节目・Vista Cheng，2026）：写信给指导教授的三个原则：一信一问、说明行动、主旨写日期
 - [《论文远征队》完整攻略：研究生怎么打倒 13 只论文魔王，学会面对卡关](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免费的思考游戏练习论文写作的判断，学会面对卡关与修改意见。
+- [好论文在动笔之前就开始了：Nature 编辑给研究生的一堂写作课](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊编辑的位子上看稿，学会把标题、摘要与段落写到让人看得懂。
 - [2029 年，论文还是你写的吗？八本研究者手册](https://deck.researcher.tw/decks/research-handbooks/)（简报，2026）：八个关卡对应八本手册，AI 负责提问检查，判断与写作留给你。
 - [题目还没定，就能开始写论文？读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)（自制节目・Vista Cheng，2026）：题目未定也能开始：用读、记、想、写四步循环累积论文
 - [我设计两个免费小工具，送给正在写论文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口试日倒推进度，并避免文献回顾写成摘要堆叠。
 - [让 AI Agent 当你的研究副驾驶：AI 赋能学术研究与写作](https://deck.researcher.tw/decks/research-copilot/)（简报，2026）：分清 AI 副驾驶与代写的界线，用 Agent 读文献。
 - [Literature review 中文怎么说？文献探讨、文献回顾、文献综述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（简报，2026）：分清文献探讨、回顾、综述等说法，找资料时知道用哪个词搜。
-- [研究所的期末报告怎么写：别只想交差，把它当成论文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（简报，2026）：把期末报告当论文基石：选题、题纲、六周时程一次备齐。
 
 看这一站的全部资源：[第 08 站｜专业与学术写作](../stations/08-professional.md)
 

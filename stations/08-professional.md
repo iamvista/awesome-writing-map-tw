@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：報告、新聞稿、論文與商業文書，寫得清楚、有根據、讓人信服。
 
-共 50 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 51 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,11 +24,12 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（28）
+## 文章（29）
 
 - ⭐ [黃惠如談寫作心法：養一座池塘，讓精練短文信手拈來](https://www.vista.tw/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：養素材池塘、設定座標，練出精練短文。
 - ⭐ [寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫](https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2023）：用黃金三角法則，寫好商務郵件與提案企畫。
 - [《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。
+- [好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊編輯的位子上看稿，學會把標題、摘要與段落寫到讓人看得懂。
 - [Received、Noted 差在哪？英文回信怎麼說「收到」與「已留意」](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚](https://sentencegather.khonsu.chatgpt.site/)，2026）：用英文回信時，說清楚收到什麼、還缺什麼。
 - [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用五個原則盤點全年成果，寫出主管能替你說明的自評。
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。

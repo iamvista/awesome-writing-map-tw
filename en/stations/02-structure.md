@@ -6,7 +6,7 @@
 
 **What this station answers**: You write whatever comes to mind and readers drop off. Learn to arrange structure and tell a story that moves people.
 
-43 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+44 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,12 +26,13 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (34)
+## Articles (35)
 
 - ⭐ [It’s not that you don’t know how to tell stories, it’s just that no one told you that stories have a structure.](https://www.vista.tw/en/blog/story-generator?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Stories have structure; learn it and you can tell your experience in a compelling way.
 - ⭐ [From network thinking to linear expression: The hardest part of writing is not putting pen to paper, but turning ideas into a path that readers can follow.](https://www.vista.tw/en/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Turn the web of ideas in your head into a linear article readers can follow to the end.
 - ⭐ [Poor writing? Try to create sparkling details that will catch your readers’ eyes](https://www.vista.tw/en/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): When your prose is ordinary, hook readers with details that sparkle.
 - ⭐ [How to Write a Brand Story: 4 Principles, 5 Steps, and Inspiring Examples](https://www.vista.tw/en/blog/how-to-write-a-brand-story?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2022): Four principles and five steps for a brand story that is true and moving.
+- [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/articles/first-class-paper-nature-editor) (2026): See a manuscript from the journal editor's seat, and learn to write titles, abstracts, and sections that readers can follow.
 - [Not being able to explain yourself clearly is rarely an eloquence problem: the 3-minute note-taking method from "Learn Precise Expression in 5 Days"](https://www.vista.tw/en/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Use note-taking to boil your ideas down to one sentence others understand at once.
 - [Instead of forcing yourself to come up with ideas, start by writing a press release from the future](https://www.vista.tw/en/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Write a press release from the future first, to force yourself to clarify the goal.
 - [Instead of improving your writing skills, it’s better to learn to tell a good story first: before selling products, learn to sell yourself first](https://www.vista.tw/en/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Telling a good story persuades more than polishing your prose.

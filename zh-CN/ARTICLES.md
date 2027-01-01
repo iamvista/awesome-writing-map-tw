@@ -2,7 +2,7 @@
 
 # 全部文章
 
-共 222 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
+共 223 篇，依发表年份排列，新的在前。想照写作问题找，请回[总览](README.md)挑一站。
 
 ## 2027（1）
 
@@ -10,10 +10,11 @@
 |---|---|
 | [《论文远征队》完整攻略：研究生怎么打倒 13 只论文魔王，学会面对卡关](https://researcher.tw/articles/thesis-quest-guide) | [08](stations/08-professional.md)、[00](stations/00-start.md) |
 
-## 2026（63）
+## 2026（64）
 
 | 文章 | 站别 |
 |---|---|
+| [好论文在动笔之前就开始了：Nature 编辑给研究生的一堂写作课](https://researcher.tw/articles/first-class-paper-nature-editor) | [08](stations/08-professional.md)、[02](stations/02-structure.md) |
 | [先写第一回，后面的故事才会长出来](https://www.vista.tw/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [00](stations/00-start.md) |
 | [三十年前，我在 BBS 写下第一篇网路小说](https://www.vista.tw/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=zh) | [07](stations/07-book.md) |
 | [Received、Noted 差在哪？英文回信怎么说「收到」与「已留意」](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚](https://sentencegather.khonsu.chatgpt.site/)） | [08](stations/08-professional.md) |
