@@ -6,7 +6,7 @@
 
 **What this station answers**: Reports, press releases, papers and business documents: write clearly, with evidence, and persuasively.
 
-49 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+50 free resources, plus 3 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,10 +26,11 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles (27)
+## Articles (28)
 
 - ⭐ [Huang Huiru talks about writing methods: raise a pond and have concise short articles at your fingertips](https://www.vista.tw/en/blog/huang-huiru-short-writing-method?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Keep a pool of material and set coordinates to write tight short pieces.
 - ⭐ [Write about workplace competitiveness: cleverly use the golden triangle rule to help you handle business emails and proposal planning](https://www.vista.tw/en/blog/write-about-workplace-competitiveness-cleverly-use?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2023): Use the golden triangle rule to write good business emails and proposals.
+- [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) (2027): Practice thesis-writing judgment with a free thinking game, and learn to handle getting stuck and getting feedback.
 - [Received or Noted? How to Acknowledge a Message in English Email Replies](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/) ([SentenceGather](https://sentencegather.khonsu.chatgpt.site/), 2026): When replying in English, make clear what you have received and what is still missing.
 - [How to write your year-end performance self-evaluation?](https://www.vista.tw/en/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Take stock of your year with five principles and write a self-review your manager can speak to.
 - [I designed two free gadgets for you who are writing papers.](https://www.vista.tw/en/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=en) (2026): Plan backward from your defense date and keep the literature review from turning into a pile of summaries.

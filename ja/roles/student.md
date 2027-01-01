@@ -17,9 +17,9 @@
 - ⭐ [文章を書く上で最も一般的な 3 つのボトルネック: 平凡さ、当たり障りのなさ、平板さ、そして私が長年にわたってそれらを克服してきた方法](https://www.vista.tw/ja/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：凡庸・平板・平面という三つの壁を分解し、五段階の改善策を示す。
 - ⭐ [ポッドキャスト『Vista的小聲音』 EP.162 作文ゼロ点から執筆の王者へ feat.『人生の幸運は、すべて書くことから起きた』著者 郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（ポッドキャスト・Vista Cheng、2025）：作文ゼロ点から執筆の王者へ。主題文と加点論法の一つの書き方を学ぶ。
 - ⭐ [ダンシング・アンダー・ザ・ペン: 書く習慣を身につけるための実践ガイド](https://www.vista.tw/ja/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2024）：毎日書く習慣を身につけるための、具体的なやり方。
+- [『論文遠征隊』完全攻略：大学院生が13体の論文ボスを倒し、行き詰まりと向き合う方法](https://researcher.tw/articles/thesis-quest-guide)（2027）：無料の思考ゲームで論文執筆の判断力を鍛え、行き詰まりや修正コメントとの向き合い方を学ぶ。
 - [一枚の写真から二つの文を書く：日常の文章練習 30 題](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)、ツール、2026）：一枚の写真から題材を見つけ、細部を一、二文で書く練習をする。
 - [テーマが決まる前に論文を書き始められる？読む・記す・考える・書くの四段階の循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自主制作・Vista Cheng、2026）：テーマが決まる前でも、読む・記す・考える・書くの四段階の循環で論文を進められる。
-- [書く抵抗を読み解く：論文先延ばし症のための回復ハンドブック](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（スライド、2026）：「書きたくない」を六つの原因に分け、二週間で実行できる対処プランを添える。
 
 このステップのすべてのリソース：[ステップ 00｜書き始める](../stations/00-start.md)
 
@@ -58,13 +58,13 @@
 報告書、プレスリリース、論文、ビジネス文書を、明確に、根拠をもって、説得力のある形で書きます。
 
 - ⭐ [指導教員への手紙に「もう少し考えてみて」としか返ってこない？大学院生の手紙の三原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自主制作・Vista Cheng、2026）：指導教員への手紙の三原則：一通一問、行動を明記、件名に日付。
+- [『論文遠征隊』完全攻略：大学院生が13体の論文ボスを倒し、行き詰まりと向き合う方法](https://researcher.tw/articles/thesis-quest-guide)（2027）：無料の思考ゲームで論文執筆の判断力を鍛え、行き詰まりや修正コメントとの向き合い方を学ぶ。
 - [2029 年、論文はまだあなたが書いていますか？ 研究者のための八冊のハンドブック](https://deck.researcher.tw/decks/research-handbooks/)（スライド、2026）：八つの関門に八冊のハンドブックを対応させ、AI は問いかけと確認、判断と執筆は自分が担う。
 - [テーマが決まる前に論文を書き始められる？読む・記す・考える・書くの四段階の循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自主制作・Vista Cheng、2026）：テーマが決まる前でも、読む・記す・考える・書くの四段階の循環で論文を進められる。
 - [論文を書いているあなたのために 2 つの無料ガジェットをデザインしました。](https://www.vista.tw/ja/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：口頭試問の日から逆算して進め、先行研究が要約の羅列になるのを防ぐ。
 - [AI エージェントを研究の副操縦士に：AI で学術研究と執筆を強化する](https://deck.researcher.tw/decks/research-copilot/)（スライド、2026）：AI 副操縦士と代筆の境界を見分け、エージェントで文献を読む。
 - [「literature review」は中国語で何と言う？ 文獻探討・文獻回顧・文獻綜述の違い](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（スライド、2026）：文献レビューを指す中国語の言い方を区別し、検索ではどれを使うか分かるようにする。
 - [大学院の期末レポートの書き方：提出するだけで終わらせず、論文の土台にする](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（スライド、2026）：期末レポートを論文の土台にする：テーマ、構成案、六週間の計画をそろえる。
-- [AI は論文を書いてくれる？60秒でわかる、大学院生が AI を副操縦士にする方法](https://www.youtube.com/watch?v=3sqr97mc9Dg)（自主制作・Vista Cheng、2026）：AI を研究の副操縦士にして、代筆はさせない。質問と判断は自分で行う。
 
 このステップのすべてのリソース：[ステップ 08｜ビジネス・学術の執筆](../stations/08-professional.md)
 

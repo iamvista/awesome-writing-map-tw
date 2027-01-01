@@ -4,7 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
-221 articles by year, newest first. Articles on vista.tw link to their English translations; the rest link to the originals. To browse by writing problem, pick a station from the [overview](README.md).
+222 articles by year, newest first. Articles on vista.tw link to their English translations; the rest link to the originals. To browse by writing problem, pick a station from the [overview](README.md).
+
+## 2027 (1)
+
+| Article | Station |
+|---|---|
+| [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) | [08](stations/08-professional.md), [00](stations/00-start.md) |
 
 ## 2026 (63)
 

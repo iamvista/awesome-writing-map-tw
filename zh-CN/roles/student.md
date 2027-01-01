@@ -15,9 +15,9 @@
 - ⭐ [写作最常见的三个瓶颈：平庸、平淡、平面，与我这些年跨过去的方式](https://www.vista.tw/blog/writing-three-flats-bottleneck?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：拆解平庸、平淡、平面三个瓶颈，并给出五步骤改善。
 - ⭐ [《Vista的小声音》 EP.162 从作文零分到写作冠军 feat. 《我人生的好运，都因写作而发生》作者郭繐绮](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：从作文零分到冠军，学主题句加分论法的一招写作心法
 - ⭐ [笔尖下的舞蹈：养成写作习惯的实用指南](https://www.vista.tw/blog/dancing-under-the-pen-a-practical?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：用具体做法养成每天写作的习惯。
+- [《论文远征队》完整攻略：研究生怎么打倒 13 只论文魔王，学会面对卡关](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免费的思考游戏练习论文写作的判断，学会面对卡关与修改意见。
 - [从一张照片写出两句话：30 题日常写作练习](https://homoment.com/zh-hant/guides/photo-writing-prompts/)（[HoMoment](https://homoment.com/)，工具，2026）：用一张照片找题材，练习把细节写成一两句话。
 - [题目还没定，就能开始写论文？读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)（自制节目・Vista Cheng，2026）：题目未定也能开始：用读、记、想、写四步循环累积论文
-- [洞察写作抗拒：论文写作拖延症患者的疗愈手册](https://deck.researcher.tw/decks/thesis-procrastination-treatment/)（简报，2026）：把不想写论文拆成六种病因，配上两周可执行的疗程表。
 
 看这一站的全部资源：[第 00 站｜开始写](../stations/00-start.md)
 
@@ -56,13 +56,13 @@
 报告、新闻稿、论文与商业文书，写得清楚、有根据、让人信服。
 
 - ⭐ [写信给指导教授，老师只回「再说说看」？研究生写信的三个原则](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自制节目・Vista Cheng，2026）：写信给指导教授的三个原则：一信一问、说明行动、主旨写日期
+- [《论文远征队》完整攻略：研究生怎么打倒 13 只论文魔王，学会面对卡关](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免费的思考游戏练习论文写作的判断，学会面对卡关与修改意见。
 - [2029 年，论文还是你写的吗？八本研究者手册](https://deck.researcher.tw/decks/research-handbooks/)（简报，2026）：八个关卡对应八本手册，AI 负责提问检查，判断与写作留给你。
 - [题目还没定，就能开始写论文？读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)（自制节目・Vista Cheng，2026）：题目未定也能开始：用读、记、想、写四步循环累积论文
 - [我设计两个免费小工具，送给正在写论文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口试日倒推进度，并避免文献回顾写成摘要堆叠。
 - [让 AI Agent 当你的研究副驾驶：AI 赋能学术研究与写作](https://deck.researcher.tw/decks/research-copilot/)（简报，2026）：分清 AI 副驾驶与代写的界线，用 Agent 读文献。
 - [Literature review 中文怎么说？文献探讨、文献回顾、文献综述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（简报，2026）：分清文献探讨、回顾、综述等说法，找资料时知道用哪个词搜。
 - [研究所的期末报告怎么写：别只想交差，把它当成论文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（简报，2026）：把期末报告当论文基石：选题、题纲、六周时程一次备齐。
-- [AI 能帮你写论文吗？60 秒看懂研究生怎么让 AI 当副驾驶](https://www.youtube.com/watch?v=3sqr97mc9Dg)（自制节目・Vista Cheng，2026）：让 AI 当研究副驾驶而非代笔，提问与判断仍归自己
 
 看这一站的全部资源：[第 08 站｜专业与学术写作](../stations/08-professional.md)
 
