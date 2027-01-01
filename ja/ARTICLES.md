@@ -4,7 +4,7 @@
 
 > 本マップのリソースの多くは繁体字中国語です。vista.tw の記事は日本語訳に、それ以外の記事は原文にリンクしています。動画とツールは中国語です。
 
-222 本を年ごとに新しい順で並べています。vista.tw の記事は日本語訳に、それ以外の記事は原文にリンクしています。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
+223 本を年ごとに新しい順で並べています。vista.tw の記事は日本語訳に、それ以外の記事は原文にリンクしています。書くうえでの悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
 ## 2027（1）
 
@@ -12,10 +12,11 @@
 |---|---|
 | [『論文遠征隊』完全攻略：大学院生が13体の論文ボスを倒し、行き詰まりと向き合う方法](https://researcher.tw/articles/thesis-quest-guide) | [08](stations/08-professional.md)、[00](stations/00-start.md) |
 
-## 2026（63）
+## 2026（64）
 
 | 記事 | ステップ |
 |---|---|
+| [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/articles/first-class-paper-nature-editor) | [08](stations/08-professional.md)、[02](stations/02-structure.md) |
 | [まず第一回を書く。物語の続きは、そこから育っていく](https://www.vista.tw/ja/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [00](stations/00-start.md) |
 | [三十年前、私はBBSで初めてのネット小説を書いた](https://www.vista.tw/ja/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=ja) | [07](stations/07-book.md) |
 | [Received と Noted はどう違う？英語の返信で「受け取りました」「承知しました」を伝えるには](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/)（[句子小聚（SentenceGather）](https://sentencegather.khonsu.chatgpt.site/)） | [08](stations/08-professional.md) |

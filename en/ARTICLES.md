@@ -4,7 +4,7 @@
 
 > Most resources on this map are in Traditional Chinese. Articles on vista.tw link to their English translations; articles from other sources link to the originals. Videos and tools are in Chinese.
 
-222 articles by year, newest first. Articles on vista.tw link to their English translations; the rest link to the originals. To browse by writing problem, pick a station from the [overview](README.md).
+223 articles by year, newest first. Articles on vista.tw link to their English translations; the rest link to the originals. To browse by writing problem, pick a station from the [overview](README.md).
 
 ## 2027 (1)
 
@@ -12,10 +12,11 @@
 |---|---|
 | [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/articles/thesis-quest-guide) | [08](stations/08-professional.md), [00](stations/00-start.md) |
 
-## 2026 (63)
+## 2026 (64)
 
 | Article | Station |
 |---|---|
+| [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/articles/first-class-paper-nature-editor) | [08](stations/08-professional.md), [02](stations/02-structure.md) |
 | [Write the First Chapter, and the Rest of the Story Will Grow](https://www.vista.tw/en/blog/write-the-first-chapter?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [00](stations/00-start.md) |
 | [Thirty Years Ago, I Wrote My First Internet Novel on a BBS](https://www.vista.tw/en/blog/bbs-first-novel-30-years?utm_source=github&utm_medium=writing-map&utm_campaign=en) | [07](stations/07-book.md) |
 | [Received or Noted? How to Acknowledge a Message in English Email Replies](https://sentencegather.khonsu.chatgpt.site/columns/received-noted/) ([SentenceGather](https://sentencegather.khonsu.chatgpt.site/)) | [08](stations/08-professional.md) |

@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：想到哪寫到哪、讀者看不下去，學會安排架構，把故事說得動人。
 
-共 43 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 44 項免費資源，另有 3 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,12 +24,13 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章（34）
+## 文章（35）
 
 - ⭐ [你不是不會說故事，只是沒人告訴你故事有結構](https://www.vista.tw/blog/story-generator?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：故事有結構，學會它就能把經驗說得動人。
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [文筆不好？請試著創造閃閃發光的細節，吸引讀者的目光](https://www.vista.tw/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：文筆普通時，用閃閃發光的細節抓住讀者。
 - ⭐ [品牌故事怎麼寫？4 大原則、5 個步驟與感人範例](https://www.vista.tw/blog/how-to-write-a-brand-story?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：用四原則與五步驟，寫出真實動人的品牌故事。
+- [好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊編輯的位子上看稿，學會把標題、摘要與段落寫到讓人看得懂。
 - [說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術](https://www.vista.tw/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用筆記術把想法整理成別人一聽就懂的一句話。
 - [與其逼自己想點子，不如先寫一篇來自未來的新聞稿](https://www.vista.tw/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：先寫一篇來自未來的新聞稿，逼自己想清楚目標。
 - [與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：學會說好故事，比雕琢文筆更能讓人買單。

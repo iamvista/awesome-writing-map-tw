@@ -27,12 +27,12 @@
 
 - ⭐ [從網狀思考到線性表達：寫作最難的不是動筆，而是把想法變成讀者走得完的路](https://www.vista.tw/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：把腦中網狀想法轉成讀者走得完的線性文章。
 - ⭐ [《Vista的小聲音》 EP.162 從作文零分到寫作冠軍 feat. 《我人生的好運，都因寫作而發生》作者郭繐綺](https://www.youtube.com/watch?v=afVsUfRkV8Q)（Podcast・Vista Cheng，2025）：從作文零分到冠軍，學主題句加分論法的一招寫作心法
+- [好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊編輯的位子上看稿，學會把標題、摘要與段落寫到讓人看得懂。
 - [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
 - [文獻探討到底在做什麼？給剛開始寫論文的你](https://deck.researcher.tw/decks/literature-review-guide/)（簡報，2026）：從文獻矩陣到以概念為中心的論證，七步寫好文獻探討。
 - [用寫作帶領讀者探索未知的世界](https://www.vista.tw/blog/lead-readers-to-explore-the-unknown?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2024）：從自由書寫、認識讀者到結構與觀點，掌握下筆的四個起點。
 - [寫作前是否要先擬定大綱？](https://www.vista.tw/blog/do-you-need-to-make-an?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2022）：大綱是為了確立方向，不必拘泥格式。
 - [真理大學台文系「報導文學」授課：如何練就採訪報導好本領？](https://www.vista.tw/blog/reporteristics-class-taught-by-the-department?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：學習人物報導的規劃、採訪與寫作要領。
-- [《維斯塔繭居日記》：善用心智圖規劃寫作架構](https://www.vista.tw/blog/vista-cocoon-diary-make-good-use?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2021）：用心智圖規劃文章架構。
 
 看這一站的全部資源：[第 02 站｜結構與說故事](../stations/02-structure.md)
 
@@ -57,12 +57,12 @@
 
 - ⭐ [寫信給指導教授，老師只回「再說說看」？研究生寫信的三個原則](https://www.youtube.com/watch?v=VNKLajqEM1Y)（自製節目・Vista Cheng，2026）：寫信給指導教授的三個原則：一信一問、說明行動、主旨寫日期
 - [《論文遠征隊》完整攻略：研究生怎麼打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide)（2027）：用一款免費的思考遊戲練習論文寫作的判斷，學會面對卡關與修改意見。
+- [好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：坐到期刊編輯的位子上看稿，學會把標題、摘要與段落寫到讓人看得懂。
 - [2029 年，論文還是你寫的嗎？八本研究者手冊](https://deck.researcher.tw/decks/research-handbooks/)（簡報，2026）：八個關卡對應八本手冊，AI 負責提問檢查，判斷與寫作留給你。
 - [題目還沒定，就能開始寫論文？讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（自製節目・Vista Cheng，2026）：題目未定也能開始：用讀、記、想、寫四步循環累積論文
 - [我設計兩個免費小工具，送給正在寫論文的你](https://www.vista.tw/blog/thesis-writing-two-free-tools?utm_source=github&utm_medium=writing-map&utm_campaign=zh)（2026）：用口試日倒推進度，並避免文獻回顧寫成摘要堆疊。
 - [讓 AI Agent 當你的研究副駕駛：AI 賦能學術研究與寫作](https://deck.researcher.tw/decks/research-copilot/)（簡報，2026）：分清 AI 副駕駛與代寫的界線，用 Agent 讀文獻。
 - [Literature review 中文怎麼說？文獻探討、文獻回顧、文獻綜述，一次分清楚](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（簡報，2026）：分清文獻探討、回顧、綜述等說法，找資料時知道用哪個詞搜。
-- [研究所的期末報告怎麼寫：別只想交差，把它當成論文基石](https://deck.researcher.tw/decks/grad-school-term-paper-guide/)（簡報，2026）：把期末報告當論文基石：選題、題綱、六週時程一次備齊。
 
 看這一站的全部資源：[第 08 站｜專業與學術寫作](../stations/08-professional.md)
 

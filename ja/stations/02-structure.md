@@ -6,7 +6,7 @@
 
 **このステップで答えること**：思いつくままに書いて読者がついてこられない人へ。構成の組み立て方を学び、物語で人の心を動かします。
 
-無料リソース 43 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 44 件。ほかに書籍と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,12 +26,13 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事（34）
+## 記事（35）
 
 - ⭐ [ストーリーの伝え方がわからないのではなく、ストーリーには構造があることを誰も教えてくれなかっただけです。](https://www.vista.tw/ja/blog/story-generator?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：物語には構造がある。それを学べば経験を人の心に届く形で語れる。
 - ⭐ [ネットワーク思考から線形表現へ: 文章を書く上で最も難しいのは、紙にペンを書くことではなく、アイデアを読者がたどることができる道に変えることです。](https://www.vista.tw/ja/blog/writing-difficulty-breakthrough?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：頭の中の網目状の考えを、読者が読み通せる直線的な文章に変える。
 - ⭐ [下手な書き方？ 読者の目を引くようなきらびやかなディテールを作成してみてください](https://www.vista.tw/ja/blog/poor-writing-try-to-create-sparkling?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：文章が平凡でも、光る細部で読者を引きつける。
 - ⭐ [ブランドストーリーの書き方：4つの原則、5つのステップと心に響く事例](https://www.vista.tw/ja/blog/how-to-write-a-brand-story?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2022）：四つの原則と五つの手順で、本物で心を打つブランドストーリーを書く。
+- [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/articles/first-class-paper-nature-editor)（2026）：学術誌の編集者の席から原稿を眺め、読み手に伝わるタイトル、要旨、各節の書き方を学ぶ。
 - [はっきりとは言えないし、おそらく雄弁さの問題ではない 「アイデアはあるけどうまく表現できない？『5日で正確な表現が身につく』3分間メモ術」](https://www.vista.tw/ja/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：メモ術で考えを整理し、聞いてすぐ伝わる一文にまとめる。
 - [無理にアイデアを考えるのではなく、未来からプレスリリースを書くことから始めましょう](https://www.vista.tw/ja/blog/future-press-release-tool?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：未来から届くプレスリリースを先に書き、目標を明確にする。
 - [ライティングスキルを向上させるのではなく、まず良いストーリーを伝えることを学ぶ方が良いです。製品を販売する前に、まず自分自身を売る方法を学びましょう。](https://www.vista.tw/ja/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=writing-map&utm_campaign=ja)（2026）：文章を磨くより、よい物語を語るほうが人を動かす。
